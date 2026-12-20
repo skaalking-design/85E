@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="0fb1-d333-b98b-e7bb" name="Imperium - Astra Militarum - Library" revision="32" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="true" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="0fb1-d333-b98b-e7bb" name="Imperium - Astra Militarum - Library" revision="33" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="true" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="53e9d88f--pubN88319" name="Codex: Astra Militarum" />
     <publication id="53e9d88f--pubN101602" name="Codex: Imperial Guard" />
@@ -11617,6 +11617,57 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
     <profile id="12dd-ab65-2ad9-8ec0" name="Ecclesiarchy Battle Conclave" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
       <characteristics>
         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">If your army is Battle-forged, this unit does not take up slots in a Detachment that includes any MINISTORUM PRIESTS.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-maccabian-janissaries-order" name="By the Emperor's Light!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the end of the ordered unit's next Shooting activation, improve the AP characteristic of its lasguns, laspistols and hot-shot lasguns by 1.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-harakoni-warhawks-order" name="Secure the Landing Zone!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">An ordered HARAKONI WARHAWKS INFANTRY unit may re-roll wound rolls of 1 with ranged weapons. If it arrived from aerial reserve during the current battle round, it may instead re-roll all failed wound rolls against INFANTRY units.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-savlar-chem-dogs-order" name="Take Whatever You Can!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the end of the ordered unit's next Shooting activation, improve the AP characteristic of its ranged weapons by 1 when targeting an enemy unit within 12".</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-brontian-longknives-order" name="Fix Bayonets and Advance!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">The ordered BRONTIAN LONGKNIVES INFANTRY unit may Advance and charge during the current battle round.
+
+If it successfully charges, it may re-roll hit rolls of 1 during its next Fight activation.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-mordant-acid-dogs-order" name="Hold the Passage!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the beginning of the ordered unit's next Movement activation, enemy units subtract 1 from hit rolls made with ranged weapons when targeting the ordered unit, provided the ordered unit did not Advance during its previous Movement activation.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-athonian-tunnel-rats-order" name="Strike from Below!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">The ordered ATHONIAN TUNNEL RATS INFANTRY unit may re-roll hit rolls of 1 with ranged weapons against enemy units within 12".
+
+If the ordered unit is receiving the benefit of cover, it may instead re-roll all failed hit rolls against those targets.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-kanak-skull-takers-order" name="Take Their Skulls!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the end of the ordered unit's next Fight activation, it may re-roll failed wound rolls in melee.
+
+If the ordered unit destroys an enemy unit during that activation, it automatically passes its next Morale test.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-praetorian-guard-order" name="First Rank, Steady! Fire!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the end of the ordered unit's next Shooting activation, add 1 to hit rolls made with lasguns and hot-shot lasguns, provided the unit did not move during its previous Movement activation.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="amx-regiment-ventrillian-nobles-order" name="Demonstrate Your Superiority!" hidden="false" collective="false" import="true" typeId="5c3a-03e3-c48d-726c" typeName="Astra Militarum Orders">
+      <characteristics>
+        <characteristic name="Effect" typeId="e15a-5346-1d34-3504">Until the end of the ordered unit's next Shooting activation, improve the AP characteristic of its ranged weapons by 1 when targeting enemy INFANTRY units.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
