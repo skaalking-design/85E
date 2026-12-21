@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="231" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="232" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="846d-3c14-pubN65537" name="Index: Imperium 1 &amp; Codex: Space Marines" />
     <publication id="sw-src-24b6-2b46-pubN65537" name="Codex: Space Wolves" />
@@ -20193,6 +20193,13 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
           </constraints>
           <selectionEntries>
             <selectionEntry id="opt-premade-none" name="-- None (Build Custom Chapter via Tactics/Mutations) --" hidden="false" collective="false" import="true" type="upgrade">
+              <modifiers>
+                <modifier type="set" field="hidden" value="true">
+                  <conditions>
+                    <condition field="selections" scope="entry-chapter-config" childId="opt-lineage-custom" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+                  </conditions>
+                </modifier>
+              </modifiers>
               <costs>
                 <cost name="pts" typeId="points" value="0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
