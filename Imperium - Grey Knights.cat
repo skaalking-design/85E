@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="8cd9-ed49-8c91-2f96" name="Imperium - Space Marines: Grey Knights" revision="61" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="8cd9-ed49-8c91-2f96" name="Imperium - Space Marines: Grey Knights" revision="62" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="0cc2-3545-pubN112001" name="Codex: Grey Knights" />
   </publications>
@@ -91,34 +91,34 @@
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink id="0244-9f38-1f40-4689" name="New EntryLink" hidden="false" collective="false" import="true" targetId="e012-a289-720d-a36c" type="selectionEntry" />
+    <entryLink id="0244-9f38-1f40-4689" name="Strike Squad" hidden="false" collective="false" import="true" targetId="e012-a289-720d-a36c" type="selectionEntry" />
     <entryLink id="6cb7-4e4d-9811-a18f" name="Brother-Captain" hidden="false" collective="false" import="true" targetId="f4b7-6f8e-448d-9c3b" type="selectionEntry" />
-    <entryLink id="e7b9-75a0-5700-eb0e" name="New EntryLink" hidden="false" collective="false" import="true" targetId="630a-1d50-0a37-a639" type="selectionEntry" />
-    <entryLink id="db00-b971-96ba-1ba7" name="New EntryLink" hidden="false" collective="false" import="true" targetId="c701-7188-c97c-cce6" type="selectionEntry" />
-    <entryLink id="e653-39ff-b13a-74b5" name="New EntryLink" hidden="false" collective="false" import="true" targetId="1cb4-ee5e-e756-5299" type="selectionEntry" />
-    <entryLink id="cd08-22f1-42d1-b0e2" name="New EntryLink" hidden="false" collective="false" import="true" targetId="c122-d85d-f519-81ae" type="selectionEntry" />
+    <entryLink id="e7b9-75a0-5700-eb0e" name="Lord Kaldor Draigo" hidden="false" collective="false" import="true" targetId="630a-1d50-0a37-a639" type="selectionEntry" />
+    <entryLink id="db00-b971-96ba-1ba7" name="Brother-Captain Stern" hidden="false" collective="false" import="true" targetId="c701-7188-c97c-cce6" type="selectionEntry" />
+    <entryLink id="e653-39ff-b13a-74b5" name="Brotherhood Champion" hidden="false" collective="false" import="true" targetId="1cb4-ee5e-e756-5299" type="selectionEntry" />
+    <entryLink id="cd08-22f1-42d1-b0e2" name="Castellan Crowe" hidden="false" collective="false" import="true" targetId="c122-d85d-f519-81ae" type="selectionEntry" />
     <entryLink id="c1a2-ba3e-b4dc-d16f" name="Grand Master" hidden="false" collective="false" import="true" targetId="ae77-bbb6-8a07-c24b" type="selectionEntry" />
-    <entryLink id="92eb-aba6-a177-dad3" name="New EntryLink" hidden="false" collective="false" import="true" targetId="30b4-cee3-1edf-7ee5" type="selectionEntry" />
-    <entryLink id="97e1-b5b9-a016-70a9" name="New EntryLink" hidden="false" collective="false" import="true" targetId="d8c1-ae2a-0ca5-88df" type="selectionEntry" />
-    <entryLink id="135d-5b8f-17dd-d344" name="New EntryLink" hidden="false" collective="false" import="true" targetId="b7af-7b03-7dfa-e4b5" type="selectionEntry" />
-    <entryLink id="ea50-9c74-d6e2-d797" name="New EntryLink" hidden="false" collective="false" import="true" targetId="5254-e74b-2380-e119" type="selectionEntry" />
-    <entryLink id="b4da-1c17-3d75-4dc9" name="New EntryLink" hidden="false" collective="false" import="true" targetId="9790-e0f9-5343-81bc" type="selectionEntry" />
-    <entryLink id="05bc-4c32-0e62-f81e" name="New EntryLink" hidden="false" collective="false" import="true" targetId="feb0-e13f-7b59-7e07" type="selectionEntry" />
+    <entryLink id="92eb-aba6-a177-dad3" name="Grand Master Voldus" hidden="false" collective="false" import="true" targetId="30b4-cee3-1edf-7ee5" type="selectionEntry" />
+    <entryLink id="97e1-b5b9-a016-70a9" name="Interceptor Squad" hidden="false" collective="false" import="true" targetId="d8c1-ae2a-0ca5-88df" type="selectionEntry" />
+    <entryLink id="135d-5b8f-17dd-d344" name="Terminator Squad" hidden="false" collective="false" import="true" targetId="b7af-7b03-7dfa-e4b5" type="selectionEntry" />
+    <entryLink id="ea50-9c74-d6e2-d797" name="Purifier Squad" hidden="false" collective="false" import="true" targetId="5254-e74b-2380-e119" type="selectionEntry" />
+    <entryLink id="b4da-1c17-3d75-4dc9" name="Paladin Ancient" hidden="false" collective="false" import="true" targetId="9790-e0f9-5343-81bc" type="selectionEntry" />
+    <entryLink id="05bc-4c32-0e62-f81e" name="Paladin Squad" hidden="false" collective="false" import="true" targetId="feb0-e13f-7b59-7e07" type="selectionEntry" />
     <entryLink id="4d61-f94b-94f1-936d" name="Apothecary" hidden="false" collective="false" import="true" targetId="6ad2-bcea-a5bd-6da8" type="selectionEntry" />
-    <entryLink id="4f7a-efc4-0181-c9f4" name="New EntryLink" hidden="false" collective="false" import="true" targetId="45ea-60a2-7f7e-06c7" type="selectionEntry" />
-    <entryLink id="5e19-e5b2-201f-b30d" name="New EntryLink" hidden="false" collective="false" import="true" targetId="0db5-e1aa-6692-1f98" type="selectionEntry" />
-    <entryLink id="79fb-ade6-e3c1-eebb" name="New EntryLink" hidden="false" collective="false" import="true" targetId="7c6d-f81e-621d-f141" type="selectionEntry" />
-    <entryLink id="89e2-a82c-83da-7cf6" name="New EntryLink" hidden="false" collective="false" import="true" targetId="5a45-57d9-82b8-a715" type="selectionEntry" />
-    <entryLink id="c6b3-9338-e684-42b2" name="New EntryLink" hidden="false" collective="false" import="true" targetId="42dd-aa19-1dd5-80b8" type="selectionEntry" />
-    <entryLink id="c74d-cb4a-7fb2-0456" name="New EntryLink" hidden="false" collective="false" import="true" targetId="312c-43a3-f95a-3ec9" type="selectionEntry" />
+    <entryLink id="4f7a-efc4-0181-c9f4" name="Purgation Squad" hidden="false" collective="false" import="true" targetId="45ea-60a2-7f7e-06c7" type="selectionEntry" />
+    <entryLink id="5e19-e5b2-201f-b30d" name="Brotherhood Ancient" hidden="false" collective="false" import="true" targetId="0db5-e1aa-6692-1f98" type="selectionEntry" />
+    <entryLink id="79fb-ade6-e3c1-eebb" name="Nemesis Dreadknight" hidden="false" collective="false" import="true" targetId="7c6d-f81e-621d-f141" type="selectionEntry" />
+    <entryLink id="89e2-a82c-83da-7cf6" name="Land Raider" hidden="false" collective="false" import="true" targetId="5a45-57d9-82b8-a715" type="selectionEntry" />
+    <entryLink id="c6b3-9338-e684-42b2" name="Land Raider Crusader" hidden="false" collective="false" import="true" targetId="42dd-aa19-1dd5-80b8" type="selectionEntry" />
+    <entryLink id="c74d-cb4a-7fb2-0456" name="Land Raider Redeemer" hidden="false" collective="false" import="true" targetId="312c-43a3-f95a-3ec9" type="selectionEntry" />
     <entryLink id="a5ad-37ea-e594-ef20" name="Stormraven Gunship" hidden="false" collective="false" import="true" targetId="9db6-778a-09ce-4084" type="selectionEntry" />
     <entryLink id="2202-e3f3-c019-6240" name="Dreadnought" hidden="false" collective="false" import="true" targetId="38ba-4407-1cdf-bd8b" type="selectionEntry" />
     <entryLink id="46e1-6156-4979-ff52" name="Venerable Dreadnought" hidden="false" collective="false" import="true" targetId="4623-e156-ac81-26cd" type="selectionEntry" />
     <entryLink id="1350-c4c8-e22c-b9fa" name="Techmarine" hidden="false" collective="false" import="true" targetId="e15c-3096-8468-aa26" type="selectionEntry" />
-    <entryLink id="5431-bb0a-200c-05f9" name="New EntryLink" hidden="false" collective="false" import="true" targetId="ab50-d8e5-a340-28fa" type="selectionEntry" />
+    <entryLink id="5431-bb0a-200c-05f9" name="Servitors" hidden="false" collective="false" import="true" targetId="ab50-d8e5-a340-28fa" type="selectionEntry" />
     <entryLink id="6659-db85-50fa-2f32" name="Librarian" hidden="false" collective="false" import="true" targetId="1345-340b-cee3-c05e" type="selectionEntry" />
-    <entryLink id="1dd7-deca-146d-81f9" name="New EntryLink" hidden="false" collective="false" import="true" targetId="ba4b-b779-f04d-63fd" type="selectionEntry" />
-    <entryLink id="f744-c1c1-1ec1-c9db" name="New EntryLink" hidden="false" collective="false" import="true" targetId="3489-1d03-b75e-5218" type="selectionEntry" />
+    <entryLink id="1dd7-deca-146d-81f9" name="Razorback" hidden="false" collective="false" import="true" targetId="ba4b-b779-f04d-63fd" type="selectionEntry" />
+    <entryLink id="f744-c1c1-1ec1-c9db" name="Rhino" hidden="false" collective="false" import="true" targetId="3489-1d03-b75e-5218" type="selectionEntry" />
     <entryLink id="725a-9d5c-dfd2-e5e6" name="Thunderhawk Assault Gunship" hidden="false" collective="false" import="true" targetId="ad4f-aef9-b95b-10f3" type="selectionEntry" />
     <entryLink id="a5f6-c7dc-c8d7-f32f" name="Vortimer Pattern Land Raider Redeemer" hidden="false" collective="false" import="true" targetId="3217-a7cd-f0ed-2876" type="selectionEntry" />
     <entryLink id="3a31-a10e-f9a4-c28e" name="Vortimer Pattern Razorback" hidden="false" collective="false" import="true" targetId="4a36-10ef-98c0-1b85" type="selectionEntry" />
@@ -517,7 +517,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="14.0" />
+                <cost name="pts" typeId="points" value="15.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -539,7 +539,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="14.0" />
+                <cost name="pts" typeId="points" value="15.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -561,7 +561,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="14.0" />
+                <cost name="pts" typeId="points" value="15.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -583,7 +583,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="14.0" />
+                <cost name="pts" typeId="points" value="15.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -605,7 +605,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="14.0" />
+                <cost name="pts" typeId="points" value="15.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -640,7 +640,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="14.0" />
+                    <cost name="pts" typeId="points" value="15.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -661,7 +661,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="14.0" />
+                    <cost name="pts" typeId="points" value="15.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -682,7 +682,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="14.0" />
+                    <cost name="pts" typeId="points" value="15.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -1394,6 +1394,25 @@
         <cost name=" PL" typeId="e356-c769-5920-6e14" value="7.0" />
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
+      <selectionEntries>
+        <selectionEntry id="gkx-crowe-9e" name="Champion of the Purifiers (9e/10e Refresh)" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="gkx-cr-m1" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="gkx-cr-p" name="Champion of the Purifiers" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">+1 Wound (6W), Black Blade of Antwyr makes 6 Attacks at S6 AP-3 D2 (re-roll wounds), and Purifying Flame inflicts D6 MW vs INFANTRY.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="15" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
     <selectionEntry id="ae77-bbb6-8a07-c24b" name="Grand Master" hidden="false" collective="false" import="true" type="model">
       <profiles>
@@ -2662,7 +2681,7 @@
             <entryLink id="d2bd-ac47-c330-1546" name="Grey Knight Melee Weapons Single" hidden="false" collective="false" import="true" targetId="2619-cbc9-7327-dc75" type="selectionEntryGroup" />
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="points" value="41.0" />
+            <cost name="pts" typeId="points" value="44.0" />
             <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
             <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
           </costs>
@@ -2692,7 +2711,7 @@
                 <entryLink id="e103-2169-6de6-f286" name="Storm Bolter" hidden="false" collective="false" import="true" targetId="fded-edb8-1d1e-99a5" type="selectionEntry" />
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="41.0" />
+                <cost name="pts" typeId="points" value="44.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -2714,7 +2733,7 @@
                 <entryLink id="11c6-9c88-7786-b8e2" name="New EntryLink" hidden="false" collective="false" import="true" targetId="fded-edb8-1d1e-99a5" type="selectionEntry" />
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="41.0" />
+                <cost name="pts" typeId="points" value="44.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -2736,7 +2755,7 @@
                 <entryLink id="74c5-e69c-eba5-81b7" name="New EntryLink" hidden="false" collective="false" import="true" targetId="fded-edb8-1d1e-99a5" type="selectionEntry" />
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="41.0" />
+                <cost name="pts" typeId="points" value="44.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -2758,7 +2777,7 @@
                 <entryLink id="342d-7ce2-a93a-f646" name="New EntryLink" hidden="false" collective="false" import="true" targetId="fded-edb8-1d1e-99a5" type="selectionEntry" />
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="41.0" />
+                <cost name="pts" typeId="points" value="44.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -2780,7 +2799,7 @@
                 <entryLink id="d2d9-c00b-b38e-2c6e" name="New EntryLink" hidden="false" collective="false" import="true" targetId="fded-edb8-1d1e-99a5" type="selectionEntry" />
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="points" value="41.0" />
+                <cost name="pts" typeId="points" value="44.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
@@ -2821,7 +2840,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="41.0" />
+                    <cost name="pts" typeId="points" value="44.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -2843,7 +2862,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="41.0" />
+                    <cost name="pts" typeId="points" value="44.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -2865,7 +2884,7 @@
                     </entryLink>
                   </entryLinks>
                   <costs>
-                    <cost name="pts" typeId="points" value="41.0" />
+                    <cost name="pts" typeId="points" value="44.0" />
                     <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
@@ -7810,7 +7829,7 @@
       <description>You can re-roll hit rolls of 1 for friendly (Grey Knights) units within 6" of this model.</description>
     </rule>
     <rule id="c424-f335-287f-f14c" name="Rites of Banishment" hidden="false">
-      <description>When this unit manifests the Smite psychic power, it has a range of 12" rather than 18". Additionally, the target unit suffers only 1 mortal wound rather than D3 (whether or not the result of the Psychic test is more than 10) - unless the target is a Daemon in which case it suffers 3 mortal wounds instead of D3.</description>
+      <description>When this unit manifests Smite, its range is 12" and it inflicts 1 mortal wound (or 2 vs DAEMON). Non-CHARACTER units with Rites of Banishment do NOT gain bonus mortal wounds from Tide of Escalation, and if a non-CHARACTER unit casts an offensive Psychic power (Smite/Purifying Flame) during its activation, its Storm Bolters only fire as Rapid Fire 1 (half shots) that activation.</description>
     </rule>
     <rule id="c046-073b-7a50-c436" name="Combat Squads" hidden="false">
       <description>Before any models are deployed at the start of the game, if this units contains 10 models it may be split into two units, each containing 5 models.</description>
@@ -7885,7 +7904,7 @@
       <description>When manifesting or denying a psychic power, first select a model in the unit - measure range, visibility, etc. from this model. If the unit suffers Perils of the Warp, it suffers D3 mortal wounds as described in the core rules, but units within 6" with only suffer damage if the Perils of the Warp cause the last model in the manifesting unit to be slain.</description>
     </rule>
     <rule id="5a9b-93d7-3e90-9672" name="Brotherhood of Psykers" publicationId="0cc2-3545-pubN112001" page="96" hidden="false">
-      <description>If your army is Battle-forged, all PSYKERS in Grey Knight Detachments gain this ability. You can add 1 to Psychic tests and Deny the Witch tests taken for such a unit.</description>
+      <description>If your army is Battle-forged, all PSYKERS in Grey Knight Detachments gain this ability. Add 1 to Psychic tests taken for such units. In addition, GREY KNIGHTS CHARACTER units add 1 to Deny the Witch tests (non-Character squads roll Deny the Witch tests without the +1 bonus).</description>
     </rule>
     <rule id="33c5-f394-78bd-ac58" name="Rosarius" hidden="false">
       <description>This model has a 4+ invulnerable save.</description>
@@ -8352,7 +8371,7 @@
       <characteristics>
         <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">5</characteristic>
         <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">12"</characteristic>
-        <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">If manifested, the closest visible enemy unit within 12" suffers 1 mortal wounds; unless target is a Daemon, in which case it causes 3 mortal wounds.</characteristic>
+        <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">If manifested, closest visible enemy within 12" suffers 1 mortal wound (2 vs DAEMON). Non-CHARACTER squads casting offensive powers halve Storm Bolter shots that activation.</characteristic>
       </characteristics>
     </profile>
     <profile id="c61a-b479-1b4d-8638" name="Smite (Purifying Flame)" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
@@ -8552,4 +8571,11 @@
     <catalogueLink id="d31b-0c2c-bca8-1fed" name="Imperium - Inquisition" targetId="2488-8077-e80e-0039" type="catalogue" importRootEntries="false" />
     <catalogueLink id="f0ea-cceb-911a-51ba" name="Imperium - Officio Assassinorum" targetId="9232-0787-e942-91c5" type="catalogue" importRootEntries="true" />
   </catalogueLinks>
+  <rules>
+    <rule id="gkx-rule-balance" name="8.5E Grey Knights Balance Adjustments" hidden="false">
+      <description>- Tide of Shadows (8.5E): Only grants -1 to be hit if the unit is wholly within a terrain feature AND the attacker is more than 12" away.
+- Tide of Escalation (8.5E): Bonus +1 mortal wound on Smite/Purifying Flame applies only to CHARACTERs and PURIFIER Purifying Flame (not Strike/Terminator/Interceptor/Purgation Smites).
+- Stacking Mitigation Cap: A GREY KNIGHTS unit cannot benefit from both -1 to wound (e.g. Armoured Resilience) and -1 Damage (e.g. Redoubtable Defense) during the same attack sequence.</description>
+    </rule>
+  </rules>
 </catalogue>
