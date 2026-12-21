@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Talons of the Emperor" revision="58" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Talons of the Emperor" revision="59" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
   <publications>
     <publication id="0fb8-6813-pubN67796" name="Supplement: Angels of Death" />
   </publications>
@@ -126,6 +126,40 @@
                   </characteristics>
                 </profile>
               </profiles>
+            </selectionEntry>
+            <selectionEntry id="talons-sh-chamber-oblivion" name="Sisters of Silence: Chamber of Oblivion" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="talons-sh-chamber-oblivion-max" type="max" />
+              </constraints>
+              <profiles>
+                <profile id="talons-sh-oblivion-prof" name="Chamber of Oblivion — Witch-Hunter Vanguard" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Anathema Psykana-led Talons host built around Silent Sisterhood battlelines. Friendly ANATHEMA PSYKANA units add 1 to hit rolls against PSYKER and CHARACTER units; PROSECUTORS count each model as 2 models when determining objective control; and NULL-MAIDEN RHINOs may make a 6" pre-game Scout move before the first battle round.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-sh-silver-hunt" name="Sisters of Silence: Convent of the Silver Hunt" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="talons-sh-silver-hunt-max" type="max" />
+              </constraints>
+              <profiles>
+                <profile id="talons-sh-silver-prof" name="Convent of the Silver Hunt — Relentless Pursuit" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Fast-striking Sisterhood hunting cadres. Friendly WITCHSEEKERS, VIGILATORS, PURSUERS, OBLIVION KNIGHTS, and NULL-RIDERS add 1" to Move and Charge rolls, re-roll hit rolls of 1 in melee, and subtract 1 from ranged hit rolls targeting ANATHEMA PSYKANA units receiving the benefit of cover.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>

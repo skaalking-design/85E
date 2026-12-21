@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="a055-7a77-028e-ea5a" name="Chaos - Chaos Space Marines" revision="156" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="a055-7a77-028e-ea5a" name="Chaos - Chaos Space Marines" revision="157" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="cb54-c035-pubN85174" name="Escalation" />
     <publication id="cb54-c035-pubN125652" name="Codex: Heretic Astartes - Chaos Space Marines" />
@@ -31183,6 +31183,69 @@ Restrictions:
             <modifier type="set" field="hidden" value="true">
               <conditions>
                 <condition childId="chaos-legion-thousand-sons" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-bl-warband-group" name="Black Legion Warband / Spearhead" hidden="false" collective="false" import="true" targetId="chaos-bl-warband-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="37cd-2830-725b-a321" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-iw-company-group" name="Iron Warriors Grand Company" hidden="false" collective="false" import="true" targetId="chaos-iw-company-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="a1b3-96fc-29f6-d3b1" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-we-warband-group" name="World Eaters Butcherhorde" hidden="false" collective="false" import="true" targetId="chaos-we-warband-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="e536-b475-827e-e3cf" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-nl-claw-group" name="Night Lords Claw / Terror Company" hidden="false" collective="false" import="true" targetId="chaos-nl-claw-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="01f7-d7f1-be88-b861" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-ec-host-group" name="Emperor's Children Millennial Host" hidden="false" collective="false" import="true" targetId="chaos-ec-host-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="51f6-1db1-3e75-3d4b" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-al-cell-group" name="Alpha Legion Harrowgroup / Cell" hidden="false" collective="false" import="true" targetId="chaos-al-cell-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="9b8a-fb30-b445-3049" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink id="chaos-options-chaos-wb-host-group" name="Word Bearers Host / Covenant" hidden="false" collective="false" import="true" targetId="chaos-wb-host-group" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition childId="2482-8e16-78b0-e9cd" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
               </conditions>
             </modifier>
           </modifiers>
@@ -88842,6 +88905,548 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
               </characteristics>
             </profile>
           </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-bl-warband-group" name="Black Legion Warband / Spearhead" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-warband-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-bl-bringers" name="Bringers of Despair (Abaddon's First Company)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-bringers-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-bl-bringers-prof" name="Ezekarion Shock Terminators" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BLACK LEGION TERMINATOR units add 1 to hit rolls during the battle round they arrive from reserves, and gain +1 Attack on the charge while within 6" of Abaddon or a BLACK LEGION CHAOS LORD.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-bl-hounds" name="Hounds of Abaddon (Khorne Vanguard)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-hounds-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-bl-hounds-prof" name="Blood-Sworn Reavers" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BLACK LEGION units with the MARK OF KHORNE add 1" to Advance and Charge rolls and re-roll wound rolls of 1 in melee against IMPERIUM units.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-bl-cyclops" name="Sons of the Cyclops (Sorcerous Cabal)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-cyclops-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-bl-cyclops-prof" name="Cabal of the Crimson Eye" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BLACK LEGION SORCERER and MARK OF TZEENTCH units add 1 to Psychic tests, and enemy PSYKERS within 18" subtract 1 from Deny the Witch tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-bl-thrice" name="The Thrice-Cursed (Ironbound Despoilers)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-thrice-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-bl-thrice-prof" name="Relentless Black Crusaders" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BLACK LEGION INFANTRY add 1 to Leadership (including Rally tests) and improve the AP of Rapid Fire bolters and combi-bolters by 1 when targeting enemies within 12".</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-bl-torn" name="The Torn Banner (Void-Raiders)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-bl-torn-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-bl-torn-prof" name="Spearhead Drop-Assaulters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BLACK LEGION units disembarking from a Transport or arriving from reserves add 1 to ranged hit rolls until the end of that activation.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-iw-company-group" name="Iron Warriors Grand Company" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-iw-company-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-iw-1st" name="1st Grand Company — Siegebreakers" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-iw-1st-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-iw-1st-prof" name="Wall-Breakers of Medrengard" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly IRON WARRIORS HEAVY SUPPORT and Artillery units add 1 to wound rolls against VEHICLE and FORTIFICATION targets, and ignore enemy cover bonuses to saving throws.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-iw-3rd" name="3rd Grand Company — Daemon-Forge Brotherhood" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-iw-3rd-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-iw-3rd-prof" name="Masters of the Iron Forge" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly IRON WARRIORS DAEMON ENGINE and OBLITERATOR units within 6" of a WARPSMITH add 1 to hit rolls (ranged or melee, chosen per activation), and Warpsmiths repair +1 additional wound.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-iw-4th" name="4th Grand Company — Trench Bastion" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-iw-4th-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-iw-4th-prof" name="Unbreakable Siege Line" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly IRON WARRIORS INFANTRY units receiving the benefit of cover add 1 to armour saving throws against Blast weapons and automatically pass Suppressive Fire and Pinning Fire Leadership tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-iw-7th" name="7th Grand Company — Ironclad Armada" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-iw-7th-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-iw-7th-prof" name="Armoured Siege Column" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly IRON WARRIORS VEHICLE units worsen incoming enemy AP bonuses from Side Vehicle Facing by 1 (to a minimum of 0) and add 1 to Vehicle Ram impact rolls.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-we-warband-group" name="World Eaters Butcherhorde" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-we-warband-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-we-skulltakers" name="The Skulltakers (Zhufor's Chosen)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-we-skulltakers-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-we-skulltakers-prof" name="Trophy-Hunters of Khorne" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORLD EATERS TERMINATOR and CHARACTER units add 1 to wound rolls against enemy CHARACTER and MONSTER units. Each time a Character in this warband destroys an enemy Character, it gains +1 Attack for the rest of the battle.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-we-331" name="Gladiator Cadre 331" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-we-331-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-we-331-prof" name="Pit-Fighters of the Conqueror" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORLD EATERS units may perform Heroic Interventions up to 3" (6" for CHARACTERs) and re-roll hit rolls of 1 in melee when attacking a unit that has already fought this battle round.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-we-disciples" name="The Blood Disciples (Daemonkin Stampede)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-we-disciples-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-we-disciples-prof" name="Warp-Crazed Slaughterpack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORLD EATERS POSSESSED, EIGHTBOUND, and KHORNE BERZERKER units add 1" to Charge rolls and gain a 6+ Feel No Pain (5+ while within 6" of a DAEMON PRINCE or DARK APOSTLE).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-we-void" name="Void-Butchers (Breacher Assault)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-we-void-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-we-void-prof" name="Armoured Shock Raiders" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORLD EATERS units disembarking from a Transport or arriving from reserves improve the AP characteristic of their melee weapons by 1 on a round in which they charge.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-nl-claw-group" name="Night Lords Claw / Terror Company" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-nl-claw-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-nl-eyes" name="The Bleeding Eyes (Raptor Cult)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-nl-eyes-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-nl-eyes-prof" name="Terror from Above" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly NIGHT LORDS JUMP PACK units (Raptors, Warp Talons, Lords) add 1" to Charge rolls, re-roll hit rolls of 1 on the round they arrive from reserves, and impose an additional -1 Leadership within 6".</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-nl-atramentar" name="The Atramentar (First Company)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-nl-atramentar-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-nl-atramentar-prof" name="Butchers in Midnight Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly NIGHT LORDS TERMINATOR units subtract 1 from enemy melee hit rolls against them, and enemy units that suffer casualties from them in melee must take an immediate Morale test at -1 Leadership.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-nl-kyroptera" name="The Kyroptera (Shadow Assassins)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-nl-kyroptera-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-nl-kyroptera-prof" name="Cloaked Stalkers of Nostramo" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly NIGHT LORDS INFANTRY units in cover subtract 1 from enemy ranged hit rolls from more than 12" away, and NIGHT LORDS CHARACTERs may target enemy CHARACTERs in melee even if not the closest model.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-nl-skintakers" name="The Skin-Takers (Fearmongers)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-nl-skintakers-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-nl-skintakers-prof" name="Prey Upon the Broken" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">When friendly NIGHT LORDS units attack a Broken, Suppressed, or Pinned enemy unit, add 1 to wound rolls and improve melee AP by 1.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-ec-host-group" name="Emperor's Children Millennial Host" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-ec-host-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-ec-kakophoni" name="The Kakophoni (Noise Cult)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-ec-kakophoni-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-ec-kakophoni-prof" name="Choir of Discordant Ruin" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly NOISE MARINES and Sonic Weapons add 6" to their Range characteristic (minimum 18"), and enemy INFANTRY units hit by Sonic Weapons subtract 1 from Suppressive Fire and Pinning Fire Leadership tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-ec-phoenix" name="The Phoenix Conclave (Palatine Duelists)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-ec-phoenix-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-ec-phoenix-prof" name="Blade-Masters of Chemos" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly EMPEROR'S CHILDREN CHARACTER, CHOSEN, and TERMINATOR units re-roll wound rolls of 1 in melee, and unmodified melee hit rolls of 6 score 1 additional hit.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-ec-bliss" name="The Blissbinders (Stim-Driven Outriders)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-ec-bliss-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-ec-bliss-prof" name="Combat Elixir Surge" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly EMPEROR'S CHILDREN BIKER, CAVALRY, and FAST ATTACK units may Advance and still shoot Assault weapons at +1 to hit or declare a charge in the same battle round.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-ec-choir" name="The Flawless Choir (Perfectionists)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-ec-choir-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-ec-choir-prof" name="Sublime Poise" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly EMPEROR'S CHILDREN units within 6" of an objective marker or friendly CHARACTER add 1 to armour saving throws in melee and add 1 to Rally tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-al-cell-group" name="Alpha Legion Harrowgroup / Cell" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-al-cell-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-al-unsung" name="The Unsung (Forward Infiltrators)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-al-unsung-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-al-unsung-prof" name="Ghost Operatives" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">During deployment, up to 2 friendly ALPHA LEGION INFANTRY units may deploy anywhere on the battlefield more than 9" from the enemy deployment zone (or make a 6" pre-game Scout move).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-al-serpent" name="Cell of the Three-Headed Serpent" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-al-serpent-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-al-serpent-prof" name="Saboteur &amp; Counter-Intel Network" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy reinforcements cannot set up within 12" of friendly ALPHA LEGION CHARACTERs. Once per battle round, you may increase the CP cost of an enemy Stratagem used within 18" of a friendly CHARACTER by 1 CP.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-al-headhunter" name="Headhunter Cadre (Marksman Cell)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-al-headhunter-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-al-headhunter-prof" name="Banestrike Munitions" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Bolters, Combi-bolters, and Autocannons equipped by ALPHA LEGION INFANTRY ignore cover bonuses to saves and improve their AP by 1 on unmodified wound rolls of 6.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-al-shroud" name="Shroud of Deceit (Misdirection Cell)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-al-shroud-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-al-shroud-prof" name="Phantom Redeployment" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">After deployment (before the first battle round), redeploy up to 2 friendly ALPHA LEGION units. Units that did not move count as receiving the benefit of cover against attacks from more than 18" away.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="chaos-wb-host-group" name="Word Bearers Host / Covenant" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-wb-host-group-max" type="max" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="chaos-wb-sanctified" name="The Sanctified (Daemon-Possessed Host)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-wb-sanctified-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-wb-sanctified-prof" name="Vessels of the Pantheon" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORD BEARERS POSSESSED, OBLITERATORS, and DAEMON ENGINE units add 1 to wound rolls on a round they charge and gain a 5+ invulnerable save (4+ against Psychic mortal wounds).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-wb-covenant" name="Conclave of the Dark Covenant" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-wb-covenant-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-wb-covenant-prof" name="Apostles of the Primordial Truth" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORD BEARERS DARK APOSTLES and SORCERERS add 1 to Prayer and Psychic test rolls, and friendly CULTIST and TRAITOR GUARD units within 9" automatically pass Morale and Broken tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-wb-ashen" name="The Ashen Circle (Iconoclast Destroyers)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-wb-ashen-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-wb-ashen-prof" name="Purge the False Creed" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORD BEARERS JUMP PACK and Flamer-equipped units may re-roll rolls of 1 or 2 when determining the number of shots for Flamer weapons, and gain +1 Attack on the charge against IMPERIUM units.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="chaos-wb-choir" name="The Unholy Choir (Cult Demagogues)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="chaos-wb-choir-max" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="chaos-wb-choir-prof" name="Frenzied Zealots" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly WORD BEARERS CULTIST and ACCURSED CULTIST units add 1 to melee Attacks while within 6" of a HERETIC ASTARTES unit, and once per battle may restore D3 destroyed models at the start of their activation.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
