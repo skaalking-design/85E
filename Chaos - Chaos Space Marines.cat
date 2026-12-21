@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="a055-7a77-028e-ea5a" name="Chaos - Chaos Space Marines" revision="159" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="a055-7a77-028e-ea5a" name="Chaos - Chaos Space Marines" revision="160" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="cb54-c035-pubN85174" name="Escalation" />
     <publication id="cb54-c035-pubN125652" name="Codex: Heretic Astartes - Chaos Space Marines" />
@@ -31247,6 +31247,76 @@ Restrictions:
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
                   </costs>
                 </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-armoured-spearhead" name="Armoured Spearhead" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-armoured-spearhead" name="Armoured Spearhead" hidden="false" targetId="chaos-rule-tactic-armoured-spearhead" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-disciplined-overwatch" name="Disciplined Overwatch" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-disciplined-overwatch" name="Disciplined Overwatch" hidden="false" targetId="chaos-rule-tactic-disciplined-overwatch" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-shock-assault-vanguard" name="Shock Assault Vanguard" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-shock-assault-vanguard" name="Shock Assault Vanguard" hidden="false" targetId="chaos-rule-tactic-shock-assault-vanguard" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-relentless-marksmen" name="Relentless Marksmen" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-relentless-marksmen" name="Relentless Marksmen" hidden="false" targetId="chaos-rule-tactic-relentless-marksmen" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-masters-of-flame" name="Masters of Flame" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-masters-of-flame" name="Masters of Flame" hidden="false" targetId="chaos-rule-tactic-masters-of-flame" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-feigned-retreat" name="Feigned Retreat" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-feigned-retreat" name="Feigned Retreat" hidden="false" targetId="chaos-rule-tactic-feigned-retreat" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-tactic-sapper-doctrine" name="Sapper Doctrine" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-tactic-sapper-doctrine" name="Sapper Doctrine" hidden="false" targetId="chaos-rule-tactic-sapper-doctrine" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
               </selectionEntries>
             </selectionEntryGroup>
             <selectionEntryGroup id="chaos-group-custom-mutations" name="5B. Custom Mutations" hidden="false" collective="false" import="true">
@@ -31397,6 +31467,66 @@ Restrictions:
                 <selectionEntry id="chaos-entry-mutation-chameleonic-hide" name="Chameleonic Hide" hidden="false" collective="false" import="true" type="upgrade">
                   <infoLinks>
                     <infoLink id="chaos-info-mutation-chameleonic-hide" name="Chameleonic Hide" hidden="false" targetId="chaos-rule-mutation-chameleonic-hide" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-digitigrade-limbs" name="Digitigrade Limbs" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-digitigrade-limbs" name="Digitigrade Limbs" hidden="false" targetId="chaos-rule-mutation-digitigrade-limbs" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-chitinous-plating" name="Chitinous Plating" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-chitinous-plating" name="Chitinous Plating" hidden="false" targetId="chaos-rule-mutation-chitinous-plating" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-rending-claws" name="Rending Claws" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-rending-claws" name="Rending Claws" hidden="false" targetId="chaos-rule-mutation-rending-claws" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-corrosive-ichor" name="Corrosive Ichor" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-corrosive-ichor" name="Corrosive Ichor" hidden="false" targetId="chaos-rule-mutation-corrosive-ichor" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-spore-shroud" name="Spore-Shroud" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-spore-shroud" name="Spore-Shroud" hidden="false" targetId="chaos-rule-mutation-spore-shroud" type="rule" />
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="chaos-entry-mutation-psychic-conduit" name="Psychic Conduit" hidden="false" collective="false" import="true" type="upgrade">
+                  <infoLinks>
+                    <infoLink id="chaos-info-mutation-psychic-conduit" name="Psychic Conduit" hidden="false" targetId="chaos-rule-mutation-psychic-conduit" type="rule" />
                   </infoLinks>
                   <costs>
                     <cost name="pts" typeId="points" value="0" />
@@ -91137,6 +91267,45 @@ At the beginning of a friendly WORD BEARERS DARK APOSTLE or MASTER OF POSSESSION
 - Infernal Fervour: One friendly WORD BEARERS INFANTRY unit within 6" gains +1 Attack during its next Fight activation this battle round.
 - Unholy Protection: One friendly WORD BEARERS unit within 6" gains a 6+ roll to ignore lost wounds until the end of the battle round.
 A unit may benefit from only one Offering at a time.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-armoured-spearhead" name="Armoured Spearhead" hidden="false">
+      <description>VEHICLES (including DREADNOUGHTS / HELBRUTES) with this tactic add 1" to their Move characteristic and do not suffer the -1 penalty to hit rolls for moving and firing Heavy weapons.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-disciplined-overwatch" name="Disciplined Overwatch" hidden="false">
+      <description>Models with this tactic hit on unmodified hit rolls of 5+ when firing Overwatch (instead of 6+). Once per enemy turn, one unit with this tactic may fire Overwatch without spending Command Points.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-shock-assault-vanguard" name="Shock Assault Vanguard" hidden="false">
+      <description>Units with this tactic arriving from Reserves or Deep Strike add 1 to Charge rolls made on that turn, and enemy units cannot fire Overwatch against them during that turn.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-relentless-marksmen" name="Relentless Marksmen" hidden="false">
+      <description>INFANTRY units with this tactic ignore the -1 penalty for moving and firing Heavy weapons (provided they did not Advance), and re-roll unmodified hit rolls of 1 when shooting in a turn in which they remained stationary.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-masters-of-flame" name="Masters of Flame" hidden="false">
+      <description>You may re-roll the dice when determining the number of attacks made by Flame weapons equipped by models with this tactic, and add 1 to wound rolls made by Flame weapons against INFANTRY units.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-feigned-retreat" name="Feigned Retreat" hidden="false">
+      <description>Units with this tactic are eligible to shoot during a turn in which they Fell Back, but subtract 1 from hit rolls for those shooting attacks.</description>
+    </rule>
+    <rule id="chaos-rule-tactic-sapper-doctrine" name="Sapper Doctrine" hidden="false">
+      <description>Ranged attacks made by models with this tactic ignore the benefit of Cover for the target unit. Additionally, unmodified wound rolls of 6 made with ranged attacks against VEHICLES or BUILDINGS improve the attack's Armour Penetration by 1.</description>
+    </rule>
+    <rule id="chaos-rule-mutation-digitigrade-limbs" name="Digitigrade Limbs" hidden="false">
+      <description>Add 1" to the Move characteristic of models with this Mutation, and add 1 to Charge rolls made for units with this Mutation.</description>
+    </rule>
+    <rule id="chaos-rule-mutation-chitinous-plating" name="Chitinous Plating" hidden="false">
+      <description>Incoming ranged attacks with an Armour Penetration characteristic of -1 are treated as AP 0 when allocated to INFANTRY models with this Mutation.</description>
+    </rule>
+    <rule id="chaos-rule-mutation-rending-claws" name="Rending Claws" hidden="false">
+      <description>Unmodified wound rolls of 6 made for melee attacks by models with this Mutation improve that attack's Armour Penetration by 2 (or add 1 to Damage if the weapon already has AP -3 or better).</description>
+    </rule>
+    <rule id="chaos-rule-mutation-corrosive-ichor" name="Corrosive Ichor" hidden="false">
+      <description>Each time an INFANTRY or BIKER model with this Mutation is destroyed as a result of a melee attack, roll a D6: on a 5+, the attacking unit suffers 1 mortal wound after resolving its attacks.</description>
+    </rule>
+    <rule id="chaos-rule-mutation-spore-shroud" name="Spore-Shroud" hidden="false">
+      <description>Enemy units must subtract 1 from Charge rolls made against any unit with this Mutation.</description>
+    </rule>
+    <rule id="chaos-rule-mutation-psychic-conduit" name="Psychic Conduit" hidden="false">
+      <description>PSYKERS with this Mutation add 6" to the range of their psychic powers (except Smite) and add 1 to Deny the Witch tests.</description>
     </rule>
   </sharedRules>
   <sharedProfiles>
