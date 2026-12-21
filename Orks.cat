@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="546f-f41f-ee49-180c" name="Orks" revision="82" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="546f-f41f-ee49-180c" name="Orks" revision="83" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="11b5-77b9-pubN65537" name="Codex: Orks" />
   </publications>
@@ -3967,7 +3967,7 @@ When rolling to wound this unit, use the Big Mek’s Toughness while it is on th
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">1</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -12769,7 +12769,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -16927,7 +16927,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                     <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                   </characteristics>
                 </profile>
                 <profile id="05d9-3a1f-7358-3c4a" name="Supa-Gatler" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -19027,7 +19027,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -19072,7 +19072,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -19118,7 +19118,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -20377,7 +20377,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -22148,7 +22148,7 @@ hit roll. </characteristic>
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="eb57-e0d8-0970-9d49" name="Krusha Kannon - Tankhamma shell" publicationId="be22-4c1d-1c01-d7ef" page="9" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -23625,7 +23625,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -25017,7 +25017,7 @@ The Piggyback Grot does not change the model's keywords.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-grotboss-model-0-upgrade-4-choice-3-ability-0" name="Stikkbombs" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -25152,7 +25152,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -26489,7 +26489,7 @@ Each selected unit may choose a different ability.
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -26831,7 +26831,7 @@ Each selected unit may choose a different ability.
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -26915,7 +26915,7 @@ Each selected unit may choose a different ability.
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -26953,7 +26953,7 @@ Each selected unit may choose a different ability.
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -27383,7 +27383,7 @@ This movement cannot end within Engagement Range of an enemy unit and does not c
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -27755,7 +27755,7 @@ This movement cannot end within Engagement Range of an enemy unit and does not c
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -29560,7 +29560,7 @@ If the nearby character is equipped with Mega Armour or a Mek-Walka, the Megagro
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -29627,7 +29627,7 @@ If the nearby character is equipped with Mega Armour or a Mek-Walka, the Megagro
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-megagrots-model-0-slot-0-choice-5-weapon-1" name="Kombi-Rokkit — Rokkit" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -29637,7 +29637,7 @@ If the nearby character is equipped with Mega Armour or a Mek-Walka, the Megagro
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -30188,7 +30188,7 @@ If this unit did not move during its Move/Shoot/Psychic activation, it may re-ro
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -30513,7 +30513,7 @@ If this unit did not move during its Move/Shoot/Psychic activation, it may re-ro
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -30529,7 +30529,7 @@ If this unit did not move during its Move/Shoot/Psychic activation, it may re-ro
           <selectionEntries>
             <selectionEntry id="orkx-unit-grot-vetrunz-upgrade-6-choice-0" name="'Eavy Scrap Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="12" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -30553,7 +30553,7 @@ If this unit did not move during its Move/Shoot/Psychic activation, it may re-ro
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-vetrunz-upgrade-6-choice-1" name="Camo Cloaks" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -30577,7 +30577,7 @@ If this unit did not move during its Move/Shoot/Psychic activation, it may re-ro
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-vetrunz-upgrade-6-choice-2" name="Extra Stikkbombs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="5" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -32854,7 +32854,7 @@ If this unit successfully charges the selected target, add 1 to the Damage chara
           <selectionEntries>
             <selectionEntry id="orkx-unit-boingrot-bounderz-upgrade-2-choice-0" name="Extra Scrap Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="12" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -32878,7 +32878,7 @@ If this unit successfully charges the selected target, add 1 to the Damage chara
             </selectionEntry>
             <selectionEntry id="orkx-unit-boingrot-bounderz-upgrade-2-choice-1" name="Heavy Squig Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="20" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -32902,7 +32902,7 @@ If this unit successfully charges the selected target, add 1 to the Damage chara
             </selectionEntry>
             <selectionEntry id="orkx-unit-boingrot-bounderz-upgrade-2-choice-2" name="Reinforced Saddles" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -32967,7 +32967,7 @@ If this unit successfully charges the selected target, add 1 to the Damage chara
             </selectionEntry>
             <selectionEntry id="orkx-unit-boingrot-bounderz-upgrade-3-choice-2" name="Spiked Squig Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34470,7 +34470,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-2-choice-1" name="Swiftfang Hounds" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34494,7 +34494,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-2-choice-2" name="Razorjaw Hounds" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34518,7 +34518,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-2-choice-3" name="Venomfang Hounds" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34542,7 +34542,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-2-choice-4" name="Ironhide Hounds" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="12" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34566,7 +34566,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-2-choice-5" name="Cyber-Hounds" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34604,7 +34604,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
           <selectionEntries>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-4-choice-0" name="Scrap Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -34662,7 +34662,7 @@ In addition, if the Pack Boss is equipped with a Huntin' Horn, friendly ALIEN DO
             </selectionEntry>
             <selectionEntry id="orkx-unit-grot-alien-dog-riders-upgrade-4-choice-3" name="Explosive Collars" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="6" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -35435,7 +35435,7 @@ For each embarked model, roll one D6. On a 1, that model is slain as it is crush
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -35457,7 +35457,7 @@ For each embarked model, roll one D6. On a 1, that model is slain as it is crush
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -35552,7 +35552,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">*</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                                 <profile id="orkx-unit-gargantuan-spider-howdah-choice-0-weapons-choice-7-ability-0" name="Smasha Gun" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -35666,7 +35666,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -35688,7 +35688,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -35783,7 +35783,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">*</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                                 <profile id="orkx-unit-gargantuan-spider-howdah-choice-1-weapons-choice-7-ability-0" name="Smasha Gun" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -35821,7 +35821,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-gargantuan-spider-howdah-choice-2-ability-0" name="Artillery Howdah" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -35897,7 +35897,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -35919,7 +35919,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -36043,7 +36043,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">*</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                                 <profile id="orkx-unit-gargantuan-spider-howdah-choice-2-weapons-choice-8-ability-0" name="Smasha Gun" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -36177,7 +36177,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -36199,7 +36199,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                               </profiles>
@@ -36294,7 +36294,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                                     <characteristic name="S" typeId="59b1-319e-ec13-d466">*</characteristic>
                                     <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
                                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                                   </characteristics>
                                 </profile>
                                 <profile id="orkx-unit-gargantuan-spider-howdah-choice-3-weapons-choice-7-ability-0" name="Smasha Gun" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -37442,7 +37442,7 @@ However, if a Buggy benefiting from this ability Advances, roll one D6 after com
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -37464,7 +37464,7 @@ However, if a Buggy benefiting from this ability Advances, roll one D6 after com
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -37880,7 +37880,7 @@ However, if a Buggy benefiting from this ability Advances, roll one D6 after com
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -38673,7 +38673,7 @@ This penalty does not apply if the Wagon has a Reinforced Passenger Compartment 
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -38692,7 +38692,7 @@ This penalty does not apply if the Wagon has a Reinforced Passenger Compartment 
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-looted-grot-wagon-model-0-slot-0-choice-5-weapon-1" name="Grot Boom Tube — Krak" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -38824,7 +38824,7 @@ This penalty does not apply if the Wagon has a Reinforced Passenger Compartment 
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -38843,7 +38843,7 @@ This penalty does not apply if the Wagon has a Reinforced Passenger Compartment 
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-looted-grot-wagon-model-0-slot-1-choice-5-weapon-1" name="Grot Boom Tube — Krak" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -42115,7 +42115,7 @@ For each Trophy token, add 1 to the unit's Leadership characteristic, to a maxim
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -42435,7 +42435,7 @@ For each Trophy token, add 1 to the unit's Leadership characteristic, to a maxim
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -42964,7 +42964,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -43307,7 +43307,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -43333,7 +43333,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-5-choice-1" name="Ironhide Squighogs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="12" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43350,7 +43350,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-5-choice-2" name="Razorjaw Squighogs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43367,7 +43367,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-5-choice-3" name="Thunderhorn Squighogs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="12" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43384,7 +43384,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-5-choice-4" name="Swiftfang Squighogs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43401,7 +43401,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-5-choice-5" name="Madcap Squighogs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43507,7 +43507,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
           <selectionEntries>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-0" name="Reinforced Saddles" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43531,7 +43531,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-1" name="Spiked Harnesses" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43555,7 +43555,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-2" name="Squig Feed Bags" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="8" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43579,7 +43579,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-3" name="Beastbone Armour" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43603,7 +43603,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-4" name="Trophy Racks" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="5" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -43627,7 +43627,7 @@ On a 6, the unit automatically passes the test instead.</characteristic>
             </selectionEntry>
             <selectionEntry id="orkx-unit-squighog-boyz-upgrade-7-choice-5" name="Hunting Nets" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="10" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -44901,7 +44901,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -44920,7 +44920,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-hunta-rig-model-0-slot-0-choice-1-weapon-1" name="Kannon (Shell)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -44949,7 +44949,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -45132,7 +45132,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -45791,7 +45791,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -45810,7 +45810,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-kill-rig-model-0-slot-0-choice-1-weapon-1" name="Kannon (Shell)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -45839,7 +45839,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -45977,7 +45977,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">9</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -46070,7 +46070,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -46727,7 +46727,7 @@ Extra Spiky Bitz (+10 pts): Each time an enemy unit finishes a charge move withi
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -47720,7 +47720,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -47887,7 +47887,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -47933,7 +47933,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -48719,7 +48719,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -48738,7 +48738,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">2D6</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-5</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -48765,7 +48765,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -48784,7 +48784,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">9</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -49666,7 +49666,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -49742,7 +49742,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-wartrakk-model-0-slot-0-choice-4-weapon-1" name="Kannon (Shell)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -49781,7 +49781,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -49829,7 +49829,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                         <profile id="orkx-unit-wartrakk-model-0-slot-0-choice-7-weapon-1" name="Skorcha" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -49955,7 +49955,7 @@ Only one unit may be designated as Super Runts.</characteristic>
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -51686,7 +51686,7 @@ In addition, once per battle, at the start of the Charge and Fight phase, select
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -52292,7 +52292,7 @@ Ignore destroyed models in this unit for Morale purposes, and this unit automati
           <selectionEntries>
             <selectionEntry id="orkx-unit-bomb-squigs-breed-nitro" name="Nitro-Fed Squigs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="3" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -52313,7 +52313,7 @@ Ignore destroyed models in this unit for Morale purposes, and this unit automati
             </selectionEntry>
             <selectionEntry id="orkx-unit-bomb-squigs-breed-armoured" name="Scrap-Plated Squigs" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="5" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -52334,7 +52334,7 @@ Ignore destroyed models in this unit for Morale purposes, and this unit automati
             </selectionEntry>
             <selectionEntry id="orkx-unit-bomb-squigs-breed-hairtrigger" name="Hair-Trigger Fuses" type="upgrade" hidden="false" collective="false" import="true">
               <costs>
-                <cost name="pts" typeId="points" value="0" />
+                <cost name="pts" typeId="points" value="5" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
@@ -53913,7 +53913,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -54402,7 +54402,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -54421,7 +54421,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="orkx-unit-grot-vetrunz-pool-special-weapons-1-choice-1-weapon-1" name="Grot Boom Tube — Krak" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -54555,7 +54555,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -54943,7 +54943,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
           </profiles>
