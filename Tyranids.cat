@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="4bf0-218c-e86a-59bf" name="Tyranids" revision="68" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="4bf0-218c-e86a-59bf" name="Tyranids" revision="69" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="7150-5917-pubN65537" name="Codex: Tyranids" />
   </publications>
@@ -509,14 +509,14 @@
               </modifiers>
               <characteristics>
                 <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
                 <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
-                <characteristic name="S" typeId="2218-aa3c-265f-2939">6</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">7</characteristic>
                 <characteristic name="T" typeId="9c9f-9774-a358-3a39">7</characteristic>
-                <characteristic name="W" typeId="f330-5e6e-4110-0978">8</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">9</characteristic>
                 <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
                 <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">6</characteristic>
-                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -643,25 +643,25 @@
             <characteristic name="BS" typeId="381b-eb28-74c3-df5f">*</characteristic>
             <characteristic name="S" typeId="2218-aa3c-265f-2939">7</characteristic>
             <characteristic name="T" typeId="9c9f-9774-a358-3a39">8</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">12</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">13</characteristic>
             <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">*</characteristic>
             <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">6</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
         <profile id="4efd-944b-5bcf-e501" name="Exocrine (1)" hidden="false" typeId="2931-0d83-bea3-6634" typeName="Stat Damage - WS, BS &amp; A">
           <characteristics>
-            <characteristic name="Remaining W" typeId="6309-3e37-0827-cc64">7-12+</characteristic>
+            <characteristic name="Remaining W" typeId="6309-3e37-0827-cc64">7-13+</characteristic>
             <characteristic name="WS" typeId="1c5e-313e-94ec-ff6e">4+</characteristic>
-            <characteristic name="BS" typeId="7596-6a24-519d-a423">4+</characteristic>
-            <characteristic name="Attacks" typeId="25b4-cf74-ff1b-a6c4">3</characteristic>
+            <characteristic name="BS" typeId="7596-6a24-519d-a423">3+</characteristic>
+            <characteristic name="Attacks" typeId="25b4-cf74-ff1b-a6c4">4</characteristic>
           </characteristics>
         </profile>
         <profile id="611f-066b-655a-14a4" name="Exocrine (2)" hidden="false" typeId="2931-0d83-bea3-6634" typeName="Stat Damage - WS, BS &amp; A">
           <characteristics>
             <characteristic name="Remaining W" typeId="6309-3e37-0827-cc64">4-6</characteristic>
             <characteristic name="WS" typeId="1c5e-313e-94ec-ff6e">4+</characteristic>
-            <characteristic name="BS" typeId="7596-6a24-519d-a423">5+</characteristic>
+            <characteristic name="BS" typeId="7596-6a24-519d-a423">4+</characteristic>
             <characteristic name="Attacks" typeId="25b4-cf74-ff1b-a6c4">D3</characteristic>
           </characteristics>
         </profile>
@@ -669,7 +669,7 @@
           <characteristics>
             <characteristic name="Remaining W" typeId="6309-3e37-0827-cc64">1-3</characteristic>
             <characteristic name="WS" typeId="1c5e-313e-94ec-ff6e">5+</characteristic>
-            <characteristic name="BS" typeId="7596-6a24-519d-a423">5+</characteristic>
+            <characteristic name="BS" typeId="7596-6a24-519d-a423">4+</characteristic>
             <characteristic name="Attacks" typeId="25b4-cf74-ff1b-a6c4">1</characteristic>
           </characteristics>
         </profile>
@@ -912,7 +912,7 @@
                 <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
                 <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
                 <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
-                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">5+/5++</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+/5++</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1460,11 +1460,11 @@
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">*</characteristic>
             <characteristic name="BS" typeId="381b-eb28-74c3-df5f">*</characteristic>
             <characteristic name="S" typeId="2218-aa3c-265f-2939">6</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">7</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">8</characteristic>
             <characteristic name="W" typeId="f330-5e6e-4110-0978">12</characteristic>
             <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
             <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+/4++</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+/4++</characteristic>
           </characteristics>
         </profile>
         <profile id="0334-f709-6b83-9bae" name="Hive Tyrant (1)" hidden="false" typeId="1d35-9cf8-74f1-32c4" typeName="Stat Damage - M, WS &amp; BS">
@@ -3723,7 +3723,7 @@
                     <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
                     <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
                     <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
-                    <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
                     <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
                     <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
                     <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
@@ -3822,7 +3822,7 @@
                     <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
                     <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
                     <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
-                    <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
                     <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
                     <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
                     <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
@@ -4025,17 +4025,17 @@
             <characteristic name="BS" typeId="381b-eb28-74c3-df5f">*</characteristic>
             <characteristic name="S" typeId="2218-aa3c-265f-2939">*</characteristic>
             <characteristic name="T" typeId="9c9f-9774-a358-3a39">8</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">14</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">15</characteristic>
             <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">*</characteristic>
             <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
         <profile id="530a-ba9a-b63d-ae76" name="Tyrannofex (1)" hidden="false" typeId="e396-53ae-c9e0-c11e" typeName="Stat Damage - BS, S &amp; A">
           <characteristics>
-            <characteristic name="Remaining W" typeId="8bf4-ca65-4139-ab79">8-14+</characteristic>
-            <characteristic name="BS" typeId="64d2-8017-da67-e3bb">4+</characteristic>
-            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">7</characteristic>
+            <characteristic name="Remaining W" typeId="8bf4-ca65-4139-ab79">8-15+</characteristic>
+            <characteristic name="BS" typeId="64d2-8017-da67-e3bb">3+</characteristic>
+            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">8</characteristic>
             <characteristic name="Attacks" typeId="98cd-b3e0-6c9f-b358">4</characteristic>
           </characteristics>
         </profile>
@@ -4043,15 +4043,15 @@
           <characteristics>
             <characteristic name="Remaining W" typeId="8bf4-ca65-4139-ab79">1-3</characteristic>
             <characteristic name="BS" typeId="64d2-8017-da67-e3bb">5+</characteristic>
-            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">5</characteristic>
+            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">6</characteristic>
             <characteristic name="Attacks" typeId="98cd-b3e0-6c9f-b358">2</characteristic>
           </characteristics>
         </profile>
         <profile id="b75a-a258-c09c-8af3" name="Tyrannofex (2)" hidden="false" typeId="e396-53ae-c9e0-c11e" typeName="Stat Damage - BS, S &amp; A">
           <characteristics>
             <characteristic name="Remaining W" typeId="8bf4-ca65-4139-ab79">4-7</characteristic>
-            <characteristic name="BS" typeId="64d2-8017-da67-e3bb">5+</characteristic>
-            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">6</characteristic>
+            <characteristic name="BS" typeId="64d2-8017-da67-e3bb">4+</characteristic>
+            <characteristic name="Strength" typeId="cbd1-f6bd-0b27-2af8">7</characteristic>
             <characteristic name="Attacks" typeId="98cd-b3e0-6c9f-b358">3</characteristic>
           </characteristics>
         </profile>
@@ -4492,15 +4492,15 @@
       <profiles>
         <profile id="284f-d898-0dea-b28a" name="Deathleaper" publicationId="7150-5917-pubN65537" page="93" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">9"</characteristic>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">10"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
             <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">6</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">7</characteristic>
             <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">6</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">7</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">6</characteristic>
             <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">5+</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+/4++</characteristic>
           </characteristics>
         </profile>
         <profile id="9faa-b84e-b89a-fb35" name="Superior Chameleonic Skin" publicationId="7150-5917-pubN65537" page="93" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -4820,19 +4820,19 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
             <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
             <characteristic name="S" typeId="2218-aa3c-265f-2939">*</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">7</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">12</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">8</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">13</characteristic>
             <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">*</characteristic>
             <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+/4++</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+/4++</characteristic>
           </characteristics>
         </profile>
         <profile id="b0f0-2c43-ddca-1afd" name="The Swarmlord (1)" hidden="false" typeId="52c8-7349-4ac2-cef2" typeName="Stat Damage - M, S &amp; A">
           <characteristics>
-            <characteristic name="Remaining W" typeId="1a36-2b68-6e1d-4ecb">7-12+</characteristic>
+            <characteristic name="Remaining W" typeId="1a36-2b68-6e1d-4ecb">7-13+</characteristic>
             <characteristic name="Movement" typeId="fe5a-59e4-1117-703b">9"</characteristic>
-            <characteristic name="Strength" typeId="2385-0863-398c-7eb6">8</characteristic>
-            <characteristic name="Attacks" typeId="67e3-9763-92a9-3894">6</characteristic>
+            <characteristic name="Strength" typeId="2385-0863-398c-7eb6">9</characteristic>
+            <characteristic name="Attacks" typeId="67e3-9763-92a9-3894">8</characteristic>
           </characteristics>
         </profile>
         <profile id="4b42-418f-6b37-ec7d" name="The Swarmlord (2)" hidden="false" typeId="52c8-7349-4ac2-cef2" typeName="Stat Damage - M, S &amp; A">
@@ -7270,7 +7270,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="86b2-75d9-0ed3-23ac" name="Hyper-aggression" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">You can re-roll failed charge rolls for units with this adaption.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">You can re-roll failed charge rolls for units with this adaptation, AND add 1 to the Strength characteristic of models in this unit on any round in which they charged or were charged.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7284,7 +7284,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="307d-b2a8-6e54-d661" name="Adaptive Toxins" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">You can re-roll wound rolls of 1 in the Fight phase for units with this adaption.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Re-roll wound rolls of 1 in melee, AND unmodified melee hit rolls of 6 automatically wound (non-VEHICLE units are always wounded on 4+ at minimum in melee).</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7298,7 +7298,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="a9be-9d6b-8d74-1347" name="Swarming Insects" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">You can re-roll hit rolls in the Fight phase for units with this adaption that target units containing fewer models than their own.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Re-roll melee hit rolls targeting units with fewer models. In addition, at the start of each Battle Round, return D3 destroyed models to each HYDRA ENDLESS MULTITUDE (Termagant/Hormagaunt/Gargoyle) unit within 6" of SYNAPSE.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7312,7 +7312,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="1f9c-460b-2991-af9d" name="Tunnel Networks" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">A unit with this adaption (other than units that can FLY) always has the benefit of cover for the purposes of shooting. If the unit Advances or declares a charge, however, it loses the benefit of this adaptation until the start of your next Movement phase.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Units with this adaptation (other than FLY) always count as having Light Cover (+1 Save) against ranged attacks made from more than 12" away, and Monsters count as T+1 against shooting from &gt;18".</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7326,7 +7326,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="0feb-af93-2085-86e7" name="Questing Tendrils" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">When a unit with this adaption Advances, roll three dice and pick the highest to add to the Move characteristic of all models in the unit for that Movement phase. In addition, such units can Fall Back and charge in the same turn.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">When a unit with this adaptation Advances, roll 3D6 and pick the highest. Units with this adaptation may Fall Back and still Charge in the same round, and add 1" to Charge rolls.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7340,7 +7340,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="6af9-5e5b-392b-d45a" name="Bio-barrage" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">You can re-roll hit rolls of 1 for units with this adaption in your Shooting phase if they did not move in the preceding Movement phase.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Re-roll ranged hit rolls of 1 if stationary. In addition, ranged weapons add 4" to their Range characteristic and improve AP by 1 when targeting enemies within half range.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7354,7 +7354,7 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
               <profiles>
                 <profile id="b5ac-c3d1-c447-d55c" name="Synaptic Imperative" publicationId="7150-5917-pubN65537" page="117" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Roll a D6 each time a unit with this adaption loses  a wound whilst it is within 6" of a friendly Synapse unit from the same hive fleet. On a 6, the damage is ignored and the unit does not lose a wound. Ignore this adaption on a unit that is currently affected by the Catalyst psychic power.</characteristic>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Roll a D6 each time a unit with this adaptation loses a wound while within 6" of a friendly SYNAPSE unit (or any MONSTER): on a 5+ (or 6+ outside 6" of Synapse), that wound is not lost.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7717,12 +7717,12 @@ This ability cannot affect models with a Wounds characteristic of 6 or more.</ch
                 <characteristic name="M" typeId="0bdf-a96e-9e38-7779">8"</characteristic>
                 <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
                 <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
-                <characteristic name="S" typeId="2218-aa3c-265f-2939">7</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">8</characteristic>
                 <characteristic name="T" typeId="9c9f-9774-a358-3a39">7</characteristic>
                 <characteristic name="W" typeId="f330-5e6e-4110-0978">10</characteristic>
                 <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">8</characteristic>
                 <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
-                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -11817,11 +11817,11 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
     <profile id="6eab-666b-124c-0322" name="Bio-plasmic Cannon" publicationId="7150-5917-pubN65537" page="112" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 6</characteristic>
-        <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6+3</characteristic>
+        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Add 1 to hit rolls if Exocrine remained stationary. Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
       </characteristics>
     </profile>
     <profile id="2f1d-3ef5-1ba1-c389" name="Choking Spores" publicationId="7150-5917-pubN65537" page="112" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -11841,7 +11841,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
         <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
-        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
       </characteristics>
@@ -11939,7 +11939,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
     <profile id="49df-0729-d7b0-9418" name="Heavy Venom Cannon" publicationId="7150-5917-pubN65537" page="112" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D3</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 3</characteristic>
         <characteristic name="S" typeId="59b1-319e-ec13-d466">9</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
@@ -11969,11 +11969,11 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
     <profile id="e986-1c2e-3fc5-0ea9" name="Rupture Cannon" publicationId="7150-5917-pubN65537" page="113" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">48"</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 3</characteristic>
-        <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
-        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2</characteristic>
+        <characteristic name="S" typeId="59b1-319e-ec13-d466">14</characteristic>
+        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6+4</characteristic>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">If Tyrannofex remained stationary, add 1 to hit rolls.</characteristic>
       </characteristics>
     </profile>
     <profile id="e49c-0e9c-6302-b569" name="Shockcannon" publicationId="7150-5917-pubN65537" page="113" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -12081,10 +12081,10 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
     <profile id="c22e-4741-a1a3-4d48" name="Venom Cannon" publicationId="7150-5917-pubN65537" page="113" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D3</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
-        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
       </characteristics>
     </profile>
@@ -12808,4 +12808,21 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
       </characteristics>
     </profile>
   </sharedProfiles>
+  <rules>
+    <rule id="tyrx-rule-synapse" name="8.5E Synaptic Imperatives &amp; Shadow in the Warp" hidden="false">
+      <description>SYNAPTIC IMPERATIVES (Start of Battle Round, once per round): Select one Imperative below corresponding to a friendly SYNAPSE unit currently on the battlefield (each Imperative may only be used once per battle; affects all units within 6" of any SYNAPSE creature):
+- Hive Tyrant / Swarmlord (Relentless Ferocity): Re-roll wound rolls of 1 in melee (and +2" Move/Charge with Swarmlord).
+- Neurothrope / Zoanthropes / Neurotyrant (Warp Shielding): Gain a 5+ invulnerable save (4++ for MONSTERS against shooting).
+- Tyranid Prime / Warriors (Goaded to Slaughter): Unmodified melee hit rolls of 6 score 1 additional hit.
+- Tervigon / Maleceptor (Chitinous Resilience): Reduce incoming Damage by 1 (to a minimum of 1).
+
+SHADOW IN THE WARP (Once per Battle):
+In addition to the constant -1 to enemy Psychic tests within 18" of SYNAPSE, once per battle at the start of any Battle Round unleash the Shadow in the Warp: every enemy unit on the battlefield (or within 18" of SYNAPSE at -1 Ld) must take a Leadership test (2D6 &gt; Ld). Any unit that fails suffers D3 mortal wounds, cannot fire Set Overwatch, and subtracts 1 from hit rolls until the end of the round.</description>
+    </rule>
+    <rule id="tyrx-rule-refresh" name="8.5E Bio-Morph Updates (Monsters, Warriors, Vores &amp; Assassins)" hidden="false">
+      <description>- Vanguard Invaders (Genestealers, Lictors, Deathleaper, Von Ryan's): Genestealers may make an 8" pre-game Scout move and re-roll wound rolls of 1 when attacking enemies within 6" of terrain/objectives.
+- Deathleaper (Fear of the Unseen): Cannot be targeted by ranged attacks from more than 12" away; enemies within 6" subtract 1 from Leadership and Pinning Fire tests.
+- Biovores &amp; Pyrovores: Biovores may spawn 1 Spore Mine within 48" (&gt;9" from enemies) once per battle round instead of shooting; Pyrovore Flamesplurt deals Assault D6+2 S6 AP-1 D1 auto-hits ignoring cover and strips enemy cover saves for friendly units until end of round.</description>
+    </rule>
+  </rules>
 </catalogue>
