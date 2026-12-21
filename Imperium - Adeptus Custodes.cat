@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Talons of the Emperor" revision="57" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Talons of the Emperor" revision="58" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
   <publications>
     <publication id="0fb8-6813-pubN67796" name="Supplement: Angels of Death" />
   </publications>
@@ -63,6 +63,13 @@
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                 <cost name="pts" typeId="points" value="0.0" />
               </costs>
+              <profiles>
+                <profile id="talons-sh-desc-07c5-beb" name="Aquilan Shield — Watchers of the Chosen" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Bodyguards to those marked by the Imperial Tarot. Friendly IMPERIUM CHARACTERs within 3" of an AQUILAN SHIELD unit are protected by sworn vigilance (on a 4+, intercept wounds onto this unit). Unlocks the Revered Companion Warlord Trait and Praesidius Relic.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry id="b166-1b4a-01ce-3667" name="Shadowkeepers" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
@@ -70,6 +77,13 @@
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                 <cost name="pts" typeId="points" value="0.0" />
               </costs>
+              <profiles>
+                <profile id="talons-sh-desc-b166-1b4" name="Shadowkeepers — Wardens of the Dark Cells" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Gaolers of the deepest horrors beneath Terra. Subtract 1 from the Strength of enemy attacks targeting SHADOWKEEPERS units within 12" of an objective or enemy CHARACTER, and weaken enemy Characters in melee. Unlocks the Lockwarden Warlord Trait and Stasis Oubliette Relic.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry id="2978-33b3-c6d8-1bb6" name="Dread Host" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
@@ -77,6 +91,13 @@
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                 <cost name="pts" typeId="points" value="0.0" />
               </costs>
+              <profiles>
+                <profile id="talons-sh-desc-2978-33b" name="Dread Host — Terror From the Golden Throne" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Unleashed only to annihilate existential threats. DREAD HOST units arriving from Golden Light / teleportarium may re-roll charge rolls (or roll 3D6 and discard the lowest). Unlocks the All-seeing Annihilator Warlord Trait and Admonimortis Relic.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry id="07ba-c869-402e-3324" name="Solar Watch" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
@@ -84,6 +105,13 @@
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                 <cost name="pts" typeId="points" value="0.0" />
               </costs>
+              <profiles>
+                <profile id="talons-sh-desc-07ba-c86" name="Solar Watch — Tip of the Spear" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Defenders of the Sol System who strike at blinding speed. Add 1" to Advance and Charge rolls made for SOLAR WATCH units, and Rapid Fire weapons may be fired after Advancing without penalty when within rapid-fire range. Unlocks the Sally Forth Warlord Trait and The Swiftsilver Talon Relic.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry id="17d3-dd49-ecea-4c83" name="Emissaries Imperatus" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
@@ -91,6 +119,13 @@
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                 <cost name="pts" typeId="points" value="0.0" />
               </costs>
+              <profiles>
+                <profile id="talons-sh-desc-17d3-dd4" name="Emissaries Imperatus — The Emperor's Voice" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Heralds of the Golden Throne who fight with uncanny poise. EMISSARIES IMPERATUS units always fight first in the Charge/Fight phase if they charged or were charged, and ignore hit/BS/WS modifiers. Unlocks the Voice of the Emperor Warlord Trait and Vexilla Dominatus Relic.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
