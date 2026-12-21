@@ -227,12 +227,9 @@
     <entryLink id="aelx-root-drastanta-tem-0113" name="Drastanta, Tempest of Starlight" hidden="false" collective="false" import="true" targetId="aelx-drastanta-0091" type="selectionEntry" />
     <entryLink id="aelx-root-vaul-smith-bo-0172" name="Vaul-Smith Bone-Artificer" hidden="false" collective="false" import="true" targetId="aelx-vaul-smith-0114" type="selectionEntry" />
     <entryLink id="aelx-root-shroud-runner-0208" name="Shroud Runners" hidden="false" collective="false" import="true" targetId="aelx-shroud-runners-0173" type="selectionEntry" />
-    <entryLink id="aelx-root-corsair-voidr-0269" name="Corsair Voidreavers" hidden="false" collective="false" import="true" targetId="aelx-corsair-voidreaver-0209" type="selectionEntry" />
-    <entryLink id="aelx-root-corsair-voids-0346" name="Corsair Voidscarred" hidden="false" collective="false" import="true" targetId="aelx-corsair-voidscarre-0270" type="selectionEntry" />
-    <entryLink id="aelx-root-corsair-skyre-0393" name="Corsair Skyreavers" hidden="false" collective="false" import="true" targetId="aelx-corsair-skyreavers-0347" type="selectionEntry" />
-    <entryLink id="aelx-root-blades-of-kha-0449" name="Blades of Khaine" hidden="false" collective="false" import="true" targetId="aelx-blades-khaine-0394" type="selectionEntry" />
-    <entryLink id="aelx-root-wraith-revena-0493" name="Wraith-Revenant" hidden="false" collective="false" import="true" targetId="aelx-wraith-revenant-0450" type="selectionEntry" />
-    <entryLink id="aelx-root-strands-of-fa-0532" name="Strands of Fate (8.5E Army Rule)" hidden="false" collective="false" import="true" targetId="aelx-strands-of-fate-0528" type="selectionEntry" />
+    <entryLink id="aelx-root-blades-of-kha-0264" name="Blades of Khaine" hidden="false" collective="false" import="true" targetId="aelx-blades-khaine-0209" type="selectionEntry" />
+    <entryLink id="aelx-root-wraith-revena-0308" name="Wraith-Revenant" hidden="false" collective="false" import="true" targetId="aelx-wraith-revenant-0265" type="selectionEntry" />
+    <entryLink id="aelx-root-strands-of-fa-0347" name="Strands of Fate (8.5E Army Rule)" hidden="false" collective="false" import="true" targetId="aelx-strands-of-fate-0343" type="selectionEntry" />
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="5707-4953-7cb9-796a" name="Eldrad Ulthran" hidden="false" collective="false" import="true" type="model">
@@ -817,7 +814,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-aprof-0525" name="Tactical Acumen (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0340" name="Tactical Acumen (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">In your Shooting phase, after Asurmen or a friendly DIRE AVENGERS unit within 6" finishes shooting, that unit may make a 6" Normal Move as if it were the Movement phase (cannot charge this turn if it moves). Once per battle, The Sword of Asur gains AP -4 and inflicts 2 Mortal Wounds on wound rolls of 6.</characteristic>
           </characteristics>
@@ -1418,7 +1415,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-wprof-0526" name="Searsong (Long Beam)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+        <profile id="aelx-wprof-0341" name="Searsong (Long Beam)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
           <characteristics>
             <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
             <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
@@ -1428,7 +1425,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
             <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Half-range Damage becomes D6+4. Melta.</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-aprof-0527" name="Unquenchable Resolve (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0342" name="Unquenchable Resolve (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">The first time Fuegan is destroyed, roll a D6 at the end of the phase: on a 2+, set Fuegan back up as close as possible to where he was destroyed and &gt;1" from enemy models with 3 wounds remaining.</characteristic>
           </characteristics>
@@ -1771,7 +1768,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-aprof-0524" name="Harvester of Souls (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0339" name="Harvester of Souls (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy INFANTRY units that suffer one or more casualties from Maugan Ra's shooting subtract 2 from their Leadership until the end of the turn.</characteristic>
           </characteristics>
@@ -2728,7 +2725,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll two dice when inflicting damage with this weapon and discard the lowest result.</characteristic>
               </characteristics>
             </profile>
-            <profile id="aelx-wprof-0494" name="The Wailing Doom (Sweep)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+            <profile id="aelx-wprof-0309" name="The Wailing Doom (Sweep)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
               <characteristics>
                 <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                 <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -3692,7 +3689,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
       <profiles>
-        <profile id="aelx-aprof-0523" name="Defenders of Fate (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0338" name="Defenders of Fate (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">While this unit is within range of an objective marker, add 1 to hit rolls made for its attacks. Additionally, the Guardian Heavy Weapons Platform may fire its weapon without forcing a Guardian Defender to forego shooting.</characteristic>
           </characteristics>
@@ -3871,13 +3868,13 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
       <selectionEntries>
-        <selectionEntry id="aelx-serpent-scale-0517" name="Serpent's Scale Platform" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="aelx-serpent-scale-0332" name="Serpent's Scale Platform" hidden="false" collective="false" import="true" type="model">
           <constraints>
-            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0518" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0519" type="max" />
+            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0333" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0334" type="max" />
           </constraints>
           <profiles>
-            <profile id="aelx-uprof-0520" name="Serpent's Scale Platform" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+            <profile id="aelx-uprof-0335" name="Serpent's Scale Platform" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
               <characteristics>
                 <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
                 <characteristic name="WS" typeId="e7f0-1278-0250-df0c">6+</characteristic>
@@ -3890,12 +3887,12 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
               </characteristics>
             </profile>
-            <profile id="aelx-aprof-0521" name="Serpent Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+            <profile id="aelx-aprof-0336" name="Serpent Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">While this unit contains a Serpent's Scale Platform, models in this unit have a 5+ invulnerable save. If all Storm Guardian models in this unit are destroyed, the Platform is also destroyed.</characteristic>
               </characteristics>
             </profile>
-            <profile id="aelx-aprof-0522" name="Stormblades" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+            <profile id="aelx-aprof-0337" name="Stormblades" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">If you control an objective marker with this unit at the end of your phase, that objective remains under your control even if you have no models in range, until your opponent controls it.</characteristic>
               </characteristics>
@@ -14063,15 +14060,15 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
       <selectionEntryGroups>
-        <selectionEntryGroup id="aelx-aut-mask-0495" name="Aspect Mask (8.5E)" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-aut-mask-0310" name="Aspect Mask (8.5E)" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0496" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0497" type="max" />
+            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0311" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0312" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="aelx-howling-banshee-ma-0499" name="Howling Banshee Mask" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-howling-banshee-ma-0314" name="Howling Banshee Mask" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-aprof-0498" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0313" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units cannot fire Overwatch and this model fights first.</characteristic>
                   </characteristics>
@@ -14083,9 +14080,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="aelx-mandiblasters-0501" name="Mandiblasters" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-mandiblasters-0316" name="Mandiblasters" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-aprof-0500" name="Mandiblasters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0315" name="Mandiblasters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">At start of Fight phase deal MW on 5+ to an enemy INFANTRY unit within 1″.</characteristic>
                   </characteristics>
@@ -14099,60 +14096,60 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="aelx-aut-ranged-0502" name="Aspect Ranged Weapon (8.5E)" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-aut-ranged-0317" name="Aspect Ranged Weapon (8.5E)" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0503" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0504" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0318" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0319" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="aelx-el-0505" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="9d57-b32e-13bd-d85b" type="selectionEntry">
+            <entryLink id="aelx-el-0320" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="9d57-b32e-13bd-d85b" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="0.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0506" name="Dragon Fusion Gun" hidden="false" collective="false" import="true" targetId="84c2-cb59-3691-823f" type="selectionEntry">
+            <entryLink id="aelx-el-0321" name="Dragon Fusion Gun" hidden="false" collective="false" import="true" targetId="84c2-cb59-3691-823f" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="14.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0507" name="Reaper Launcher" hidden="false" collective="false" import="true" targetId="d862-9250-3238-8295" type="selectionEntry">
+            <entryLink id="aelx-el-0322" name="Reaper Launcher" hidden="false" collective="false" import="true" targetId="d862-9250-3238-8295" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="22.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0508" name="Death Spinner" hidden="false" collective="false" import="true" targetId="c629-5abe-9d95-11e9" type="selectionEntry">
+            <entryLink id="aelx-el-0323" name="Death Spinner" hidden="false" collective="false" import="true" targetId="c629-5abe-9d95-11e9" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="6.0" />
               </modifiers>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="aelx-aut-melee-0509" name="Aspect Melee Weapon (8.5E)" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-aut-melee-0324" name="Aspect Melee Weapon (8.5E)" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0510" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0511" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0325" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0326" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="aelx-el-0512" name="Star Glaive" hidden="false" collective="false" import="true" targetId="053c-d658-4f19-a234" type="selectionEntry">
+            <entryLink id="aelx-el-0327" name="Star Glaive" hidden="false" collective="false" import="true" targetId="053c-d658-4f19-a234" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="6.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0513" name="Scorpion Chainsword" hidden="false" collective="false" import="true" targetId="7be9-5ef2-05ac-fb47" type="selectionEntry">
+            <entryLink id="aelx-el-0328" name="Scorpion Chainsword" hidden="false" collective="false" import="true" targetId="7be9-5ef2-05ac-fb47" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="2.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0514" name="Power Sword" hidden="false" collective="false" import="true" targetId="1977-95e4-6f0b-3c77" type="selectionEntry">
+            <entryLink id="aelx-el-0329" name="Power Sword" hidden="false" collective="false" import="true" targetId="1977-95e4-6f0b-3c77" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="4.0" />
               </modifiers>
             </entryLink>
           </entryLinks>
           <selectionEntries>
-            <selectionEntry id="aelx-banshee-blade-0516" name="Banshee Blade" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-banshee-blade-0331" name="Banshee Blade" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-wprof-0515" name="Banshee Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="aelx-wprof-0330" name="Banshee Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -15494,1105 +15491,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="aelx-corsair-voidreaver-0209" name="Corsair Voidreavers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="aelx-blades-khaine-0209" name="Blades of Khaine" hidden="false" collective="false" import="true" type="unit">
       <profiles>
-        <profile id="aelx-uprof-0210" name="Corsair Voidreaver" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-uprof-0211" name="Voidreaver Felarch" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-aprof-0212" name="Anhrathe Raiders" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This unit has the ANHRATHE keyword and can be included in a Craftworlds Detachment without preventing other units from gaining Craftworld Attributes (though it does not benefit from them). Re-roll hit rolls of 1 when targeting enemy units within range of an objective marker, or re-roll wound rolls of 1 when within 12″.</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink id="aelx-il-0213" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
-        <infoLink id="aelx-il-0214" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
-      </infoLinks>
-      <categoryLinks>
-        <categoryLink id="aelx-cat-0215" name="Primary" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
-        <categoryLink id="aelx-cat-0216" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
-        <categoryLink id="aelx-cat-0217" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-      </categoryLinks>
-      <selectionEntries>
-        <selectionEntry id="aelx-voidreaver-felarch-0218" name="Voidreaver Felarch" hidden="false" collective="false" import="true" type="model">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0219" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0220" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-vr-fel-wep-0221" name="Felarch Loadout" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0222" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0223" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-shuriken-rifle-pow-0226" name="Shuriken Rifle &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0224" name="Shuriken Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0225" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="2.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-shuriken-pistol-po-0229" name="Shuriken Pistol &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0227" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0228" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-neuro-disruptor-po-0232" name="Neuro Disruptor &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0230" name="Neuro Disruptor" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wounds on 2+ vs INFANTRY.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0231" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="8.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-            <selectionEntryGroup id="aelx-vr-fel-gear-0233" name="Felarch Gear" hidden="false" collective="false" import="true">
-              <selectionEntries>
-                <selectionEntry id="aelx-mistshield-0236" name="Mistshield" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0235" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-aprof-0234" name="Mistshield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                      <characteristics>
-                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Model gains a 4+ invulnerable save.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="6.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="13.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="aelx-voidreaver-trooper-0237" name="Corsair Voidreaver" hidden="false" collective="false" import="true" type="model">
-          <constraints>
-            <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0238" type="min" />
-            <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0239" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-vr-wep-0240" name="Voidreaver Wargear" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0241" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0242" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-shuriken-rifle-0244" name="Shuriken Rifle" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0243" name="Shuriken Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-shuriken-pistol-po-0247" name="Shuriken Pistol &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0245" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0246" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="11.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="aelx-vr-special-0248" name="Voidreaver Special / Heavy Weapon" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0249" type="min" />
-            <constraint field="selections" scope="parent" value="3.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0250" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-vr-spec-opts-0251" name="Special / Heavy Weapon (1 per 5 + 1 Heavy at 10)" hidden="false" collective="false" import="true">
-              <selectionEntries>
-                <selectionEntry id="aelx-corsair-blaster-0254" name="Corsair Blaster" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0253" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0252" name="Corsair Blaster" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="12.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-corsair-shredder-0257" name="Corsair Shredder" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0256" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0255" name="Corsair Shredder" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits; re-roll wound rolls vs INFANTRY.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="6.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-wraithcannon-0260" name="Wraithcannon" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0259" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0258" name="Wraithcannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ inflict 2 mortal wounds in addition to normal damage.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="18.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-shuriken-cannon-0263" name="Shuriken Cannon" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0262" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0261" name="Shuriken Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="10.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="0.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-      </selectionEntries>
-      <entryLinks>
-        <entryLink id="aelx-el-0266" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="b7fa-f88c-305c-534f" type="selectionEntry">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0264" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0265" type="max" />
-          </constraints>
-        </entryLink>
-        <entryLink id="aelx-el-0267" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
-        <entryLink id="aelx-el-0268" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
-      </entryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0.0" />
-        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4.0" />
-        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="aelx-corsair-voidscarre-0270" name="Corsair Voidscarred" hidden="false" collective="false" import="true" type="unit">
-      <profiles>
-        <profile id="aelx-uprof-0271" name="Voidscarred Felarch" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-uprof-0272" name="Corsair Voidscarred" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-uprof-0273" name="Way Seeker" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-aprof-0274" name="Piratical Precision &amp; Anhrathe" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Does not break Craftworld Attributes. Each unmodified hit roll of 6 made by models in this unit automatically wounds the target (saving throws still apply).</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink id="aelx-il-0275" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
-        <infoLink id="aelx-il-0276" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
-      </infoLinks>
-      <categoryLinks>
-        <categoryLink id="aelx-cat-0277" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
-        <categoryLink id="aelx-cat-0278" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
-        <categoryLink id="aelx-cat-0279" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-      </categoryLinks>
-      <selectionEntries>
-        <selectionEntry id="aelx-vs-felarch-0280" name="Voidscarred Felarch" hidden="false" collective="false" import="true" type="model">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0281" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0282" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-vs-fel-wep-0283" name="Felarch Weapons" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0284" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0285" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-shuriken-rifle-pow-0288" name="Shuriken Rifle &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0286" name="Shuriken Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0287" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-neuro-disruptor-po-0291" name="Neuro Disruptor &amp; Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0289" name="Neuro Disruptor" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wounds INFANTRY on 2+.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0290" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="8.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <selectionEntries>
-            <selectionEntry id="aelx-mistshield-0294" name="Mistshield" hidden="false" collective="false" import="true" type="upgrade">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0293" type="max" />
-              </constraints>
-              <profiles>
-                <profile id="aelx-aprof-0292" name="Mistshield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                  <characteristics>
-                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">4+ invulnerable save.</characteristic>
-                  </characteristics>
-                </profile>
-              </profiles>
-              <costs>
-                <cost name="pts" typeId="points" value="6.0" />
-                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-              </costs>
-            </selectionEntry>
-          </selectionEntries>
-          <costs>
-            <cost name="pts" typeId="points" value="16.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="aelx-vs-troopers-0295" name="Voidscarred Operatives" hidden="false" collective="false" import="true" type="unit">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0296" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0297" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-vs-spec-grp-0298" name="Choose 4-9 Voidscarred Models" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0299" type="min" />
-                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0300" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-vs-reaver-0301" name="Corsair Voidscarred (Rifle or Blade)" hidden="false" collective="false" import="true" type="model">
-                  <profiles>
-                    <profile id="aelx-wprof-0302" name="Shuriken Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0303" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="15.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-wayseeker-0304" name="Way Seeker (Psyker)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0305" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0306" name="Witch Staff" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-aprof-0307" name="Way Seeker Psyker" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                      <characteristics>
-                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Can attempt to manifest 1 psychic power in your Psychic phase and deny 1 in the enemy Psychic phase. Knows Smite plus 1 power from Runes of Fate or Runes of Fortune.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <entryLinks>
-                    <entryLink id="aelx-el-0308" name="Runes of Fate" hidden="false" collective="false" import="true" targetId="5436-5e1e-93b3-da67" type="selectionEntryGroup" />
-                    <entryLink id="aelx-el-0309" name="Runes of Fortune" hidden="false" collective="false" import="true" targetId="2811-a32c-6768-4a0d" type="selectionEntryGroup" />
-                  </entryLinks>
-                  <costs>
-                    <cost name="pts" typeId="points" value="25.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-soulweaver-0310" name="Soul Weaver" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0311" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0312" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-aprof-0313" name="Channel Stones" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                      <characteristics>
-                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models in this unit gain a 5+ Feel No Pain save against mortal wounds, and once per battle in your Movement phase can return 1 slain Voidscarred model with 1 wound remaining.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="20.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-shaderunner-0314" name="Shade Runner" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0315" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0316" name="Hekatarii Blades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+2 Attacks.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-aprof-0317" name="Blink Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                      <characteristics>
-                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Model can Deep Strike / Teleport Strike and piles in and consolidates up to 6″.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="20.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-kurnathi-0318" name="Kurnathi (Duelist)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0319" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0320" name="Twin Corsair Power Weapons" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Makes 5 Attacks instead of 3 and re-rolls hit rolls of 1 in Melee.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="20.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-kurnite-0321" name="Kurnite Hunter (with Faolchu)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0322" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0323" name="Faolchu Talon Strike" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Target loses the benefit of Cover for this unit's attacks.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-aprof-0324" name="Faolchu" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-                      <characteristics>
-                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units within 18″ cannot re-roll Advance or Charge rolls.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="18.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-starstorm-0325" name="Starstorm Duellist" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0326" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0327" name="Fusion Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll 2 dice for Damage at half range and discard lowest.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0328" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="22.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-gunner-blaster-0329" name="Voidscarred Gunner (Blaster)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0330" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0331" name="Corsair Blaster" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="25.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-gunner-shredder-0332" name="Voidscarred Gunner (Shredder)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0333" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0334" name="Corsair Shredder" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits; re-roll wounds vs INFANTRY.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="20.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-hvy-wraith-0335" name="Heavy Gunner (Wraithcannon)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0336" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0337" name="Wraithcannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ inflict 2 mortal wounds.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="30.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-vs-hvy-shuriken-0338" name="Heavy Gunner (Shuriken Cannon)" hidden="false" collective="false" import="true" type="model">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0339" type="max" />
-                  </constraints>
-                  <profiles>
-                    <profile id="aelx-wprof-0340" name="Shuriken Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="24.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="0.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-      </selectionEntries>
-      <entryLinks>
-        <entryLink id="aelx-el-0343" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="b7fa-f88c-305c-534f" type="selectionEntry">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0341" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0342" type="max" />
-          </constraints>
-        </entryLink>
-        <entryLink id="aelx-el-0344" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
-        <entryLink id="aelx-el-0345" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
-      </entryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0.0" />
-        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6.0" />
-        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="aelx-corsair-skyreavers-0347" name="Corsair Skyreavers" hidden="false" collective="false" import="true" type="unit">
-      <profiles>
-        <profile id="aelx-uprof-0348" name="Corsair Skyreaver" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">12"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-uprof-0349" name="Skyreaver Felarch" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">12"</characteristic>
-            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
-            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
-            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
-            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
-            <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
-            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
-            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
-            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="aelx-aprof-0350" name="Wings of the Void &amp; Anhrathe" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Does not break Craftworld Attributes. Can set up in Deep Strike; re-roll failed charge rolls in a turn in which this unit arrived via Deep Strike or charged an enemy wholly within terrain.</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink id="aelx-il-0351" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
-        <infoLink id="aelx-il-0352" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
-      </infoLinks>
-      <categoryLinks>
-        <categoryLink id="aelx-cat-0353" name="Primary" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
-        <categoryLink id="aelx-cat-0354" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
-        <categoryLink id="aelx-cat-0355" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-        <categoryLink id="aelx-cat-0356" name="Category" hidden="false" targetId="f627-f23e-a3b4-dc2c" primary="false" />
-        <categoryLink id="aelx-cat-0357" name="Category" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
-      </categoryLinks>
-      <selectionEntries>
-        <selectionEntry id="aelx-sky-felarch-0358" name="Skyreaver Felarch" hidden="false" collective="false" import="true" type="model">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0359" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0360" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-sky-fel-pistol-0361" name="Felarch Pistol" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0362" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0363" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-shuriken-pistol-0365" name="Shuriken Pistol" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0364" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ are AP -3.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-blast-pistol-0367" name="Blast Pistol" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0366" name="Blast Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="8.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-            <selectionEntryGroup id="aelx-sky-fel-melee-0368" name="Felarch Melee" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0369" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0370" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-corsair-sabre-0372" name="Corsair Sabre" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0371" name="Corsair Sabre" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack on the charge.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-corsair-power-swor-0374" name="Corsair Power Sword" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0373" name="Corsair Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="4.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="16.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="aelx-sky-trooper-0375" name="Corsair Skyreaver" hidden="false" collective="false" import="true" type="model">
-          <constraints>
-            <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0376" type="min" />
-            <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0377" type="max" />
-          </constraints>
-          <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-sky-wep-0378" name="Skyreaver Wargear" hidden="false" collective="false" import="true">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0379" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0380" type="max" />
-              </constraints>
-              <selectionEntries>
-                <selectionEntry id="aelx-shuriken-pistol-co-0383" name="Shuriken Pistol &amp; Corsair Sabre" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0381" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">AP -3 on 6+ wound.</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile id="aelx-wprof-0382" name="Corsair Sabre" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack on charge.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="0.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-corsair-blaster-ma-0385" name="Corsair Blaster (max 1 per 5)" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0384" name="Corsair Blaster" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="12.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-                <selectionEntry id="aelx-corsair-flamer-max-0387" name="Corsair Flamer (max 1 per 5)" hidden="false" collective="false" import="true" type="upgrade">
-                  <profiles>
-                    <profile id="aelx-wprof-0386" name="Corsair Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
-                      <characteristics>
-                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
-                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
-                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
-                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
-                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="points" value="6.0" />
-                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
-          <costs>
-            <cost name="pts" typeId="points" value="15.0" />
-            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
-            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-          </costs>
-        </selectionEntry>
-      </selectionEntries>
-      <entryLinks>
-        <entryLink id="aelx-el-0390" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="b7fa-f88c-305c-534f" type="selectionEntry">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0388" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0389" type="max" />
-          </constraints>
-        </entryLink>
-        <entryLink id="aelx-el-0391" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
-        <entryLink id="aelx-el-0392" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
-      </entryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0.0" />
-        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
-        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="aelx-blades-khaine-0394" name="Blades of Khaine" hidden="false" collective="false" import="true" type="unit">
-      <profiles>
-        <profile id="aelx-uprof-0395" name="Aspect Warrior (Dire Avenger)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="aelx-uprof-0210" name="Aspect Warrior (Dire Avenger)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -16605,7 +15506,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-uprof-0396" name="Aspect Warrior (Howling Banshee)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="aelx-uprof-0211" name="Aspect Warrior (Howling Banshee)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">8"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -16618,7 +15519,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-uprof-0397" name="Aspect Warrior (Striking Scorpion)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="aelx-uprof-0212" name="Aspect Warrior (Striking Scorpion)" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -16631,7 +15532,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-uprof-0398" name="Aspect Exarch" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="aelx-uprof-0213" name="Aspect Exarch" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"/8"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -16644,41 +15545,41 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+/4+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-aprof-0399" name="Aspect Techniques" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0214" name="Aspect Techniques" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Once per turn in each phase, if this unit contains at least 1 warrior from the matching shrine, it may invoke that shrine's Aspect Technique: Focused Volley (Dire Avengers, +1 AP at &lt;=12″), Acrobatic Grace (Howling Banshees, advance &amp; charge + deny Overwatch), or Shadow Strike (Striking Scorpions, -1 to hit if in cover &amp; 6+ melee hit = extra attack).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="aelx-il-0400" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
-        <infoLink id="aelx-il-0401" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
-        <infoLink id="aelx-il-0402" name="Strength from Death" hidden="false" targetId="3362-e057-11e7-3e13" type="rule" />
+        <infoLink id="aelx-il-0215" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
+        <infoLink id="aelx-il-0216" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
+        <infoLink id="aelx-il-0217" name="Strength from Death" hidden="false" targetId="3362-e057-11e7-3e13" type="rule" />
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="aelx-cat-0403" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
-        <categoryLink id="aelx-cat-0404" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
-        <categoryLink id="aelx-cat-0405" name="Category" hidden="false" targetId="f406-94c7-4d73-4784" primary="false" />
-        <categoryLink id="aelx-cat-0406" name="Category" hidden="false" targetId="fb5a-2f35-6253-b891" primary="false" />
-        <categoryLink id="aelx-cat-0407" name="Category" hidden="false" targetId="c1a6-1c19-4bba-5f28" primary="false" />
-        <categoryLink id="aelx-cat-0408" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="aelx-cat-0218" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="aelx-cat-0219" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
+        <categoryLink id="aelx-cat-0220" name="Category" hidden="false" targetId="f406-94c7-4d73-4784" primary="false" />
+        <categoryLink id="aelx-cat-0221" name="Category" hidden="false" targetId="fb5a-2f35-6253-b891" primary="false" />
+        <categoryLink id="aelx-cat-0222" name="Category" hidden="false" targetId="c1a6-1c19-4bba-5f28" primary="false" />
+        <categoryLink id="aelx-cat-0223" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="aelx-bok-exarch-0409" name="Blades of Khaine Exarch" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="aelx-bok-exarch-0224" name="Blades of Khaine Exarch" hidden="false" collective="false" import="true" type="model">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0410" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0411" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0225" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0226" type="max" />
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-bok-exarch-shrine-0412" name="Exarch Shrine and Wargear" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="aelx-bok-exarch-shrine-0227" name="Exarch Shrine and Wargear" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0413" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0414" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0228" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0229" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="aelx-dire-avenger-exarc-0416" name="Dire Avenger Exarch (Twin Avenger Catapults)" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="aelx-dire-avenger-exarc-0231" name="Dire Avenger Exarch (Twin Avenger Catapults)" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="aelx-wprof-0415" name="Two Avenger Shuriken Catapults" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0230" name="Two Avenger Shuriken Catapults" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
@@ -16695,9 +15596,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-dire-avenger-exarc-0419" name="Dire Avenger Exarch (Shimmershield &amp; Diresword)" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="aelx-dire-avenger-exarc-0234" name="Dire Avenger Exarch (Shimmershield &amp; Diresword)" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="aelx-wprof-0417" name="Diresword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0232" name="Diresword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16707,7 +15608,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ inflict 1 mortal wound.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-aprof-0418" name="Shimmershield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                    <profile id="aelx-aprof-0233" name="Shimmershield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                       <characteristics>
                         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Unit gains a 5+ invulnerable save while within 3″ of the Exarch.</characteristic>
                       </characteristics>
@@ -16719,9 +15620,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-howling-banshee-ex-0422" name="Howling Banshee Exarch (Executioner &amp; Pistol)" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="aelx-howling-banshee-ex-0237" name="Howling Banshee Exarch (Executioner &amp; Pistol)" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="aelx-wprof-0420" name="Executioner" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0235" name="Executioner" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16731,7 +15632,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-aprof-0421" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                    <profile id="aelx-aprof-0236" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                       <characteristics>
                         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units cannot fire Overwatch.</characteristic>
                       </characteristics>
@@ -16743,9 +15644,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-howling-banshee-ex-0425" name="Howling Banshee Exarch (Mirrorswords)" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="aelx-howling-banshee-ex-0240" name="Howling Banshee Exarch (Mirrorswords)" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="aelx-wprof-0423" name="Mirrorswords" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0238" name="Mirrorswords" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16755,7 +15656,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+2 Attacks; re-roll hit rolls.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-aprof-0424" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                    <profile id="aelx-aprof-0239" name="Banshee Mask" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                       <characteristics>
                         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units cannot fire Overwatch.</characteristic>
                       </characteristics>
@@ -16767,9 +15668,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-striking-scorpion--0429" name="Striking Scorpion Exarch (Biting Blade &amp; Claw)" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="aelx-striking-scorpion--0244" name="Striking Scorpion Exarch (Biting Blade &amp; Claw)" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="aelx-wprof-0426" name="Scorpion's Claw" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0241" name="Scorpion's Claw" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16779,7 +15680,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-wprof-0427" name="Biting Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0242" name="Biting Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16789,7 +15690,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-aprof-0428" name="Mandiblasters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                    <profile id="aelx-aprof-0243" name="Mandiblasters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                       <characteristics>
                         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Inflicts mortal wounds in Fight phase on 5+.</characteristic>
                       </characteristics>
@@ -16810,21 +15711,21 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="aelx-bok-operatives-0430" name="Aspect Shrine Operatives" hidden="false" collective="false" import="true" type="unit">
+        <selectionEntry id="aelx-bok-operatives-0245" name="Aspect Shrine Operatives" hidden="false" collective="false" import="true" type="unit">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0431" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0432" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0246" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0247" type="max" />
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup id="aelx-bok-mix-0433" name="Select 4-9 Mixed Aspect Warriors" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="aelx-bok-mix-0248" name="Select 4-9 Mixed Aspect Warriors" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0434" type="min" />
-                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0435" type="max" />
+                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0249" type="min" />
+                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0250" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="aelx-bok-da-0436" name="Dire Avenger Operative" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="aelx-bok-da-0251" name="Dire Avenger Operative" hidden="false" collective="false" import="true" type="model">
                   <profiles>
-                    <profile id="aelx-wprof-0437" name="Avenger Shuriken Catapult" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0252" name="Avenger Shuriken Catapult" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
@@ -16841,9 +15742,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-bok-hb-0438" name="Howling Banshee Operative" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="aelx-bok-hb-0253" name="Howling Banshee Operative" hidden="false" collective="false" import="true" type="model">
                   <profiles>
-                    <profile id="aelx-wprof-0439" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0254" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -16853,7 +15754,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">AP -3 on 6+ wound.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-wprof-0440" name="Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0255" name="Power Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16870,9 +15771,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="aelx-bok-ss-0441" name="Striking Scorpion Operative" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="aelx-bok-ss-0256" name="Striking Scorpion Operative" hidden="false" collective="false" import="true" type="model">
                   <profiles>
-                    <profile id="aelx-wprof-0442" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0257" name="Shuriken Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -16882,7 +15783,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">AP -3 on 6+ wound.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="aelx-wprof-0443" name="Scorpion Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="aelx-wprof-0258" name="Scorpion Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16910,14 +15811,14 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink id="aelx-el-0446" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="b7fa-f88c-305c-534f" type="selectionEntry">
+        <entryLink id="aelx-el-0261" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="b7fa-f88c-305c-534f" type="selectionEntry">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0444" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0445" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0259" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0260" type="max" />
           </constraints>
         </entryLink>
-        <entryLink id="aelx-el-0447" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
-        <entryLink id="aelx-el-0448" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="aelx-el-0262" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+        <entryLink id="aelx-el-0263" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0.0" />
@@ -16925,9 +15826,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="aelx-wraith-revenant-0450" name="Wraith-Revenant" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="aelx-wraith-revenant-0265" name="Wraith-Revenant" hidden="false" collective="false" import="true" type="model">
       <profiles>
-        <profile id="aelx-uprof-0451" name="Wraith-Revenant" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="aelx-uprof-0266" name="Wraith-Revenant" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">9"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -16940,37 +15841,37 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="aelx-aprof-0452" name="Swift Wraithbone Frame" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0267" name="Swift Wraithbone Frame" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model may advance and charge in the same turn while within 6″ of a SPIRITSEER or VAUL-SMITH, and ignores movement penalties from difficult terrain.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="aelx-il-0453" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
-        <infoLink id="aelx-il-0454" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
-        <infoLink id="aelx-il-0455" name="Strength from Death" hidden="false" targetId="3362-e057-11e7-3e13" type="rule" />
+        <infoLink id="aelx-il-0268" name="Ancient Doom" hidden="false" targetId="0717-5e61-82ac-ab50" type="profile" />
+        <infoLink id="aelx-il-0269" name="Battle Focus" hidden="false" targetId="56e7-c06e-e0f4-ee45" type="profile" />
+        <infoLink id="aelx-il-0270" name="Strength from Death" hidden="false" targetId="3362-e057-11e7-3e13" type="rule" />
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="aelx-cat-0456" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
-        <categoryLink id="aelx-cat-0457" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
-        <categoryLink id="aelx-cat-0458" name="Category" hidden="false" targetId="f406-94c7-4d73-4784" primary="false" />
-        <categoryLink id="aelx-cat-0459" name="Category" hidden="false" targetId="fb5a-2f35-6253-b891" primary="false" />
-        <categoryLink id="aelx-cat-0460" name="Category" hidden="false" targetId="9a3e-947f-26da-d343" primary="false" />
-        <categoryLink id="aelx-cat-0461" name="Category" hidden="false" targetId="3166-f011-715c-852b" primary="false" />
-        <categoryLink id="aelx-cat-0462" name="Category" hidden="false" targetId="be4f-b265-1ffd-36cd" primary="false" />
-        <categoryLink id="aelx-cat-0463" name="Category" hidden="false" targetId="3b77-decb-d468-6bcc" primary="false" />
+        <categoryLink id="aelx-cat-0271" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="aelx-cat-0272" name="Category" hidden="false" targetId="05e9-e880-b1fb-ce90" primary="false" />
+        <categoryLink id="aelx-cat-0273" name="Category" hidden="false" targetId="f406-94c7-4d73-4784" primary="false" />
+        <categoryLink id="aelx-cat-0274" name="Category" hidden="false" targetId="fb5a-2f35-6253-b891" primary="false" />
+        <categoryLink id="aelx-cat-0275" name="Category" hidden="false" targetId="9a3e-947f-26da-d343" primary="false" />
+        <categoryLink id="aelx-cat-0276" name="Category" hidden="false" targetId="3166-f011-715c-852b" primary="false" />
+        <categoryLink id="aelx-cat-0277" name="Category" hidden="false" targetId="be4f-b265-1ffd-36cd" primary="false" />
+        <categoryLink id="aelx-cat-0278" name="Category" hidden="false" targetId="3b77-decb-d468-6bcc" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="aelx-wrev-arms-0464" name="Armament Configuration" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-wrev-arms-0279" name="Armament Configuration" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0465" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0466" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0280" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0281" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="aelx-twin-ghostglaives--0469" name="Twin Ghostglaives &amp; Force-Shield" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-twin-ghostglaives--0284" name="Twin Ghostglaives &amp; Force-Shield" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-wprof-0467" name="Twin Ghostglaives" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="aelx-wprof-0282" name="Twin Ghostglaives" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -16980,7 +15881,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+2 Attacks; re-roll hit rolls of 1.</characteristic>
                   </characteristics>
                 </profile>
-                <profile id="aelx-aprof-0468" name="Wraith Force-Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0283" name="Wraith Force-Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Model gains a 4+ invulnerable save in the Fight phase and 5+ vs shooting.</characteristic>
                   </characteristics>
@@ -16992,9 +15893,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="aelx-heavy-wraithcannon-0472" name="Heavy Wraithcannon &amp; Ghostblade" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-heavy-wraithcannon-0287" name="Heavy Wraithcannon &amp; Ghostblade" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-wprof-0470" name="Heavy Wraithcannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="aelx-wprof-0285" name="Heavy Wraithcannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D3</characteristic>
@@ -17004,7 +15905,7 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                     <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wound rolls of 6+ inflict 2 mortal wounds.</characteristic>
                   </characteristics>
                 </profile>
-                <profile id="aelx-wprof-0471" name="Ghostblade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="aelx-wprof-0286" name="Ghostblade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -17021,9 +15922,9 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="aelx-twin-sun-cannons-0474" name="Twin Sun-Cannons" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-twin-sun-cannons-0289" name="Twin Sun-Cannons" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="aelx-wprof-0473" name="Twin Sun-Cannons" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="aelx-wprof-0288" name="Twin Sun-Cannons" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2D6</characteristic>
@@ -17042,37 +15943,37 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="aelx-wrev-wrist-0475" name="Secondary Shoulder Mounts (up to 2)" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-wrev-wrist-0290" name="Secondary Shoulder Mounts (up to 2)" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0476" type="min" />
-            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0477" type="max" />
+            <constraint field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-min-0291" type="min" />
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0292" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="aelx-el-0478" name="Shuriken Cannon" hidden="false" collective="false" import="true" targetId="64d6-6994-d3e8-6e09" type="selectionEntry">
+            <entryLink id="aelx-el-0293" name="Shuriken Cannon" hidden="false" collective="false" import="true" targetId="64d6-6994-d3e8-6e09" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="10.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0479" name="Starcannon" hidden="false" collective="false" import="true" targetId="c628-671e-285b-b6bf" type="selectionEntry">
+            <entryLink id="aelx-el-0294" name="Starcannon" hidden="false" collective="false" import="true" targetId="c628-671e-285b-b6bf" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="13.0" />
               </modifiers>
             </entryLink>
-            <entryLink id="aelx-el-0480" name="Flamer" hidden="false" collective="false" import="true" targetId="b969-a701-0d20-5adf" type="selectionEntry">
+            <entryLink id="aelx-el-0295" name="Flamer" hidden="false" collective="false" import="true" targetId="b969-a701-0d20-5adf" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="points" value="6.0" />
               </modifiers>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="aelx-wrev-runes-0481" name="Spirit-Host Runes" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="aelx-wrev-runes-0296" name="Spirit-Host Runes" hidden="false" collective="false" import="true">
           <selectionEntries>
-            <selectionEntry id="aelx-rune-of-keen-wrait-0484" name="Rune of Keen Wraith-Sight" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-rune-of-keen-wrait-0299" name="Rune of Keen Wraith-Sight" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0483" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0298" type="max" />
               </constraints>
               <profiles>
-                <profile id="aelx-aprof-0482" name="Wraith-Sight" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0297" name="Wraith-Sight" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Improves BS to 2+ for ranged weapons.</characteristic>
                   </characteristics>
@@ -17084,12 +15985,12 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="aelx-shield-rune-of-vau-0487" name="Shield-Rune of Vaul" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-shield-rune-of-vau-0302" name="Shield-Rune of Vaul" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0486" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0301" type="max" />
               </constraints>
               <profiles>
-                <profile id="aelx-aprof-0485" name="Shield-Rune" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0300" name="Shield-Rune" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Grants a 5+ invulnerable save against all attacks.</characteristic>
                   </characteristics>
@@ -17101,12 +16002,12 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="aelx-rune-of-khaine-s-w-0490" name="Rune of Khaine's Wrath" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="aelx-rune-of-khaine-s-w-0305" name="Rune of Khaine's Wrath" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0489" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-max-0304" type="max" />
               </constraints>
               <profiles>
-                <profile id="aelx-aprof-0488" name="Khaine's Wrath" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="aelx-aprof-0303" name="Khaine's Wrath" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Adds +1 to Attacks and +1″ to Charge rolls.</characteristic>
                   </characteristics>
@@ -17122,8 +16023,8 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="aelx-el-0491" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
-        <entryLink id="aelx-el-0492" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="aelx-el-0306" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+        <entryLink id="aelx-el-0307" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="105.0" />
@@ -17131,19 +16032,19 @@ unit can emerge from the webway – set this unit up anywhere on the battlefield
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="aelx-strands-of-fate-0528" name="Strands of Fate (8.5E Army Rule)" hidden="false" collective="false" import="true" type="upgrade">
+    <selectionEntry id="aelx-strands-of-fate-0343" name="Strands of Fate (8.5E Army Rule)" hidden="false" collective="false" import="true" type="upgrade">
       <constraints>
-        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-sof-max-0529" type="max" />
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aelx-sof-max-0344" type="max" />
       </constraints>
       <profiles>
-        <profile id="aelx-aprof-0530" name="Strands of Fate (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="aelx-aprof-0345" name="Strands of Fate (8.5E)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">If your army uses Strands of Fate, at the start of the battle roll 6D6 to form your Fate Dice pool (do not include Farseer bonus dice more than once per battle round). Once per phase, before rolling an Advance, Charge, Hit, Wound, or Saving throw for a CRAFTWORLD model, you may substitute one matching Fate die from the pool as an unmodified roll equal to that die's value.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="aelx-cat-0531" name="Primary" hidden="false" targetId="fcff-0f21-93e6-1ddc" primary="true" />
+        <categoryLink id="aelx-cat-0346" name="Primary" hidden="false" targetId="fcff-0f21-93e6-1ddc" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0.0" />
