@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Adeptus Custodes" revision="56" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="15da-7509-9f21-b14e" name="Imperium - Talons of the Emperor" revision="57" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="129">
   <publications>
     <publication id="0fb8-6813-pubN67796" name="Supplement: Angels of Death" />
   </publications>
@@ -25,6 +25,22 @@
     <categoryEntry id="ex-category-orn-stenos" name="Orn Stenos" hidden="false" />
     <categoryEntry id="ex-category-tribune" name="Tribune" hidden="false" />
     <categoryEntry id="ex-category-samaugus" name="Samaugus" hidden="false" />
+    <categoryEntry id="be18-af79-8c70-633f" name="Faction: Astra Telepathica" hidden="false" />
+    <categoryEntry id="8bcf-a0bd-54ad-9531" name="Faction: Sisters of Silence" hidden="false" />
+    <categoryEntry id="8f2a-01c6-005f-1866" name="Witchseekers" hidden="false" />
+    <categoryEntry id="8b48-20db-5b9b-5fd7" name="Null-Maiden Rhino" hidden="false" />
+    <categoryEntry id="dd65-0ed5-6aa3-0f9f" name="Vigilators" hidden="false" />
+    <categoryEntry id="4b0b-94bb-a2de-73d3" name="Prosecutors" hidden="false" />
+    <categoryEntry id="talons-cat-talons-of-the-emperor" name="Faction: Talons of the Emperor" hidden="false" />
+    <categoryEntry id="talons-cat-anathema-psykana" name="Anathema Psykana" hidden="false" />
+    <categoryEntry id="talons-cat-valerian" name="Valerian" hidden="false" />
+    <categoryEntry id="talons-cat-aleya" name="Aleya" hidden="false" />
+    <categoryEntry id="talons-cat-knight-centura" name="Knight-Centura" hidden="false" />
+    <categoryEntry id="talons-cat-pursuers" name="Sisters of Silence Pursuers" hidden="false" />
+    <categoryEntry id="talons-cat-null-riders" name="Sisters of Silence Null-Riders" hidden="false" />
+    <categoryEntry id="talons-cat-oblivion-knights" name="Sisters of Silence Oblivion Knights" hidden="false" />
+    <categoryEntry id="talons-cat-eyes" name="Eyes of the Emperor" hidden="false" />
+    <categoryEntry id="talons-cat-hetaeron" name="Hetaeron Companion Guard" hidden="false" />
   </categoryEntries>
   <selectionEntries>
     <selectionEntry id="c5aa-0505-8895-1d7c" name="Shield Host" hidden="false" collective="false" import="true" type="upgrade">
@@ -230,6 +246,101 @@
     <entryLink id="link-cust-unit-blade-champion" name="Blade Champion" targetId="cust-unit-blade-champion" type="selectionEntry" hidden="false" collective="false" import="true" />
     <entryLink id="link-cust-unit-gyrfalcon-jetbike-sodality" name="Gyrfalcon Jetbike Sodality" targetId="cust-unit-gyrfalcon-jetbike-sodality" type="selectionEntry" hidden="false" collective="false" import="true" />
     <entryLink id="link-cust-unit-tribune-aurelius-orn-stenos-samaugus-the-executioner-the-twin-champions-of-the-emperor" name="Tribune Aurelius Orn Stenos &amp; Samaugus the Executioner - The Twin Champions of the Emperor" targetId="cust-unit-tribune-aurelius-orn-stenos-samaugus-the-executioner-the-twin-champions-of-the-emperor" type="selectionEntry" hidden="false" collective="false" import="true" />
+    <entryLink id="talons-link-4e40-4bc6-5bbb-7b98" name="Prosecutors" hidden="false" collective="false" import="true" targetId="4e40-4bc6-5bbb-7b98" type="selectionEntry" />
+    <entryLink id="talons-link-7392-e278-494b-8b66" name="Vigilators" hidden="false" collective="false" import="true" targetId="7392-e278-494b-8b66" type="selectionEntry" />
+    <entryLink id="talons-link-7ce8-5cff-cc35-753d" name="Witchseekers" hidden="false" collective="false" import="true" targetId="7ce8-5cff-cc35-753d" type="selectionEntry" />
+    <entryLink id="talons-link-d233-0d52-7b70-1fdd" name="Null-Maiden Rhino" hidden="false" collective="false" import="true" targetId="d233-0d52-7b70-1fdd" type="selectionEntry" />
+    <entryLink id="link-talons-unit-valerian" name="Shield-Captain Valerian" hidden="false" collective="false" import="true" targetId="talons-unit-valerian" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-valerian-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-talons-unit-valerian-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-valerian-cat-2" name="Faction: Adeptus Custodes" hidden="false" targetId="c8f7-6d2e-f4b8-f7a5" primary="false" />
+        <categoryLink id="link-talons-unit-valerian-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-valerian-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-valerian-cat-5" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-talons-unit-valerian-cat-6" name="Valerian" hidden="false" targetId="talons-cat-valerian" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-aleya" name="Knight-Centura Aleya" hidden="false" collective="false" import="true" targetId="talons-unit-aleya" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-aleya-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-talons-unit-aleya-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-2" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-4" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-5" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-6" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-talons-unit-aleya-cat-7" name="Aleya" hidden="false" targetId="talons-cat-aleya" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-knight-centura" name="Knight-Centura" hidden="false" collective="false" import="true" targetId="talons-unit-knight-centura" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-knight-centura-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-2" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-4" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-5" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-6" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-talons-unit-knight-centura-cat-7" name="Knight-Centura" hidden="false" targetId="talons-cat-knight-centura" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-eyes-of-the-emperor" name="Eyes of the Emperor" hidden="false" collective="false" import="true" targetId="talons-unit-eyes-of-the-emperor" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-2" name="Faction: Adeptus Custodes" hidden="false" targetId="c8f7-6d2e-f4b8-f7a5" primary="false" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-5" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-talons-unit-eyes-of-the-emperor-cat-6" name="Eyes of the Emperor" hidden="false" targetId="talons-cat-eyes" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-hetaeron-companions" name="Hetaeron Companion Guard" hidden="false" collective="false" import="true" targetId="talons-unit-hetaeron-companions" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-2" name="Faction: Adeptus Custodes" hidden="false" targetId="c8f7-6d2e-f4b8-f7a5" primary="false" />
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-hetaeron-companions-cat-5" name="Hetaeron Companion Guard" hidden="false" targetId="talons-cat-hetaeron" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-sos-pursuers" name="Sisters of Silence Pursuers" hidden="false" collective="false" import="true" targetId="talons-unit-sos-pursuers" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-0" name="Fast Attack" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-2" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-4" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-5" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-6" name="Beast" hidden="false" targetId="7892-58f7-e769-4d87" primary="false" />
+        <categoryLink id="link-talons-unit-sos-pursuers-cat-7" name="Sisters of Silence Pursuers" hidden="false" targetId="talons-cat-pursuers" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-sos-null-riders" name="Sisters of Silence Null-Riders (Jetbikes)" hidden="false" collective="false" import="true" targetId="talons-unit-sos-null-riders" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-0" name="Fast Attack" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-2" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-4" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-5" name="Biker" hidden="false" targetId="1c6f-0311-3eba-3180" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-6" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+        <categoryLink id="link-talons-unit-sos-null-riders-cat-7" name="Sisters of Silence Null-Riders" hidden="false" targetId="talons-cat-null-riders" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-talons-unit-sos-oblivion-knights" name="Sisters of Silence Oblivion Knights" hidden="false" collective="false" import="true" targetId="talons-unit-sos-oblivion-knights" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-1" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-2" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-3" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-4" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-5" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-talons-unit-sos-oblivion-knights-cat-6" name="Sisters of Silence Oblivion Knights" hidden="false" targetId="talons-cat-oblivion-knights" primary="false" />
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <infoLinks>
     <infoLink id="0508-3a54-f9c7-3ddb" name="Aegis of the Emperor" hidden="false" targetId="da31-ec45-c4cc-0890" type="rule" />
@@ -2316,7 +2427,7 @@
             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6403,6 +6514,1820 @@ The surviving champion retains his current number of wounds and does not regain 
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry id="4e40-4bc6-5bbb-7b98" name="Prosecutors" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="increment" field="e356-c769-5920-6e14" value="3">
+          <conditions>
+            <condition field="selections" scope="4e40-4bc6-5bbb-7b98" value="5.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="greaterThan" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile id="129c-2c6a-a47f-fd78" name="Prosecution Protocols" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">“Models in this unit can target enemy CHARACTERSthat are PSYKERS, even if they are not the closest enemy unit.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="8231-f4e8-3a05-3261" name="New InfoLink" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="5b1e-3106-1b7d-7993" name="New InfoLink" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="4efd-4819-8919-1dc4" name="Null Maidens" hidden="false" targetId="1d9b-613f-0500-05ef" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="ef5f-c184-738d-6cbc" name="Troops" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
+        <categoryLink id="cd19-1daa-0bcb-8e69" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="e298-eade-af3c-8832" name="Faction: Astra Telepathica" hidden="false" targetId="be18-af79-8c70-633f" primary="false" />
+        <categoryLink id="0612-004b-2f9c-47f4" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="bf5f-fb67-19c7-9038" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="de24-b147-eb9d-f217" name="Prosecutors" hidden="false" targetId="4b0b-94bb-a2de-73d3" primary="false" />
+        <categoryLink id="talons-pros-cat-tal" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="talons-pros-cat-ana" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="1065-a44d-41ef-61bd" name="Prosecutor" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="18d6-1300-536e-feca" type="min" />
+            <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="b217-50d6-a479-cd02" type="max" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="fa48-82b7-dd6e-11f0" name="Sister" hidden="false" targetId="51d5-499d-ed37-9100" type="profile">
+              <modifiers>
+                <modifier type="set" field="name" value="Prosecutor" />
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="2452-60bc-7b05-2639" name="Boltgun" hidden="false" collective="false" import="true" targetId="ca06-ac13-d02f-6f9a" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7948-0b4d-2303-f5a0" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aa46-94ae-f5c4-9671" type="min" />
+              </constraints>
+            </entryLink>
+            <entryLink id="747c-48a7-7208-5991" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3e04-24a0-dada-2b39" name="Sister Superior" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="f834-4bda-247d-068f" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="703c-df6d-d43e-5576" type="min" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="21dc-f003-bbdc-4a1b" name="New InfoLink" hidden="false" targetId="a3b5-26be-117c-5dfa" type="profile" />
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="3410-fcac-4e1f-ae0d" name="New EntryLink" hidden="false" collective="false" import="true" targetId="b61f-a3c1-827d-c5b6" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d70a-f2d4-8d12-5719" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1749-7a19-f0b4-76af" type="max" />
+              </constraints>
+            </entryLink>
+            <entryLink id="86a7-06fa-37b3-d53f" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="358a-e15b-58b5-0a65" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="3145-c26a-8d83-7c86" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="3.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d233-0d52-7b70-1fdd" name="Null-Maiden Rhino" page="0" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="05fb-55c1-c5d0-2453" name="Self-Repair" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">At the start of your turn, if this model has lost any wounds, you can roll one D6; on a 6 thism odel regains 1 lost wound.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="f921-0782-81b7-2577" name="Null-Maiden Rhino" publicationId="a008-1eeb-pubN69744" hidden="false" typeId="b3a8-0452-7436-44d1" typeName="Transport">
+          <characteristics>
+            <characteristic name="Capacity" typeId="15aa-1916-a38b-d223">This model can transport 10 SISTERS OF SILENCE / ANATHEMA PSYKANA INFANTRY models.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="aefb-58d6-c136-217f" name="Null-Maiden Rhino" publicationId="a008-1eeb-pubN69744" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">*</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">6+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">*</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">6</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">7</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">10</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">*</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="abc6-7dfe-4533-443f" name="Null-Maiden Rhino 1" hidden="false" typeId="5f4f-ea74-0630-4afe" typeName="Wound Track">
+          <characteristics>
+            <characteristic name="Remaining W" typeId="8e45-c866-b2d4-c9ab">6-10</characteristic>
+            <characteristic name="Characteristic 1" typeId="bf41-c860-50bc-2a7e">12"</characteristic>
+            <characteristic name="Characteristic 2" typeId="dc18-e51f-309b-8efa">3+</characteristic>
+            <characteristic name="Characteristic 3" typeId="df06-8eca-150f-90ba">3</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="02da-e95f-db6f-30c1" name="Null-Maiden Rhino 2" hidden="false" typeId="5f4f-ea74-0630-4afe" typeName="Wound Track">
+          <characteristics>
+            <characteristic name="Remaining W" typeId="8e45-c866-b2d4-c9ab">3-5</characteristic>
+            <characteristic name="Characteristic 1" typeId="bf41-c860-50bc-2a7e">6"</characteristic>
+            <characteristic name="Characteristic 2" typeId="dc18-e51f-309b-8efa">4+</characteristic>
+            <characteristic name="Characteristic 3" typeId="df06-8eca-150f-90ba">D3</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="7aea-7a1e-3922-8854" name="Null-Maiden Rhino 3" hidden="false" typeId="5f4f-ea74-0630-4afe" typeName="Wound Track">
+          <characteristics>
+            <characteristic name="Remaining W" typeId="8e45-c866-b2d4-c9ab">1-2</characteristic>
+            <characteristic name="Characteristic 1" typeId="bf41-c860-50bc-2a7e">3"</characteristic>
+            <characteristic name="Characteristic 2" typeId="dc18-e51f-309b-8efa">5+</characteristic>
+            <characteristic name="Characteristic 3" typeId="df06-8eca-150f-90ba">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="f9c7-234a-b561-566d" name="Explodes" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">When this model is destroyed, roll one D6 before any embarked models disembark, and before removing it from play. On a 6 it expldes, and each unit within 6" suffers D3 mortal wounds.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="63fb-58b0-fe2f-859d" name="Null-Maiden Rhino" hidden="false" typeId="5f4f-ea74-0630-4afe" typeName="Wound Track">
+          <characteristics>
+            <characteristic name="Remaining W" typeId="8e45-c866-b2d4-c9ab">-</characteristic>
+            <characteristic name="Characteristic 1" typeId="bf41-c860-50bc-2a7e">M</characteristic>
+            <characteristic name="Characteristic 2" typeId="dc18-e51f-309b-8efa">BS</characteristic>
+            <characteristic name="Characteristic 3" typeId="df06-8eca-150f-90ba">A</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="bf81-be82-621d-6b5e" name="Smoke Launchers" hidden="false" targetId="c883-3078-1367-cc2c" type="profile" />
+        <infoLink id="63eb-464f-73b0-b1b0" name="Null Maidens" hidden="false" targetId="1d9b-613f-0500-05ef" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8609-90d5-c659-e642" name="New CategoryLink" hidden="false" targetId="1b66-3f5f-6705-079a" primary="true" />
+        <categoryLink id="talons-nmr-cat-imp" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="talons-nmr-cat-sos" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="talons-nmr-cat-tal" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="talons-nmr-cat-ana" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+        <categoryLink id="talons-nmr-cat-veh" name="Vehicle" hidden="false" targetId="c8fd-783f-3230-493e" primary="false" />
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="a58c-7157-6cb1-1496" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="8f4e-78a1-a877-65fc" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+        <entryLink id="6960-b276-92d2-fa7e" name="Storm bolter" hidden="false" collective="false" import="true" targetId="2b03-8d64-3711-f300" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="71aa-a020-70eb-f7f1" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0d2f-2483-f5ee-63c5" type="max" />
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="2.0" />
+          </costs>
+        </entryLink>
+        <entryLink id="c8e8-860a-79b5-ce62" name="Hunter-killer missile" hidden="false" collective="false" import="true" targetId="32bf-b117-4ecf-5165" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5597-4d2b-05e5-25bd" type="max" />
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="6.0" />
+          </costs>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="65.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7392-e278-494b-8b66" name="Vigilators" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="increment" field="e356-c769-5920-6e14" value="4">
+          <conditions>
+            <condition field="selections" scope="7392-e278-494b-8b66" value="5.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="greaterThan" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="a9ef-ca40-f4eb-ad2b" name="New InfoLink" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="43b1-e243-98ca-7093" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="cfc7-8eef-2914-1b37" name="Null Maidens" hidden="false" targetId="1d9b-613f-0500-05ef" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="8173-a712-8432-022a" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="7f8e-db7f-fcc8-bb04" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="1244-399e-7e66-5478" name="Faction: Astra Telepathica" hidden="false" targetId="be18-af79-8c70-633f" primary="false" />
+        <categoryLink id="e18b-c0c9-82aa-9c82" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="a49b-56ba-2ae5-bf53" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="968b-abb4-551d-7635" name="Vigilators" hidden="false" targetId="dd65-0ed5-6aa3-0f9f" primary="false" />
+        <categoryLink id="talons-vig-cat-tal" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="talons-vig-cat-ana" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="8cb6-d8a7-f681-40c5" name="Vigilator" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="6418-960c-2693-069c" type="min" />
+            <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="751c-4047-a63b-2227" type="max" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="30c4-06e9-85d1-de05" name="New InfoLink" hidden="false" targetId="51d5-499d-ed37-9100" type="profile">
+              <modifiers>
+                <modifier type="set" field="name" value="Vigilator" />
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="a01b-fe50-2ea7-8ff0" name="Executioner Greatblade" hidden="false" collective="false" import="true" targetId="c519-ed06-1c3c-02a9" type="selectionEntry">
+              <costs>
+                <cost name="pts" typeId="points" value="5.0" />
+              </costs>
+            </entryLink>
+            <entryLink id="dee7-debe-95c4-0f03" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6aab-d9a0-000f-7a21" name="Sister Superior" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="59b1-575c-7024-00bd" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9488-fcf4-e233-62a3" type="min" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="de36-cffd-bdd5-61e3" name="New InfoLink" hidden="false" targetId="a3b5-26be-117c-5dfa" type="profile" />
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="384c-f7a5-a60e-8097" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+            <entryLink id="f074-3e42-9ad7-12da" name="Executioner Greatblade" hidden="false" collective="false" import="true" targetId="c519-ed06-1c3c-02a9" type="selectionEntry">
+              <costs>
+                <cost name="pts" typeId="points" value="5.0" />
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="221e-871c-7381-94b9" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="7c9b-f6a6-21aa-442e" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7ce8-5cff-cc35-753d" name="Witchseekers" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="increment" field="e356-c769-5920-6e14" value="5">
+          <conditions>
+            <condition field="selections" scope="7ce8-5cff-cc35-753d" value="5.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="greaterThan" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <infoLinks>
+        <infoLink id="7154-c494-e849-3c4a" name="New InfoLink" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="8bf8-9b25-8580-5684" name="New InfoLink" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="247b-24eb-ee54-e430" name="Null Maidens" hidden="false" targetId="1d9b-613f-0500-05ef" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="77d1-ed79-e6f0-7ab3" name="Fast Attack" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
+        <categoryLink id="2f3f-d90e-71d4-730a" name="Faction: Imperium" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="cc6b-2cf8-1586-10da" name="Faction: Astra Telepathica" hidden="false" targetId="be18-af79-8c70-633f" primary="false" />
+        <categoryLink id="7feb-7204-0ca0-e902" name="Faction: Sisters of Silence" hidden="false" targetId="8bcf-a0bd-54ad-9531" primary="false" />
+        <categoryLink id="7532-7036-fef0-66a9" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="8ab5-9c2c-64d3-c8e1" name="Witchseekers" hidden="false" targetId="8f2a-01c6-005f-1866" primary="false" />
+        <categoryLink id="talons-ws-cat-tal" name="Faction: Talons of the Emperor" hidden="false" targetId="talons-cat-talons-of-the-emperor" primary="false" />
+        <categoryLink id="talons-ws-cat-ana" name="Anathema Psykana" hidden="false" targetId="talons-cat-anathema-psykana" primary="false" />
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="7f87-2fb3-f4d7-56b5" name="Witchseeker" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="6306-760e-6eb6-0346" type="min" />
+            <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="d572-2ad4-65cc-5b10" type="max" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="c6c1-2908-cd3f-59fe" name="New InfoLink" hidden="false" targetId="51d5-499d-ed37-9100" type="profile">
+              <modifiers>
+                <modifier type="set" field="name" value="Witchseeker" />
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <selectionEntries>
+            <selectionEntry id="b7aa-8e4f-cccd-b749" name="Flamer" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4881-b4df-ce6c-2809" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f34-a41d-f406-1ff8" type="min" />
+              </constraints>
+              <infoLinks>
+                <infoLink id="2751-8119-8a3c-edea" name="New InfoLink" hidden="false" targetId="cdc3-3459-a28c-a9cf" type="profile" />
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="6.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
+            <entryLink id="715f-85ad-1b89-8cb5" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5b1d-9fd8-9be9-5722" name="Sister Superior" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="88ad-b081-e382-f584" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6349-726e-b229-0932" type="min" />
+          </constraints>
+          <infoLinks>
+            <infoLink id="9c2f-bde9-a28b-2e44" name="New InfoLink" hidden="false" targetId="a3b5-26be-117c-5dfa" type="profile" />
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="91da-92ad-d0e8-033a" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry" />
+            <entryLink id="f3cd-47ae-169f-cfe8" name="Flamer" hidden="false" collective="false" import="true" targetId="fd22-6743-2d4c-dd62" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7603-5de5-91fe-2fb3" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="700c-dcde-9222-ec5f" type="max" />
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="c156-42fb-557a-18b5" name="Battle Honors" hidden="false" collective="false" import="true" targetId="5518-d0f5-a880-d71c" type="selectionEntryGroup" />
+        <entryLink id="2505-c214-95dd-85ab" name="Unit has battle honors?" hidden="false" collective="false" import="true" targetId="4763-757f-499f-d998" type="selectionEntry" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+      <profiles>
+        <profile id="talons-ws-scout" name="Sanctified Vanguards (Scout 6&quot;)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">At the start of the first battle round, before the first activation, this unit may make a Normal Move of up to 6".</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry id="fde4-9464-39bc-8968" name="Psyk-Out Grenades" hidden="false" collective="true" import="true" type="upgrade">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7f5e-9ffd-6488-6413" type="max" />
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="221b-7f1c-60ca-9a88" type="min" />
+      </constraints>
+      <profiles>
+        <profile id="09ef-b060-3351-ab33" name="Psyk-Out Grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Grenade D3</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">2</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">When resolving an attack made with this weapon against a PSYKER or DAEMON unit, a hit roll of 6+ inflicts a mortal wound on the target and the attack sequence ends.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c519-ed06-1c3c-02a9" name="Executioner Greatblade" hidden="false" collective="true" import="true" type="upgrade">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a68f-050e-2ffa-6a9c" type="max" />
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5efc-2dc2-0ea2-3421" type="min" />
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c5f9-28f5-6ff7-f920" type="min" />
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2774-af5a-b54b-7db8" type="max" />
+      </constraints>
+      <profiles>
+        <profile id="2858-51c2-08df-5584" name="Executioner Greatblade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" />
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="points" value="5.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-valerian" name="Shield-Captain Valerian" hidden="false" collective="false" import="true" type="model">
+      <constraints>
+        <constraint id="talons-val-max" type="max" field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+      </constraints>
+      <infoLinks>
+        <infoLink id="talons-val-aegis" name="Aegis of the Emperor" hidden="false" targetId="da31-ec45-c4cc-0890" type="rule" />
+        <infoLink id="talons-val-chosen" name="The Emperor's Chosen" hidden="false" targetId="1e71-94f5-bafc-45ba" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-val-stat" name="Valerian" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">6</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">5</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-val-gnosis-r" name="Gnosis (Ranged)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-val-gnosis-m" name="Gnosis (Melee)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Invulnerable saving throws cannot be taken against attacks made with this weapon, and models cannot ignore lost wounds via Feel No Pain or damage-cap abilities.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-val-laurels" name="The Golden Laurels" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Once per battle round, you may change the result of one hit roll, wound roll, or saving throw made for this model to an unmodified 6.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-val-hero" name="Hero of the Lion's Gate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Subtract 1 from melee hit rolls targeting this model.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-val-pair" name="Peacemaker Bond" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">While this model is within 6" of a friendly Aleya model, both models add 1 to hit rolls and wound rolls.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink id="talons-val-mis" name="Misericordia" hidden="false" collective="false" import="true" targetId="77ea-4be8-f3d1-1f4d" type="selectionEntry" />
+        <entryLink id="talons-val-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="2471-0b95-738c-edd9" type="selectionEntry" />
+        <entryLink id="talons-val-wlt" name="Warlord Trait" hidden="false" collective="false" import="true" targetId="9cb6-59c5-6934-31ed" type="selectionEntryGroup" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="125" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="7" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-aleya" name="Knight-Centura Aleya" hidden="false" collective="false" import="true" type="model">
+      <constraints>
+        <constraint id="talons-ale-max" type="max" field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+      </constraints>
+      <infoLinks>
+        <infoLink id="talons-ale-pa" name="Psychic Abomination" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="talons-ale-wh" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="talons-ale-tal" name="Talons of the Emperor" hidden="false" targetId="talons-rule-talons-of-the-emperor" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-ale-stat" name="Aleya" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">4</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-ale-somnus" name="Somnus" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Invulnerable saving throws cannot be taken against attacks made with this weapon by PSYKER units.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-ale-inv" name="Tenacious Spirit" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 5+ invulnerable save and always fights first in the Fight step if it charged or was charged.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-ale-tac" name="Tactical Acumen" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly ANATHEMA PSYKANA units within 6" may re-roll charge rolls and hit rolls of 1. While within 6" of Valerian, both models add 1 to hit rolls and wound rolls.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink id="talons-ale-pg" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry">
+          <constraints>
+            <constraint id="talons-ale-pg-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-ale-pg-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+        <entryLink id="talons-ale-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="2471-0b95-738c-edd9" type="selectionEntry" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="75" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-knight-centura" name="Knight-Centura" hidden="false" collective="false" import="true" type="model">
+      <infoLinks>
+        <infoLink id="talons-kc-pa" name="Psychic Abomination" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="talons-kc-wh" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="talons-kc-tal" name="Talons of the Emperor" hidden="false" targetId="talons-rule-talons-of-the-emperor" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-kc-stat" name="Knight-Centura" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">4</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-kc-inv" name="Refractor Field" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 5+ invulnerable save.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-kc-vigil" name="Seeker's Vigil" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly ANATHEMA PSYKANA units within 6" add 2" to their Move characteristic and may Fall Back and still shoot or charge during the same battle round.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="talons-kc-wpns" name="Weapon Loadout" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-kc-w-gb">
+          <constraints>
+            <constraint id="talons-kc-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-kc-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-kc-w-gb" name="Executioner Greatblade" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-kc-w-gb-p" name="Master-crafted Executioner Greatblade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-kc-w-bg" name="Master-crafted Boltgun" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-kc-w-bg-p" name="Master-crafted Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-kc-w-fl" name="Witchseeker Flamer" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-kc-w-fl-p" name="Witchseeker Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Automatically hits.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-kc-w-rp" name="Twin Null-Bolter &amp; Power Rapier" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-kc-w-rp-r" name="Twin Null-Bolter" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Targets PSYKERs on 2+ to wound.</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-kc-w-rp-m" name="Power Rapier" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Make 2 additional attacks with this weapon.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="talons-kc-pg" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry">
+          <constraints>
+            <constraint id="talons-kc-pg-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-kc-pg-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+        <entryLink id="talons-kc-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="2471-0b95-738c-edd9" type="selectionEntry" />
+        <entryLink id="talons-kc-wlt" name="Anathema Psykana Warlord Trait" hidden="false" collective="false" import="true" targetId="talons-sos-wlt" type="selectionEntryGroup" />
+        <entryLink id="talons-kc-rel" name="Anathema Psykana Relics" hidden="false" collective="false" import="true" targetId="talons-sos-relics" type="selectionEntryGroup" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="50" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="3" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-eyes-of-the-emperor" name="Eyes of the Emperor" hidden="false" collective="false" import="true" type="model">
+      <infoLinks>
+        <infoLink id="talons-eyes-aegis" name="Aegis of the Emperor" hidden="false" targetId="da31-ec45-c4cc-0890" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-eyes-stat" name="Eye of the Emperor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">4</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-eyes-inv" name="Clandestine Auramite Weave" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 4+ invulnerable save and adds 2 to saving throws when receiving cover. It cannot be targeted by ranged attacks from more than 18" away while in cover.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-eyes-infil" name="Shadow Watcher" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">During deployment, set up this model anywhere on the battlefield more than 9" from the enemy deployment zone and enemy models. Enemy reinforcements cannot be set up within 12" of this model.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-eyes-spot" name="Imperial Informant Network" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">At the start of your Move/Shoot/Psychic activation, select one visible enemy unit within 24": until the end of the battle round, friendly TALONS OF THE EMPEROR units re-roll hit rolls of 1 against that unit and ignore cover when shooting it.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="talons-eyes-w" name="Clandestine Wargear" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-eyes-longlas">
+          <constraints>
+            <constraint id="talons-eyes-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-eyes-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-eyes-longlas" name="Custodian Long-Las &amp; Misericordia" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-eyes-ll-p" name="Custodian Long-Las" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">May target CHARACTERs. Unmodified wound rolls of 6 deal 1 mortal wound in addition.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-eyes-pyr" name="Silenced Pyrithite Carbine" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-eyes-pyr-p" name="Silenced Pyrithite Carbine" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll 2D6 pick highest for damage within 9".</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-eyes-blades" name="Twin Shadow-Misericordia &amp; Phase-Cloak" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-eyes-bl-p" name="Twin Shadow-Misericordia" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Make 2 additional attacks; subtract 1 from hit rolls targeting this model.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="talons-eyes-mis" name="Misericordia" hidden="false" collective="false" import="true" targetId="77ea-4be8-f3d1-1f4d" type="selectionEntry">
+          <constraints>
+            <constraint id="talons-eyes-mis-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-eyes-mis-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="65" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-hetaeron-companions" name="Hetaeron Companion Guard" hidden="false" collective="false" import="true" type="unit">
+      <infoLinks>
+        <infoLink id="talons-het-aegis" name="Aegis of the Emperor" hidden="false" targetId="da31-ec45-c4cc-0890" type="rule" />
+        <infoLink id="talons-het-chosen" name="The Emperor's Chosen" hidden="false" targetId="1e71-94f5-bafc-45ba" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-het-body" name="Sworn Companions" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly ADEPTUS CUSTODES CHARACTERs within 3" of this unit cannot be targeted by enemy ranged attacks unless they are the closest visible enemy unit, and add 1 to melee Attacks while within 3".</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="talons-het-model" name="Hetaeron Companion" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-het-m-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-het-m-max" type="max" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="talons-het-stat" name="Hetaeron Companion" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="talons-het-wpn" name="Companion Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-het-meridian">
+              <constraints>
+                <constraint id="talons-het-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="talons-het-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="talons-het-meridian" name="Meridian Blades" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-het-mer-sw" name="Meridian Blades (Whirlwind)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Make 2 hit rolls for each attack made with this profile.</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="talons-het-mer-st" name="Meridian Blades (Execution)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="talons-het-gauntlet" name="Solarisite Power Gauntlet &amp; Bolt-Caster" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-het-ga-r" name="Lastrum Bolt-Caster" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="talons-het-ga-m" name="Solarisite Power Gauntlet" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">x2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Subtract 1 from hit rolls made with this weapon.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="6" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="talons-het-pyr" name="Pyrithite Spear &amp; Praesidium Shield" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-het-pyr-r" name="Pyrithite Spear (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll 2D6 pick highest within 6".</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="talons-het-pyr-m" name="Pyrithite Spear (Melee)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="talons-het-pyr-sh" name="Praesidium Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                      <characteristics>
+                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">The bearer has a 3+ invulnerable save.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="talons-het-mis" name="Misericordia" hidden="false" collective="false" import="true" targetId="77ea-4be8-f3d1-1f4d" type="selectionEntry" />
+          </entryLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="52" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="9" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-sos-pursuers" name="Sisters of Silence Pursuers" hidden="false" collective="false" import="true" type="unit">
+      <infoLinks>
+        <infoLink id="talons-pur-pa" name="Psychic Abomination" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="talons-pur-wh" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="talons-pur-tal" name="Talons of the Emperor" hidden="false" targetId="talons-rule-talons-of-the-emperor" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-pur-scout" name="Inexorable Stalkers (Scout 6&quot;)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">At the start of the first battle round, before the first activation, this unit may make a Normal Move of up to 6".</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-pur-scent" name="Hunter's Quarry" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models in this unit may re-roll failed wound rolls against PSYKER and CHARACTER units.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="talons-pur-comp" name="Pursuer Cadre (3-6 Sisters)" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-pur-sister">
+          <constraints>
+            <constraint id="talons-pur-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-pur-max" type="max" field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-pur-mistress" name="Pursuer Mistress" type="model" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="talons-pur-mis-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="talons-pur-mis-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="talons-pur-mis-stat" name="Pursuer Mistress" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="talons-pur-mis-w" name="Pursuer Gear" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-pur-mis-blades">
+                  <constraints>
+                    <constraint id="talons-pur-mw-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-pur-mw-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-pur-mis-blades" name="Needle Pistol &amp; Dual Raptor-Blades" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-pur-mis-np" name="Silenced Needle Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Always wounds non-VEHICLE units on a 2+.</characteristic>
+                          </characteristics>
+                        </profile>
+                        <profile id="talons-pur-mis-rb" name="Dual Raptor-Blades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Make 1 additional attack.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-pur-mis-whip" name="Snare-Net &amp; Neuro-Whip" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-pur-mis-wh-p" name="Neuro-Whip &amp;amp; Snare-Net" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Units hit suffer -2" Move and -2 to Charge rolls until the end of the next battle round.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="3" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+              <costs>
+                <cost name="pts" typeId="points" value="18" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-pur-sister" name="Sister Pursuer" type="model" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="talons-pur-sis-max" type="max" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="talons-pur-sis-stat" name="Sister Pursuer" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="talons-pur-sis-w" name="Pursuer Gear" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-pur-sis-blades">
+                  <constraints>
+                    <constraint id="talons-pur-sw-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-pur-sw-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-pur-sis-blades" name="Needle Pistol &amp; Dual Raptor-Blades" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-pur-sis-np" name="Silenced Needle Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Always wounds non-VEHICLE units on a 2+.</characteristic>
+                          </characteristics>
+                        </profile>
+                        <profile id="talons-pur-sis-rb" name="Dual Raptor-Blades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Make 1 additional attack.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-pur-sis-whip" name="Snare-Net &amp; Neuro-Whip" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-pur-sis-wh-p" name="Neuro-Whip &amp;amp; Snare-Net" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Units hit suffer -2" Move and -2 to Charge rolls until the end of the next battle round.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="3" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-pur-sis-sniper" name="Null-Longlas Sniper Rifle" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-pur-sis-sn-p" name="Null-Longlas Sniper Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">May target CHARACTERs and PSYKERS. Unmodified wound roll of 6 deals 1 mortal wound in addition.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="5" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+              <costs>
+                <cost name="pts" typeId="points" value="18" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="talons-pur-beasts" name="Pursuer Hunt-Beasts (1-2 Accompanying Beasts)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-pur-beasts-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-pur-beasts-max" type="max" field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-pur-mastiff" name="Cyber-Mastiff" type="model" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-pur-mast-stat" name="Cyber-Mastiff" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">9"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">-</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">6</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-pur-mast-jaw" name="Augmetic Shredder Jaws" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Re-roll failed wound rolls against INFANTRY.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="14" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-pur-psyhound" name="Anathema Psy-Hound" type="model" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-pur-psyh-stat" name="Anathema Psy-Hound" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">9"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">-</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">6</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-pur-psyh-bite" name="Null-Collar Fangs" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Inflicts 2 damage against PSYKERs.</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-pur-psyh-ab" name="Psychic Disruption Hound" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy PSYKERS within 12" subtract 1 from Psychic tests.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="16" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-pur-raptor" name="Hunt-Raptor (Psyk-Hawk)" type="model" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="talons-pur-rap-stat" name="Hunt-Raptor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">12"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">-</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">6</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-pur-rap-tal" name="Razor Talons" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="talons-pur-rap-ab" name="Diving Harrier" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units engaged by this unit cannot fire Overwatch or Set Overwatch.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="15" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="talons-pur-pg" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry">
+          <constraints>
+            <constraint id="talons-pur-pg-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-pur-pg-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-sos-null-riders" name="Sisters of Silence Null-Riders (Jetbikes)" hidden="false" collective="false" import="true" type="unit">
+      <infoLinks>
+        <infoLink id="talons-nr-pa" name="Psychic Abomination" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="talons-nr-wh" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="talons-nr-tal" name="Talons of the Emperor" hidden="false" targetId="talons-rule-talons-of-the-emperor" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-nr-inv" name="Aegis-Pattern Jetbike Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models in this unit have a 5+ invulnerable save and may Fly.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="talons-nr-turbo" name="Silent Interceptor" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">When this unit Advances, add 6" to its Move characteristic instead of rolling a D6.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="talons-nr-comp" name="Squadron Composition (3-6 Models)" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-nr-rider">
+          <constraints>
+            <constraint id="talons-nr-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-nr-max" type="max" field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-nr-mistress" name="Null-Rider Mistress" type="model" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="talons-nr-mis-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="talons-nr-mis-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="talons-nr-mis-stat" name="Null-Rider Mistress" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">14"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="talons-nr-mis-bike" name="Jetbike Nose Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-nr-mis-hb">
+                  <constraints>
+                    <constraint id="talons-nr-mb-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-nr-mb-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-nr-mis-hb" name="Hurricane Null-Bolter" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-mis-hb-p" name="Hurricane Null-Bolter" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 6</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-mis-salvo" name="Salvo Psyk-Launcher" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-mis-sm" name="Salvo Psyk-Launcher (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 damage against PSYKERs.</characteristic>
+                          </characteristics>
+                        </profile>
+                        <profile id="talons-nr-mis-sf" name="Salvo Psyk-Launcher (Flakk)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D3</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Add 1 to hit against FLY.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="8" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-mis-flamer" name="Heavy Witch-Flamer" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-mis-fl-p" name="Heavy Witch-Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Automatically hits.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="6" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="talons-nr-mis-mel" name="Melee Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-nr-mis-lance">
+                  <constraints>
+                    <constraint id="talons-nr-mm-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-nr-mm-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-nr-mis-lance" name="Executioner Lance" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-mis-l-p" name="Executioner Lance" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Strength +2 and D2 apply on a round in which this unit charged (otherwise S+1, D1).</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-mis-whip" name="Psyk-Shock Whip" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-mis-w-p" name="Psyk-Shock Whip" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Enemy units within Engagement Range subtract 1 from hit rolls and 2 from Psychic tests.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="3" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+              <costs>
+                <cost name="pts" typeId="points" value="38" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-nr-rider" name="Null-Rider" type="model" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="talons-nr-rid-max" type="max" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="talons-nr-rid-stat" name="Null-Rider" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="0bdf-a96e-9e38-7779">14"</characteristic>
+                    <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                    <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                    <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                    <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+                    <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
+                    <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
+                    <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                    <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="talons-nr-rid-bike" name="Jetbike Nose Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-nr-rid-hb">
+                  <constraints>
+                    <constraint id="talons-nr-rb-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-nr-rb-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-nr-rid-hb" name="Hurricane Null-Bolter" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-rid-hb-p" name="Hurricane Null-Bolter" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 6</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-rid-salvo" name="Salvo Psyk-Launcher" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-rid-sm" name="Salvo Psyk-Launcher (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 damage against PSYKERs.</characteristic>
+                          </characteristics>
+                        </profile>
+                        <profile id="talons-nr-rid-sf" name="Salvo Psyk-Launcher (Flakk)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D3</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Add 1 to hit against FLY.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="8" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-rid-flamer" name="Heavy Witch-Flamer" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-rid-fl-p" name="Heavy Witch-Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Automatically hits.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="6" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="talons-nr-rid-mel" name="Melee Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-nr-rid-lance">
+                  <constraints>
+                    <constraint id="talons-nr-rm-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                    <constraint id="talons-nr-rm-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="talons-nr-rid-lance" name="Executioner Lance" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-rid-l-p" name="Executioner Lance" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Strength +2 and D2 apply on a round in which this unit charged (otherwise S+1, D1).</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="0" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry id="talons-nr-rid-whip" name="Psyk-Shock Whip" type="upgrade" hidden="false" collective="false" import="true">
+                      <profiles>
+                        <profile id="talons-nr-rid-w-p" name="Psyk-Shock Whip" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                            <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Enemy units within Engagement Range subtract 1 from hit rolls and 2 from Psychic tests.</characteristic>
+                          </characteristics>
+                        </profile>
+                      </profiles>
+                      <costs>
+                        <cost name="pts" typeId="points" value="3" />
+                        <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+              <costs>
+                <cost name="pts" typeId="points" value="38" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="talons-nr-sq" name="Squadron Customisation (Optional)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-nr-sq-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="talons-nr-sq-damp" name="Null-Field Dampeners" type="upgrade" hidden="false" collective="false" import="true">
+              <modifiers>
+                <modifier type="increment" field="points" value="4">
+                  <repeats>
+                    <repeat scope="talons-unit-sos-null-riders" childId="model" field="selections" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" repeats="1" roundUp="false" />
+                  </repeats>
+                </modifier>
+              </modifiers>
+              <profiles>
+                <profile id="talons-nr-sq-damp-p" name="Null-Field Dampeners" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Subtract 1 from ranged hit rolls targeting this unit from more than 12" away.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="talons-nr-sq-thr" name="Interceptor Thrusters" type="upgrade" hidden="false" collective="false" import="true">
+              <modifiers>
+                <modifier type="increment" field="points" value="3">
+                  <repeats>
+                    <repeat scope="talons-unit-sos-null-riders" childId="model" field="selections" value="1" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" repeats="1" roundUp="false" />
+                  </repeats>
+                </modifier>
+              </modifiers>
+              <profiles>
+                <profile id="talons-nr-sq-thr-p" name="Interceptor Thrusters" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Add 2" to this unit&amp;apos;s Move characteristic, and it may declare a charge in a battle round in which it Advanced.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="7" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="talons-unit-sos-oblivion-knights" name="Sisters of Silence Oblivion Knights" hidden="false" collective="false" import="true" type="unit">
+      <infoLinks>
+        <infoLink id="talons-ok-pa" name="Psychic Abomination" hidden="false" targetId="68d7-b6a1-b037-6183" type="rule" />
+        <infoLink id="talons-ok-wh" name="Witch Hunters" hidden="false" targetId="bbdc-1bda-2f32-9369" type="rule" />
+        <infoLink id="talons-ok-tal" name="Talons of the Emperor" hidden="false" targetId="talons-rule-talons-of-the-emperor" type="rule" />
+      </infoLinks>
+      <profiles>
+        <profile id="talons-ok-body" name="Sworn to Silence" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly TALONS OF THE EMPEROR CHARACTERs within 3" cannot be targeted by enemy ranged attacks unless they are the closest visible unit. Models in this unit have a 5+ invulnerable save and a 4+ Feel No Pain against mortal wounds from Psychic powers.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="talons-ok-model" name="Oblivion Knight" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-ok-m-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-ok-m-max" type="max" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="talons-ok-stat" name="Oblivion Knight" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="talons-ok-wpn" name="Knight Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="talons-ok-w-gb">
+              <constraints>
+                <constraint id="talons-ok-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="talons-ok-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="talons-ok-w-gb" name="Master-crafted Executioner Greatblade" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-ok-w-gb-p" name="Master-crafted Executioner Greatblade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="talons-ok-w-ss" name="Purge-Bolter &amp; Storm Shield" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-ok-w-pb-p" name="Purge-Bolter" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 2</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="talons-ok-w-ss-p" name="Vratine Storm Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                      <characteristics>
+                        <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">The bearer has a 4+ invulnerable save.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="3" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="talons-ok-w-hf" name="Heavy Psyk-Flamer" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="talons-ok-w-hf-p" name="Heavy Psyk-Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Automatically hits. +1 to wound vs PSYKERS.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="6" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="22" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="talons-ok-pg" name="Psyk-Out Grenades" hidden="false" collective="false" import="true" targetId="fde4-9464-39bc-8968" type="selectionEntry">
+          <constraints>
+            <constraint id="talons-ok-pg-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="talons-ok-pg-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="9cb6-59c5-6934-31ed" name="Warlord Trait" hidden="true" collective="false" import="true">
@@ -7112,6 +9037,123 @@ One Use Only: Each Neutronium Cascade Mine may be used once per battle.</charact
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup id="talons-sos-wlt" name="Anathema Psykana Warlord Trait" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="talons-sos-wlt-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="talons-sos-wlt-judge" name="Silent Judge" type="upgrade" hidden="false" collective="false" import="true">
+          <profiles>
+            <profile id="talons-sos-wlt-judge-p" name="Silent Judge" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly ANATHEMA PSYKANA units within 6" gain Objective Secured (or count each model as 2 for controlling objectives) and add 1 to Morale and Rally tests.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="talons-sos-wlt-persecution" name="Mistress of Persecution" type="upgrade" hidden="false" collective="false" import="true">
+          <profiles>
+            <profile id="talons-sos-wlt-perc-p" name="Mistress of Persecution" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Add 1 to wound rolls made by this Warlord, and enemy PSYKERS within 12" suffer -2 to Psychic tests and Perils of the Warp on any double.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="talons-sos-wlt-oblivion" name="Oblivion's Edge" type="upgrade" hidden="false" collective="false" import="true">
+          <profiles>
+            <profile id="talons-sos-wlt-ob-p" name="Oblivion's Edge" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Add 1 to this Warlord&amp;apos;s Attacks characteristic and improve the AP of its melee weapons by 1.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup id="talons-sos-relics" name="Anathema Psykana Relics" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint id="talons-sos-rel-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="talons-sos-rel-cloak" name="Oblivion Knight's Cloak" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-sos-rel-cloak-max" type="max" field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="talons-sos-rel-cloak-p" name="Oblivion Knight's Cloak" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 4+ invulnerable save and a 4+ Feel No Pain against mortal wounds.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="talons-sos-rel-flamer" name="Excruciatus Psyk-Flamer" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-sos-rel-flamer-max" type="max" field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="talons-sos-rel-flamer-p" name="Excruciatus Psyk-Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Automatically hits. Inflicts +1 damage against PSYKER and DAEMON units.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="talons-sos-rel-blade" name="Raptor-Blade of Somnus" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="talons-sos-rel-blade-max" type="max" field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="talons-sos-rel-blade-p" name="Raptor-Blade of Somnus" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified wound rolls of 6 inflict 1 mortal wound in addition to normal damage (D3 mortal wounds vs PSYKER).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>
     <rule id="da31-ec45-c4cc-0890" name="Aegis of the Emperor" hidden="false">
@@ -7128,6 +9170,18 @@ This unit's invulnerable save is improved by 1 (to a maximum of 3+)</description
       <description>If your army is Battle-forged, all INFANTRY and BIKER units in ADEPTUS CUSTODES Detachments gain this ability.
 
 A unit with this ability that is within range of an objective marker (as specified in the mission) controls the objective marker even if there are more enemy models within range of the same objective marker. If an enemy unit within range of the same objective marker has a similar ability, then the objective marker is controlled by the player who has the most models within range of it as normal.</description>
+    </rule>
+    <rule id="bbdc-1bda-2f32-9369" name="Witch Hunters" hidden="false">
+      <description>When resolving an attack made by a model in this unit against a PSYKER unit, you can re-roll the wound roll.</description>
+    </rule>
+    <rule id="68d7-b6a1-b037-6183" name="Psychic Abomination" hidden="false">
+      <description>This unit cannot be targeted or affected by psychic powers. When a Psychic test or a Deny the Witch test is taken for an enemy model, subtract 1 from the total for each unit from your army with this ability within 18" of that model (to a maximum of -4).</description>
+    </rule>
+    <rule id="1d9b-613f-0500-05ef" name="Null Maidens" page="" hidden="false">
+      <description>If you have an IMPERIUM Warlord (excluding a FALLEN warlord), you can include this unit in a Vanguard Detachment. If you do so, that Detachment's HQ requirements are changed to 0-2 and its Command Benefits are changed to "None".</description>
+    </rule>
+    <rule id="talons-rule-talons-of-the-emperor" name="Talons of the Emperor" hidden="false">
+      <description>Adeptus Custodes and Sisters of Silence (Anathema Psykana) units in the same Detachment do not prevent each other from gaining Shield Host or Aegis bonuses. Friendly ADEPTUS CUSTODES units within 6" of an ANATHEMA PSYKANA unit gain a 6+ Feel No Pain against mortal wounds suffered from Psychic powers; friendly ANATHEMA PSYKANA units within 6" of an ADEPTUS CUSTODES unit add 1 to their Leadership characteristic (including for Rally tests).</description>
     </rule>
   </sharedRules>
   <sharedProfiles>
@@ -7166,6 +9220,32 @@ A unit with this ability that is within range of an objective marker (as specifi
         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">IMPERIUM INFANTRY units have a 5+ invulnerable save against ranged weapons whilst they are wholly within 9" of any friendly VEXILUS PRAETORS with this vexilla.</characteristic>
       </characteristics>
     </profile>
+    <profile id="51d5-499d-ed37-9100" name="Sister" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+      <characteristics>
+        <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+        <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+        <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+        <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+        <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+        <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+        <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
+        <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+        <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="a3b5-26be-117c-5dfa" name="Sister Superior" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+      <characteristics>
+        <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+        <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+        <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+        <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+        <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+        <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+        <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+        <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+        <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <catalogueLinks>
     <catalogueLink id="d2c3-d5ee-7da3-a91b" name="Imperium - Inquisition" targetId="2488-8077-e80e-0039" type="catalogue" importRootEntries="false" />
@@ -7186,4 +9266,9 @@ A unit with this ability that is within range of an objective marker (as specifi
       </characteristicTypes>
     </profileType>
   </profileTypes>
+  <rules>
+    <rule id="talons-top-rule-talons" name="Talons of the Emperor" hidden="false">
+      <description>Adeptus Custodes and Sisters of Silence (Anathema Psykana) units in the same Detachment fight under the Talons of the Emperor banner without breaking Shield Host rules. Friendly ADEPTUS CUSTODES within 6" of ANATHEMA PSYKANA gain a 6+ Feel No Pain against psychic mortal wounds, and ANATHEMA PSYKANA within 6" of ADEPTUS CUSTODES add 1 to Leadership (including Rally tests).</description>
+    </rule>
+  </rules>
 </catalogue>
