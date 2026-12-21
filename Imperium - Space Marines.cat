@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="227" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="228" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="846d-3c14-pubN65537" name="Index: Imperium 1 &amp; Codex: Space Marines" />
     <publication id="sw-src-24b6-2b46-pubN65537" name="Codex: Space Wolves" />
@@ -354,6 +354,13 @@
       <categoryLinks>
         <categoryLink id="805a-73ec-2da0-cec6" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="10c7-722d-e60d-3101" name="New EntryLink" hidden="false" collective="false" import="true" targetId="c4ab-433a-ad56-2172" type="selectionEntry">
       <categoryLinks>
@@ -384,6 +391,13 @@
       <categoryLinks>
         <categoryLink id="bdba-0701-edc9-b289" name="New CategoryLink" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="f86f-bb7a-fe5a-712e" name="New EntryLink" hidden="false" collective="false" import="true" targetId="2c58-b224-00e8-95f4" type="selectionEntry">
       <categoryLinks>
@@ -555,6 +569,13 @@
       <categoryLinks>
         <categoryLink id="07bb-4f93-a55a-aa7e" name="New CategoryLink" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="eb62-9163-035f-0c7f" name="New EntryLink" hidden="false" collective="false" import="true" targetId="fde4-48fe-5b25-d8c3" type="selectionEntry">
       <categoryLinks>
@@ -625,6 +646,13 @@
       <categoryLinks>
         <categoryLink id="9f76-6d3c-c7e9-2870" name="New CategoryLink" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="8e95-1ed7-799c-fb7b" name="New EntryLink" hidden="false" collective="false" import="true" targetId="1c9d-5baf-1410-2234" type="selectionEntry">
       <categoryLinks>
@@ -690,6 +718,13 @@
       <categoryLinks>
         <categoryLink id="23a5-b91f-f356-0a52" name="New CategoryLink" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="e050-9739-5f42-0094" name="New EntryLink" hidden="false" collective="false" import="true" targetId="de6d-c0fc-c631-db83" type="selectionEntry">
       <categoryLinks>
@@ -755,6 +790,13 @@
       <categoryLinks>
         <categoryLink id="1914-2c82-6867-eecc" name="New CategoryLink" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="7d08-6a9e-3e2a-7219" name="Primaris Librarian" hidden="false" collective="false" import="true" targetId="2603-7d82-fde3-aedd" type="selectionEntry">
       <categoryLinks>
@@ -771,17 +813,36 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="1" type="atLeast" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="71a1-9713-d695-baab" name="Reiver Squad" hidden="false" collective="false" import="true" targetId="7046-e724-263b-4b74" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="0529-9df3-2c3a-f089" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="8c6d-4533-1a2f-77c9" name="Primaris Apothecary" hidden="false" collective="false" import="true" targetId="2cc5-ebdd-f833-74f2" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7df4-7f7d-304e-b9b7" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="d612-9573-76e7-99ad" name="Primaris Chaplain" hidden="false" collective="false" import="true" targetId="b539-2e47-1a8f-d7d8" type="selectionEntry">
       <categoryLinks>
@@ -793,22 +854,48 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="1" type="atLeast" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="804b-791f-007f-1717" name="Aggressor Squad" hidden="false" collective="false" import="true" targetId="0f7e-ce51-f92d-0138" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="8e08-e107-d54e-eab0" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="9002-8675-823d-1a15" name="Redemptor Dreadnought" hidden="false" collective="false" import="true" targetId="ba12-f033-1337-ef00" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="ab6c-b8c2-21fd-3002" name="New CategoryLink" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="4cb6-342b-d506-eaf8" name="Repulsor" hidden="false" collective="false" import="true" targetId="3d07-7a39-998b-32c8" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="d94f-15a6-b1ed-8a40" name="New CategoryLink" hidden="false" targetId="1b66-3f5f-6705-079a" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="9397-c0dd-cdf1-6ecd" name="Land Raider Variant (Open Play)" hidden="false" collective="false" import="true" targetId="5ea6-c789-f6b9-5c00" type="selectionEntry">
       <modifiers>
@@ -838,7 +925,15 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="ac50-5c5f-dd22-057b" name="Specialist Detachment" hidden="false" collective="false" import="true" targetId="298a-d647-942d-4a55" type="selectionEntry" />
-    <entryLink id="7307-0ab2-c49d-e338" name="Suppressor Squad" hidden="false" collective="false" import="true" targetId="ec65-f1fb-6f32-11f2" type="selectionEntry" />
+    <entryLink id="7307-0ab2-c49d-e338" name="Suppressor Squad" hidden="false" collective="false" import="true" targetId="ec65-f1fb-6f32-11f2" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="f6d8-e98a-4a47-0174" name="Librarian in Phobos Armour" hidden="false" collective="false" import="true" targetId="4f17-85bd-3950-4210" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="f04b-58d0-9f02-6fea" name="New CategoryLink" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
@@ -854,22 +949,48 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="1" type="atLeast" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="c8c4-640b-d307-31d4" name="Infiltrator Squad" hidden="false" collective="false" import="true" targetId="4d98-5c31-6b1c-9002" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="232f-271c-6751-112c" name="New CategoryLink" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="8a56-445f-5995-0f7e" name="Captain in Phobos Armour" hidden="false" collective="false" import="true" targetId="04ca-503e-38b7-0380" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="74ee-3996-5b23-093c" name="New CategoryLink" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="7fed-a260-fde0-ec21" name="Eliminator Squad" hidden="false" collective="false" import="true" targetId="1156-c71b-f255-6d86" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="e1a9-279b-9e86-182a" name="New CategoryLink" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="ee5a-6567-a2a7-b679" name="Ahazra Redth" hidden="false" collective="false" import="true" targetId="14ac-cdcc-031c-2f6d" type="selectionEntry">
       <entryLinks>
@@ -1533,11 +1654,42 @@
       <categoryLinks>
         <categoryLink id="7ead-8fda-ab3f-6963" name="New CategoryLink" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="8a7d-5516-faa8-765b" name="Ancient in Terminator Armor" hidden="false" collective="false" import="true" targetId="5654-2e3b-1351-bed9" type="selectionEntry" />
-    <entryLink id="6b91-d74a-0559-5cd9" name="Impulsor" hidden="false" collective="false" import="true" targetId="9930-9131-25e4-fd41" type="selectionEntry" />
-    <entryLink id="30b1-ded9-140a-dc61" name="Incursor Squad" hidden="false" collective="false" import="true" targetId="f4be-a57c-6bf3-1115" type="selectionEntry" />
-    <entryLink id="441b-76e5-6600-1e84" name="Invictor Tactical Warsuit" hidden="false" collective="false" import="true" targetId="2c7f-89cd-0078-fb70" type="selectionEntry" />
+    <entryLink id="6b91-d74a-0559-5cd9" name="Impulsor" hidden="false" collective="false" import="true" targetId="9930-9131-25e4-fd41" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="30b1-ded9-140a-dc61" name="Incursor Squad" hidden="false" collective="false" import="true" targetId="f4be-a57c-6bf3-1115" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="441b-76e5-6600-1e84" name="Invictor Tactical Warsuit" hidden="false" collective="false" import="true" targetId="2c7f-89cd-0078-fb70" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="b00c-0531-6ae8-7c8b" name="Stratagem: Khan's Champion" hidden="false" collective="false" import="true" targetId="0336-ac06-8968-e747" type="selectionEntry" />
     <entryLink id="5c3c-e0cd-b816-611e" name="Stratagem: Honoured Sergeant" hidden="false" collective="false" import="true" targetId="d91f-bc26-6073-d34d" type="selectionEntry" />
     <entryLink id="4e5d-95c0-0521-c0ef" name="Stratagem: Honoured by Macragge" hidden="false" collective="false" import="true" targetId="66f7-9012-1e9f-ffc6" type="selectionEntry" />
@@ -1547,6 +1699,13 @@
       <categoryLinks>
         <categoryLink id="5bde-ec49-add5-faae" name="New CategoryLink" hidden="false" targetId="fcff-0f21-93e6-1ddc" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="d431-0731-a3cf-28f7" name="Stratagem: Scion of the Forge" hidden="false" collective="false" import="true" targetId="c0d1-ee6f-73bb-6393" type="selectionEntry">
       <categoryLinks>
@@ -1723,29 +1882,154 @@
             <condition field="selections" scope="roster" childId="opt-premade-black-templars" value="1" type="atLeast" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="link-import-um-marneus-calgar" name="Marneus Calgar" hidden="false" collective="false" import="true" targetId="import-um-8e-a818-c4fe-98e8-a6fb" type="selectionEntry" />
+    <entryLink id="link-import-um-marneus-calgar" name="Marneus Calgar" hidden="false" collective="false" import="true" targetId="import-um-8e-a818-c4fe-98e8-a6fb" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="link-import-um-marneus-calgar-in-artificer-armour-legends" name="Marneus Calgar in Artificer Armour [Legends]" hidden="false" collective="false" import="true" targetId="import-um-8e-7339-6aff-d432-4a34" type="selectionEntry" />
     <entryLink id="link-import-um-sergeant-chronus" name="Sergeant Chronus" hidden="false" collective="false" import="true" targetId="import-um-8e-1d94-fbe2-0706-0a16" type="selectionEntry" />
     <entryLink id="link-import-um-sergeant-telion" name="Sergeant Telion" hidden="false" collective="false" import="true" targetId="import-um-8e-5d4e-81f1-caf9-1c7f" type="selectionEntry" />
-    <entryLink id="link-import-da-asmodai" name="Asmodai" hidden="false" collective="false" import="true" targetId="import-da-8e-892e-81b4-2047-a5ac" type="selectionEntry" />
-    <entryLink id="link-import-da-azrael" name="Azrael" hidden="false" collective="false" import="true" targetId="import-da-8e-e178-fe8e-6928-48c2" type="selectionEntry" />
-    <entryLink id="link-import-da-belial" name="Belial" hidden="false" collective="false" import="true" targetId="import-da-8e-7d3f-a10f-0a57-d488" type="selectionEntry" />
-    <entryLink id="link-import-da-ezekiel" name="Ezekiel" hidden="false" collective="false" import="true" targetId="import-da-8e-f142-6890-334c-0994" type="selectionEntry" />
-    <entryLink id="link-import-da-interrogator-chaplain" name="Interrogator-Chaplain" hidden="false" collective="false" import="true" targetId="import-da-8e-b522-207b-e408-8948" type="selectionEntry" />
-    <entryLink id="link-import-da-interrogator-chaplain-in-terminator-armor" name="Interrogator-Chaplain in Terminator Armor" hidden="false" collective="false" import="true" targetId="import-da-8e-fc5f-fe4d-4bcb-3727" type="selectionEntry" />
-    <entryLink id="link-import-da-interrogator-chaplain-on-bike" name="Interrogator-Chaplain on Bike" hidden="false" collective="false" import="true" targetId="import-da-8e-7fc2-e1ed-6a70-1677" type="selectionEntry" />
+    <entryLink id="link-import-da-asmodai" name="Asmodai" hidden="false" collective="false" import="true" targetId="import-da-8e-892e-81b4-2047-a5ac" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-azrael" name="Azrael" hidden="false" collective="false" import="true" targetId="import-da-8e-e178-fe8e-6928-48c2" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-belial" name="Belial" hidden="false" collective="false" import="true" targetId="import-da-8e-7d3f-a10f-0a57-d488" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-ezekiel" name="Ezekiel" hidden="false" collective="false" import="true" targetId="import-da-8e-f142-6890-334c-0994" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-interrogator-chaplain" name="Interrogator-Chaplain" hidden="false" collective="false" import="true" targetId="import-da-8e-b522-207b-e408-8948" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-interrogator-chaplain-in-terminator-armor" name="Interrogator-Chaplain in Terminator Armor" hidden="false" collective="false" import="true" targetId="import-da-8e-fc5f-fe4d-4bcb-3727" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-interrogator-chaplain-on-bike" name="Interrogator-Chaplain on Bike" hidden="false" collective="false" import="true" targetId="import-da-8e-7fc2-e1ed-6a70-1677" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="link-import-da-master" name="Master" hidden="false" collective="false" import="true" targetId="import-da-8e-a0b8-6a5c-ea09-44f9" type="selectionEntry" />
     <entryLink id="link-import-da-master-in-cataphractii-armour" name="Master in Cataphractii Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-c156-7d94-e0df-7439" type="selectionEntry" />
-    <entryLink id="link-import-da-master-in-gravis-armour" name="Master in Gravis Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-5854-3db8-6043-ce0b" type="selectionEntry" />
-    <entryLink id="link-import-da-master-in-phobos-armour" name="Master in Phobos Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-7b3e-81d1-a828-9844" type="selectionEntry" />
+    <entryLink id="link-import-da-master-in-gravis-armour" name="Master in Gravis Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-5854-3db8-6043-ce0b" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-master-in-phobos-armour" name="Master in Phobos Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-7b3e-81d1-a828-9844" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="link-import-da-master-in-terminator-armour" name="Master in Terminator Armour" hidden="false" collective="false" import="true" targetId="import-da-8e-79ab-3318-ac01-06d2" type="selectionEntry" />
-    <entryLink id="link-import-da-primaris-master" name="Primaris Master" hidden="false" collective="false" import="true" targetId="import-da-8e-81c7-a7e8-990d-77c7" type="selectionEntry" />
-    <entryLink id="link-import-da-master-lazarus" name="Master Lazarus" hidden="false" collective="false" import="true" targetId="import-da-8e-d514-47cd-39a5-7e70" type="selectionEntry" />
-    <entryLink id="link-import-da-ravenwing-talonmaster" name="Ravenwing Talonmaster" hidden="false" collective="false" import="true" targetId="import-da-8e-b138-43e3-b9c2-6daa" type="selectionEntry" />
-    <entryLink id="link-import-da-sammael-on-corvex" name="Sammael on Corvex" hidden="false" collective="false" import="true" targetId="import-da-8e-28b1-58d0-9871-9f8a" type="selectionEntry" />
-    <entryLink id="link-import-da-sammael-in-sableclaw" name="Sammael in Sableclaw" hidden="false" collective="false" import="true" targetId="import-da-8e-1eca-e59b-cd4e-d3d6" type="selectionEntry" />
+    <entryLink id="link-import-da-primaris-master" name="Primaris Master" hidden="false" collective="false" import="true" targetId="import-da-8e-81c7-a7e8-990d-77c7" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-master-lazarus" name="Master Lazarus" hidden="false" collective="false" import="true" targetId="import-da-8e-d514-47cd-39a5-7e70" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-ravenwing-talonmaster" name="Ravenwing Talonmaster" hidden="false" collective="false" import="true" targetId="import-da-8e-b138-43e3-b9c2-6daa" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-sammael-on-corvex" name="Sammael on Corvex" hidden="false" collective="false" import="true" targetId="import-da-8e-28b1-58d0-9871-9f8a" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="link-import-da-sammael-in-sableclaw" name="Sammael in Sableclaw" hidden="false" collective="false" import="true" targetId="import-da-8e-1eca-e59b-cd4e-d3d6" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="link-import-da-deathwing-ancient" name="Deathwing Ancient" hidden="false" collective="false" import="true" targetId="import-da-8e-e029-2f17-ce92-b816" type="selectionEntry" />
     <entryLink id="link-import-da-deathwing-apothecary" name="Deathwing Apothecary" hidden="false" collective="false" import="true" targetId="import-da-8e-6648-67c7-27ff-5159" type="selectionEntry" />
     <entryLink id="link-import-da-deathwing-terminator-squad" name="Deathwing Terminator Squad" hidden="false" collective="false" import="true" targetId="import-da-8e-1f47-c287-f37d-7211" type="selectionEntry" />
@@ -1807,6 +2091,13 @@
       <categoryLinks>
         <categoryLink id="wsx-8f64b39b7e10" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
       </categoryLinks>
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="link-ba-roster-commander-dante" name="Commander Dante" hidden="false" collective="false" import="true" targetId="import-ba-8e-286d-d79d-7d73-8d72" type="selectionEntry" />
     <entryLink id="link-ba-roster-the-sanguinor" name="The Sanguinor" hidden="false" collective="false" import="true" targetId="import-ba-8e-b93b-c150-9a0d-804c" type="selectionEntry" />
@@ -1824,7 +2115,15 @@
     <entryLink id="link-ba-roster-sanguinary-ancient" name="Sanguinary Ancient" hidden="false" collective="false" import="true" targetId="import-ba-8e-316a-4885-0888-7e6c" type="selectionEntry" />
     <entryLink id="link-ba-roster-sanguinary-priest" name="Sanguinary Priest" hidden="false" collective="false" import="true" targetId="import-ba-8e-395b-5524-5a6f-fe9a" type="selectionEntry" />
     <entryLink id="link-ba-roster-death-company" name="Death Company" hidden="false" collective="false" import="true" targetId="import-ba-8e-b420-bd15-adb5-f6e1" type="selectionEntry" />
-    <entryLink id="link-ba-roster-death-company-intercessor-squad" name="Death Company Intercessor Squad" hidden="false" collective="false" import="true" targetId="import-ba-8e-0fb1-4a01-116c-ece0" type="selectionEntry" />
+    <entryLink id="link-ba-roster-death-company-intercessor-squad" name="Death Company Intercessor Squad" hidden="false" collective="false" import="true" targetId="import-ba-8e-0fb1-4a01-116c-ece0" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink id="link-ba-roster-death-company-dreadnought" name="Death Company Dreadnought" hidden="false" collective="false" import="true" targetId="import-ba-8e-21f2-e1ac-6dd2-3e34" type="selectionEntry" />
     <entryLink id="link-ba-roster-baal-predator" name="Baal Predator" hidden="false" collective="false" import="true" targetId="import-ba-8e-343e-10d0-174e-ce90" type="selectionEntry" />
     <entryLink id="link-ba-roster-librarian-dreadnought" name="Librarian Dreadnought" hidden="false" collective="false" import="true" targetId="import-ba-8e-323b-4eb4-e725-1fdc" type="selectionEntry">
@@ -1902,6 +2201,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-premade-black-templars" value="1" type="atLeast" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -2071,6 +2375,11 @@
             <condition field="selections" scope="roster" childId="opt-premade-black-templars" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="link-sal-stratagem-relics-nocturne" name="Stratagem: Relics of Nocturne" targetId="sal-stratagem-relics-nocturne" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -2143,6 +2452,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-salamanders" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="link-sal-official-6dd6-e606-b377-f261" name="Vulkan He'stan" targetId="sal-official-6dd6-e606-b377-f261" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -2168,6 +2482,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -2566,6 +2885,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="sw-roster-88f0-1d34-e96e-efea" name="Wolf Lord on Bike" hidden="false" collective="false" import="true" targetId="sw-src-6a52-9880-4770-5359" type="selectionEntry">
@@ -2596,6 +2920,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="sw-roster-63d8-82e6-ef7d-1e84" name="Primaris Wolf Priest" hidden="false" collective="false" import="true" targetId="sw-src-8b5a-12d6-7def-a3e1" type="selectionEntry">
@@ -2608,6 +2937,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="sw-roster-8441-9e26-866c-4850" name="Primaris Rune Priest" hidden="false" collective="false" import="true" targetId="sw-src-5fa5-55d7-f042-0052" type="selectionEntry">
@@ -2615,6 +2949,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -2707,6 +3046,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="sw-roster-c27a-c021-b8ca-a630" name="Wolf Lord in Phobos Armour" hidden="false" collective="false" import="true" targetId="sw-src-be06-96af-eedb-4b5e" type="selectionEntry">
@@ -2716,6 +3060,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="sw-roster-0da7-c485-00b8-2120" name="Rune Priest in Phobos Armour" hidden="false" collective="false" import="true" targetId="sw-src-32df-b45a-43d5-8d22" type="selectionEntry">
@@ -2723,6 +3072,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-chapter-sw" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -2768,6 +3122,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-chapter-iron-hands" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -2869,6 +3228,11 @@
             <condition field="selections" scope="roster" childId="opt-chapter-raven-guard" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
           </conditions>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
+          </conditions>
+        </modifier>
       </modifiers>
     </entryLink>
     <entryLink id="rg-roster-cbd4-64ea-2787-3c13" name="Kayvaan Shrike [Legends]" targetId="rg-official-cbd4-64ea-2787-3c13" type="selectionEntry" hidden="false" collective="false" import="true">
@@ -2876,6 +3240,11 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition field="selections" scope="roster" childId="opt-chapter-raven-guard" value="0" type="equalTo" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="atLeast" />
           </conditions>
         </modifier>
       </modifiers>
@@ -3137,6 +3506,51 @@
         <modifier type="set" field="hidden" value="true">
           <conditions>
             <condition childId="opt-premade-custom-raptors" value="0" type="equalTo" field="selections" scope="force" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="risx-link-cypher-lord-o-0185" name="Cypher, Lord of the Fallen" hidden="false" collective="false" import="true" targetId="risx-cypher-0002" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="risx-link-risen-veteran-0186" name="Risen Veteran Squad" hidden="false" collective="false" import="true" targetId="risx-vet-squad-0017" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="risx-link-risen-first-l-0187" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" targetId="risx-praetor-0082" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="risx-link-risen-dreadwi-0188" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" targetId="risx-destroyers-0119" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink id="risx-link-risen-librari-0189" name="Risen Librarius Exile" hidden="false" collective="false" import="true" targetId="risx-sorcerer-exile-0157" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-premade-da-risen" type="equalTo" />
           </conditions>
         </modifier>
       </modifiers>
@@ -20548,6 +20962,23 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                 <infoLink id="cf-info-red-scorpions-2" name="Exemplary Discipline" hidden="false" targetId="cf-rule-red-scorpions-2" type="rule" />
                 <infoLink id="cf-info-red-scorpions-3" name="Unbroken Formation" hidden="false" targetId="cf-rule-red-scorpions-3" type="rule" />
               </infoLinks>
+            </selectionEntry>
+            <selectionEntry id="opt-premade-da-risen" name="The Risen (Dark Angels Exiles — No Primaris)" hidden="false" collective="false" import="true" type="upgrade">
+              <modifiers>
+                <modifier type="set" field="hidden" value="true">
+                  <conditions>
+                    <condition field="selections" scope="roster" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" childId="opt-chapter-dark-angels" type="equalTo" />
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <infoLinks>
+                <infoLink id="risx-il-risen-0001" name="Shadows of Old Caliban (The Risen)" hidden="false" targetId="rule-da-risen" type="rule" />
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="0.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
@@ -59467,7 +59898,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                     <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                     <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                     <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -63273,7 +63704,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ifbt-unit-phalanx-warders-sergeant-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -63489,7 +63920,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ifbt-unit-phalanx-warders-warder-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -63830,7 +64261,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -63974,7 +64405,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -64193,7 +64624,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -64340,7 +64771,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -65444,7 +65875,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -65586,7 +66017,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -65793,7 +66224,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ifbt-unit-rogal-dorn-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -66848,7 +67279,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="sal-unit-pyroclast-squad-warden-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -67071,7 +67502,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="sal-unit-pyroclast-squad-pyroclast-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -68292,7 +68723,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="sal-unit-forgefather-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -68614,7 +69045,7 @@ The Primed Haywire Mine is represented by the Primed Haywire Mine model, but doe
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="sal-unit-vulkan-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -84244,7 +84675,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="sw-unit-gunnar-redmoon-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -84920,7 +85351,7 @@ Legendary ability — The Wolf King's Howl: Once Russ completes his deed, friend
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ih-unit-medusan-immortals-sergeant-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -85140,7 +85571,7 @@ Legendary ability — The Wolf King's Howl: Once Russ completes his deed, friend
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ih-unit-medusan-immortals-trooper-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -85354,7 +85785,7 @@ Legendary ability — The Wolf King's Howl: Once Russ completes his deed, friend
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ih-unit-medusan-breachers-sergeant-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -85618,7 +86049,7 @@ Legendary ability — The Wolf King's Howl: Once Russ completes his deed, friend
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="ih-unit-medusan-breachers-trooper-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -90185,7 +90616,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="rg-unit-dark-fury-assault-squad-chooser-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -90347,7 +90778,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="rg-unit-dark-fury-assault-squad-trooper-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -91027,7 +91458,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="rg-unit-shadow-wardens-sentinel-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -91251,7 +91682,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                       </characteristics>
                     </profile>
                     <profile id="rg-unit-shadow-wardens-trooper-grenades-weapon-1" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -92494,7 +92925,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
                             <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
                             <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
                             <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -93436,7 +93867,7 @@ His form remains active until he changes again.</characteristic>
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="cf-unit-gabriel-angelos-gear-weapon-3" name="Krak grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -93682,7 +94113,7 @@ His form remains active until he changes again.</characteristic>
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="cf-unit-captain-volos-gear-weapon-2" name="Krak grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -93957,7 +94388,7 @@ A unit may benefit from Ruthless Command only once per battle round.</characteri
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="cf-unit-captain-vinyar-gear-weapon-2" name="Frag grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -93967,7 +94398,7 @@ A unit may benefit from Ruthless Command only once per battle round.</characteri
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="cf-unit-captain-vinyar-gear-weapon-3" name="Krak grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -94105,7 +94536,7 @@ Until the end of that battle round:
                 <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
                 <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
                 <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
               </characteristics>
             </profile>
             <profile id="cf-unit-lorgath-maclir-gear-weapon-2" name="Krak grenades" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -95474,6 +95905,1126 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
       <infoLinks>
         <infoLink id="iwr-unit-sergeant-soap-angels" name="Angels of Death" hidden="false" targetId="01a4-bec8-b573-fde7" type="rule" />
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="risx-cypher-0002" name="Cypher, Lord of the Fallen" hidden="false" collective="false" import="true" type="model">
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="risx-cypher-max-0003" type="max" />
+      </constraints>
+      <profiles>
+        <profile id="risx-uprof-0004" name="Cypher" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">5</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0005" name="Blazing Weapons and Lone Agent" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Cypher cannot be targeted by ranged attacks from &gt;12″ away unless he is the closest visible enemy model. He may fire his pistols in your Shooting phase even if he Advanced or Fell Back, and once per enemy Movement phase when an enemy unit ends a move within 9″ of him, he may immediately shoot that unit with his pistols and then move up to D6″.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0006" name="Mysterious Protection and Agent of Discord" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Cypher has a 4+ invulnerable save. Roll a D6 if Cypher is slain: on a 2+, he vanishes cleanly (counts as slain only for mission points, never grants enemy Warlord-kill bonuses if applicable). Enemy units within 12″ add +1 CP to the cost of Stratagems targeting them.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0007" name="Leader of the Risen" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly RISEN INFANTRY units within 6″ re-roll hit rolls of 1.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-wprof-0008" name="Cypher's Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">16"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 3</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Ignores Cover; unmodified hit rolls of 6 score 1 additional hit.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-wprof-0009" name="Cypher's Plasma Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Never overheats.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="risx-cat-0010" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="risx-cat-0011" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0012" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="risx-cat-0013" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0014" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0015" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0016" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="95.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="risx-vet-squad-0017" name="Risen Veteran Squad" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="risx-uprof-0018" name="Risen Veteran" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-uprof-0019" name="Risen Champion" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0020" name="Shadow Cells and Disciplined Exiles" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">During deployment, this unit can set up in Deep Strike / Concealed Reserves (&gt;9″ from enemies). Re-roll hit rolls of 1 when shooting enemy units in Cover or within 12″.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="risx-cat-0021" name="Primary" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
+        <categoryLink id="risx-cat-0022" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0023" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0024" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0025" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0026" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="risx-vet-champ-0027" name="Risen Veteran Champion" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0028" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0029" type="max" />
+          </constraints>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="risx-vc-ranged-0030" name="Champion Ranged Weapon" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0031" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0032" type="max" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="risx-boltgun-0034" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0033" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-combi-plasma-0038" name="Combi-Plasma" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0035" name="Combi-Plasma (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0036" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0037" name="Combi-Plasma (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Slain on hit roll of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-combi-melta-0041" name="Combi-Melta" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0039" name="Combi-Melta (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0040" name="Combi-Melta (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll 2 dice for Damage at &lt;=6″ and keep highest.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="12.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-plasma-pistol-0044" name="Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0042" name="Plasma Pistol (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0043" name="Plasma Pistol (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Slain on hit roll of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="5.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="risx-vc-melee-0045" name="Champion Melee Weapon" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0046" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0047" type="max" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="risx-calibanite-greatsw-0049" name="Calibanite Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0048" name="Calibanite Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="8.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-caliban-steel-blad-0051" name="Caliban Steel Blade" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0050" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="4.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-power-fist-0053" name="Power Fist" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0052" name="Power Fist" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">x2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Subtract 1 from hit rolls.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="9.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="22.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="risx-vet-troopers-0054" name="Risen Veterans" hidden="false" collective="false" import="true" type="unit">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0055" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0056" type="max" />
+          </constraints>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="risx-vt-mix-0057" name="Select 4-9 Veterans (max 4 Special/Combi, max 1 Heavy per 5)" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0058" type="min" />
+                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0059" type="max" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="risx-vt-bolter-0060" name="Risen Veteran (Boltgun and Steel Blade)" hidden="false" collective="false" import="true" type="model">
+                  <profiles>
+                    <profile id="risx-wprof-0061" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0062" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0063" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="20.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-vt-plasma-0064" name="Risen Specialist (Plasma Gun)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0065" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0066" name="Plasma Gun (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0067" name="Plasma Gun (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Slain on hit roll of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0068" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="29.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-vt-melta-0069" name="Risen Specialist (Meltagun)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0070" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0071" name="Meltagun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Roll 2 dice for Damage at &lt;=6″ and keep highest.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="32.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-vt-combi-0072" name="Risen Specialist (Combi-Plasma and Chainsword)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0073" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0074" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0075" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="30.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-vt-pcannon-0076" name="Risen Heavy Specialist (Plasma Cannon)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0077" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0078" name="Plasma Cannon (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D3</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast; slain on hit roll of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="32.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-vt-las-0079" name="Risen Heavy Specialist (Lascannon)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0080" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0081" name="Lascannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">48"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">9</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="36.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="7.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="risx-praetor-0082" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="risx-uprof-0083" name="Risen First Legion Praetor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">6</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">5</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0084" name="Iron Halo and Master of the Scattered Host" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 4+ invulnerable save. Friendly RISEN INFANTRY units within 6″ re-roll hit rolls of 1 and may Shoot and Charge in a turn in which they Fell Back.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="risx-cat-0085" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="risx-cat-0086" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0087" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="risx-cat-0088" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0089" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0090" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0091" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="risx-pr-armor-0092" name="30k Wargear Configuration" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0093" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0094" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="risx-artificer-power-ar-0096" name="Artificer Power Armour" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-aprof-0095" name="Artificer Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Standard 6″ Move.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-cataphractii-termi-0098" name="Cataphractii Terminator Armour" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-aprof-0097" name="Cataphractii Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move 5″; Save 2+; 4+ invulnerable save (3+ vs shooting); Deep Strike. Cannot Advance swiftly.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="20.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-heresy-pattern-jum-0100" name="Heresy-Pattern Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-aprof-0099" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move becomes 12″ with FLY and Deep Strike.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="15.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="risx-pr-ranged-0101" name="Relic Ranged Sidearm" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0102" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0103" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="risx-volkite-serpenta-0105" name="Volkite Serpenta" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0104" name="Volkite Serpenta" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified wound rolls of 6 inflict 1 mortal wound.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-archeotech-pistol-0107" name="Archeotech Pistol" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0106" name="Archeotech Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-combi-disintegrato-0109" name="Combi-Disintegrator" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0108" name="Combi-Disintegrator" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Overcharge: S7 AP -3.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="12.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="risx-pr-melee-0110" name="Calibanite Masterwork Blade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0111" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0112" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="risx-terranic-greatswor-0114" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0113" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified wound rolls of 6 inflict 1 mortal wound.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-first-legion-parag-0116" name="First Legion Paragon Blade" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0115" name="Paragon Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="12.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-master-crafted-thu-0118" name="Master-Crafted Thunder Hammer" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0117" name="Thunder Hammer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">x2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Subtract 1 from hit rolls.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="16.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="points" value="95.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="risx-destroyers-0119" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="risx-uprof-0120" name="Dreadwing Destroyer" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-uprof-0121" name="Dreadwing Proctor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0122" name="Ashes of Caliban" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy INFANTRY units within 3″ of this unit subtract 1 from their Toughness characteristic in the Fight phase. Add 1 to wound rolls made by this unit with Rad or Phosphex weapons against INFANTRY.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="risx-cat-0123" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="risx-cat-0124" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0125" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0126" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0127" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0128" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="risx-dw-pack-0129" name="Deployment Mobility" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="risx-jump-packs-unit-wi-0132" name="Jump Packs (unit-wide +3 pts/model equiv.)" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0131" type="max" />
+              </constraints>
+              <profiles>
+                <profile id="risx-aprof-0130" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models gain Move 12″, FLY, and Deep Strike.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="15.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="risx-dw-proc-0133" name="Dreadwing Proctor" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0134" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0135" type="max" />
+          </constraints>
+          <profiles>
+            <profile id="risx-wprof-0136" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 4</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified wound rolls of 6 deal 1 mortal wound.</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="risx-wprof-0137" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Grenade D6</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Ignores Cover; Blast.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="risx-dw-proc-w-0138" name="Proctor Blade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0139" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0140" type="max" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="risx-terranic-greatswor-0142" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0141" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6+ wound inflicts 1 MW.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="8.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-chainsword-0144" name="Chainsword" hidden="false" collective="false" import="true" type="upgrade">
+                  <profiles>
+                    <profile id="risx-wprof-0143" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">User</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 Attack.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="26.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="risx-dw-troops-0145" name="Destroyer Cadre Marines" hidden="false" collective="false" import="true" type="unit">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0146" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0147" type="max" />
+          </constraints>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="risx-dw-mix-0148" name="Select 4-9 Destroyers" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0149" type="min" />
+                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0150" type="max" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="risx-dw-volk-0151" name="Dreadwing Destroyer (Twin Volkite and Phosphex)" hidden="false" collective="false" import="true" type="model">
+                  <profiles>
+                    <profile id="risx-wprof-0152" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 4</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6+ wound inflicts 1 MW.</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile id="risx-wprof-0153" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Grenade D6</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Ignores Cover; Blast.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="24.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="risx-dw-rad-0154" name="Dreadwing Heavy (Rad-Missile Launcher)" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0155" type="max" />
+                  </constraints>
+                  <profiles>
+                    <profile id="risx-wprof-0156" name="Rad-Missile Launcher" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Wounds non-VEHICLES on 2+; Blast.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="30.0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="0.0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="8.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="risx-sorcerer-exile-0157" name="Risen Librarius Exile" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="risx-uprof-0158" name="Risen Librarius Exile" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">5</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-psyprof-0159" name="Risen Librarius Exile" hidden="false" typeId="bc97-dea9-9e88-bb7d" typeName="Psyker">
+          <characteristics>
+            <characteristic name="Cast" typeId="5afb-9914-904b-d3b3">2</characteristic>
+            <characteristic name="Deny" typeId="b5ac-9c20-5d5a-6f9b">1</characteristic>
+            <characteristic name="Powers Known" typeId="69d7-b45e-00a2-7e46">3</characteristic>
+            <characteristic name="Other" typeId="c2e2-f115-0003-5d7b">Knows Smite plus the 3 Exile Interromancy powers below.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-pow-0160" name="Shadow Veil" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+          <characteristics>
+            <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">6</characteristic>
+            <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
+            <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Pick one friendly RISEN unit within 18″: enemy ranged attacks targeting it from &gt;12″ subtract 1 from hit rolls.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-pow-0161" name="Prescience of the First" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+          <characteristics>
+            <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">7</characteristic>
+            <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
+            <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Pick one friendly RISEN unit within 18″: add 1 to all hit rolls until your next Psychic phase.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-pow-0162" name="Mind-Worm of Caliban" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+          <characteristics>
+            <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">7</characteristic>
+            <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">12"</characteristic>
+            <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Visible enemy unit within 12″ suffers D3 mortal wounds and fights last this turn.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="risx-aprof-0163" name="Psychic Hood / Exile Ward" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">5+ invulnerable save and adds +1 to Deny the Witch tests against powers manifested within 12″.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="risx-cat-0164" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="risx-cat-0165" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0166" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="risx-cat-0167" name="Category" hidden="false" targetId="e691-aad7-d21c-1023" primary="false" />
+        <categoryLink id="risx-cat-0168" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0169" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0170" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0171" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="risx-sx-mob-0172" name="Exile Mobility" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="risx-jump-pack-0175" name="Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0174" type="max" />
+              </constraints>
+              <profiles>
+                <profile id="risx-aprof-0173" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move 12″, FLY, Deep Strike.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="15.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="risx-sx-wep-0176" name="Force Weapon and Sidearm" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0177" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0178" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="risx-force-stave-and-bo-0181" name="Force Stave and Bolt Pistol" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0179" name="Force Stave" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="risx-wprof-0180" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="risx-force-sword-and-pl-0184" name="Force Sword and Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile id="risx-wprof-0182" name="Force Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="risx-wprof-0183" name="Plasma Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Overcharges without risk on 2+.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="12.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="points" value="85.0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+      </costs>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -112762,6 +114313,9 @@ Additionally, Red Scorpions Infantry units may ignore the penalty for moving and
 - Add 1 to its Leadership characteristic.
 - When making saving throws against attacks with AP 0, an unmodified saving throw of 1 may be rerolled.</description>
     </rule>
+    <rule id="rule-da-risen" name="Shadows of Old Caliban (The Risen)" hidden="false">
+      <description>Dark Angels Risen Restriction &amp; Bonuses: Cannot include PRIMARIS units or modern Chapter Fallen-Hunters (Azrael, Belial, Sammael, Asmodai, Ezekiel, Interrogator-Chaplains, Talonmaster, Master Lazarus), though Lion El'Jonson and Inner Circle Companions remain permitted. Unlocks Risen Exile units. Bonuses: INFANTRY gain -1 to be hit from &gt;12″ while in Cover; up to 3 INFANTRY units may deploy via Concealed Ambush/Deep Strike; +1 Attack on Charge/Heroic Intervention; unmodified 6s to hit with Bolt, Plasma, Volkite, or Relic Blades score 1 extra hit; and units may Advance/Fall Back and still fire Pistols and Assault weapons at full BS.</description>
+    </rule>
   </sharedRules>
   <sharedProfiles>
     <profile id="242c-3bac-1ff3-48b0" name="Iron Halo" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
@@ -113599,7 +115153,8 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-      <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic></characteristics>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+      </characteristics>
     </profile>
     <profile id="profile-addon-hellfiremissiles" name="Hellfire plasma missiles" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
@@ -113694,7 +115249,8 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="S" typeId="59b1-319e-ec13-d466">3</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-      <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic></characteristics>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+      </characteristics>
     </profile>
     <profile id="profile-addon-krak" name="Krak grenade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
       <characteristics>
