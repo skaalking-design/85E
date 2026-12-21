@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1a45-df69-d901-0b25" name="T'au Empire" revision="62" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="1a45-df69-d901-0b25" name="T'au Empire" revision="63" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="c0bb-c0cd-pubN68738" name="Codex: T'au Empire" />
     <publication id="c0bb-c0cd-pubN142484" name="FW: Tiger Shark AX-1-0.pdf (10/2017)" />
@@ -182,6 +182,14 @@
     <categoryEntry id="kroot-category-skyhunter" name="Skyhunter" hidden="false" collective="false" import="true" />
     <categoryEntry id="kroot-category-matriarch" name="Matriarch" hidden="false" collective="false" import="true" />
     <categoryEntry id="kroot-category-lone-hunter" name="Lone Hunter" hidden="false" collective="false" import="true" />
+    <categoryEntry id="taux-cat-aux" name="Auxiliary" hidden="false" />
+    <categoryEntry id="taux-cat-guevesa" name="Gue'vesa" hidden="false" />
+    <categoryEntry id="taux-cat-honorblades" name="Goken'ja Honor-Blades" hidden="false" />
+    <categoryEntry id="taux-cat-nicassar" name="Nicassar" hidden="false" />
+    <categoryEntry id="taux-cat-tarellian" name="Tarellian Dog-Soldiers" hidden="false" />
+    <categoryEntry id="taux-cat-xv26" name="XV26 Stealth Battlesuits" hidden="false" />
+    <categoryEntry id="taux-cat-xv46" name="XV46 Vanguard Void-Suits" hidden="false" />
+    <categoryEntry id="taux-cat-twin-lance" name="The Twin Lance" hidden="false" />
   </categoryEntries>
   <selectionEntries>
     <selectionEntry id="6bde-e499-8353-401b" name="Command Benefits of &quot;The Eight&quot; Detachment" publicationId="4593-a2f0-546a-d6f2" page="46" hidden="true" collective="false" import="true" type="upgrade">
@@ -1261,6 +1269,127 @@
     <entryLink id="link-kroot-unit-kroot-skyhunter" name="Kroot Skyhunter" targetId="kroot-unit-kroot-skyhunter" type="selectionEntry" hidden="false" collective="false" import="true" />
     <entryLink id="link-kroot-unit-kroot-matriarch" name="Kroot Matriarch" targetId="kroot-unit-kroot-matriarch" type="selectionEntry" hidden="false" collective="false" import="true" />
     <entryLink id="link-kroot-unit-kroot-lone-hunter" name="Kroot Lone Hunter" targetId="kroot-unit-kroot-lone-hunter" type="selectionEntry" hidden="false" collective="false" import="true" />
+    <entryLink id="link-taux-unit-twin-lance" name="The Twin Lance (Sunsear &amp; Scatterflare)" hidden="false" collective="false" import="true" targetId="taux-unit-twin-lance" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-twin-lance-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-3" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-4" name="Battlesuit" hidden="false" targetId="0caa-53ee-34da-cda1" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-5" name="Jet Pack" hidden="false" targetId="092c-6125-af28-ef5d" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-6" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+        <categoryLink id="link-taux-unit-twin-lance-cat-7" name="The Twin Lance" hidden="false" targetId="taux-cat-twin-lance" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-xv26-stealth" name="XV26 Stealth Battlesuit Kill Team" hidden="false" collective="false" import="true" targetId="taux-unit-xv26-stealth" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-3" name="Battlesuit" hidden="false" targetId="0caa-53ee-34da-cda1" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-4" name="Jet Pack" hidden="false" targetId="092c-6125-af28-ef5d" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-5" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-6" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-taux-unit-xv26-stealth-cat-7" name="XV26 Stealth Battlesuits" hidden="false" targetId="taux-cat-xv26" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-crisis-cadres" name="Crisis Specialist Cadre (Fireknife / Starscythe / Sunforge)" hidden="false" collective="false" import="true" targetId="taux-unit-crisis-cadres" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-3" name="Battlesuit" hidden="false" targetId="0caa-53ee-34da-cda1" primary="false" />
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-4" name="Jet Pack" hidden="false" targetId="092c-6125-af28-ef5d" primary="false" />
+        <categoryLink id="link-taux-unit-crisis-cadres-cat-5" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-guevesa-cmd" name="Gue'vesa Liaison Commander" hidden="false" collective="false" import="true" targetId="taux-unit-guevesa-cmd" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-3" name="Gue'vesa" hidden="false" targetId="taux-cat-guevesa" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-4" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-cmd-cat-5" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-guevesa-squad" name="Gue'vesa Auxiliary Squad" hidden="false" collective="false" import="true" targetId="taux-unit-guevesa-squad" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-guevesa-squad-cat-0" name="Troops" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
+        <categoryLink id="link-taux-unit-guevesa-squad-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-squad-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-squad-cat-3" name="Gue'vesa" hidden="false" targetId="taux-cat-guevesa" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-squad-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-guevesa-sentinel" name="Gue'vesa Retrofitted Sentinel Squadron" hidden="false" collective="false" import="true" targetId="taux-unit-guevesa-sentinel" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-guevesa-sentinel-cat-0" name="Fast Attack" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" />
+        <categoryLink id="link-taux-unit-guevesa-sentinel-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-sentinel-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-sentinel-cat-3" name="Gue'vesa" hidden="false" targetId="taux-cat-guevesa" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-sentinel-cat-4" name="Vehicle" hidden="false" targetId="c8fd-783f-3230-493e" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-guevesa-russ" name="Gue'vesa Auxiliary Leman Russ (T'au Retrofitted)" hidden="false" collective="false" import="true" targetId="taux-unit-guevesa-russ" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-guevesa-russ-cat-0" name="Heavy Support" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" />
+        <categoryLink id="link-taux-unit-guevesa-russ-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-russ-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-russ-cat-3" name="Gue'vesa" hidden="false" targetId="taux-cat-guevesa" primary="false" />
+        <categoryLink id="link-taux-unit-guevesa-russ-cat-4" name="Vehicle" hidden="false" targetId="c8fd-783f-3230-493e" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-blade-master" name="Shas'o Blade-Master (Fire Caste Kensai)" hidden="false" collective="false" import="true" targetId="taux-unit-blade-master" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-blade-master-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-taux-unit-blade-master-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-blade-master-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-blade-master-cat-3" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-taux-unit-blade-master-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-taux-unit-blade-master-cat-5" name="Goken'ja Honor-Blades" hidden="false" targetId="taux-cat-honorblades" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-honor-blades" name="Goken'ja Honor-Blades (Fire Caste Samurai)" hidden="false" collective="false" import="true" targetId="taux-unit-honor-blades" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-honor-blades-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-taux-unit-honor-blades-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-honor-blades-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-honor-blades-cat-3" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="link-taux-unit-honor-blades-cat-4" name="Goken'ja Honor-Blades" hidden="false" targetId="taux-cat-honorblades" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-nicassar" name="Nicassar Dhow-Caster (Telekinetic Psyker)" hidden="false" collective="false" import="true" targetId="taux-unit-nicassar" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-nicassar-cat-0" name="HQ" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="link-taux-unit-nicassar-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-nicassar-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-nicassar-cat-3" name="Nicassar" hidden="false" targetId="taux-cat-nicassar" primary="false" />
+        <categoryLink id="link-taux-unit-nicassar-cat-4" name="Character" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="link-taux-unit-nicassar-cat-5" name="Psyker" hidden="false" targetId="e691-aad7-d21c-1023" primary="false" />
+        <categoryLink id="link-taux-unit-nicassar-cat-6" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-tarellians" name="Tarellian Dog-Soldiers" hidden="false" collective="false" import="true" targetId="taux-unit-tarellians" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-tarellians-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-taux-unit-tarellians-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-tarellians-cat-2" name="Auxiliary" hidden="false" targetId="taux-cat-aux" primary="false" />
+        <categoryLink id="link-taux-unit-tarellians-cat-3" name="Tarellian Dog-Soldiers" hidden="false" targetId="taux-cat-tarellian" primary="false" />
+        <categoryLink id="link-taux-unit-tarellians-cat-4" name="Infantry" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="link-taux-unit-xv46-voidsuits" name="XV46 Vanguard Void-Suit Team" hidden="false" collective="false" import="true" targetId="taux-unit-xv46-voidsuits" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-0" name="Elites" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-1" name="Faction: T'au Empire" hidden="false" targetId="77ee-b03b-d244-d535" primary="false" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-2" name="Faction: &lt;Sept&gt;" hidden="false" targetId="8cc3-4e99-e01d-fed8" primary="false" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-3" name="Battlesuit" hidden="false" targetId="0caa-53ee-34da-cda1" primary="false" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-4" name="Jet Pack" hidden="false" targetId="092c-6125-af28-ef5d" primary="false" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-5" name="Fly" hidden="false" targetId="3117-16d8-fcef-4f56" primary="false" />
+        <categoryLink id="link-taux-unit-xv46-voidsuits-cat-6" name="XV46 Vanguard Void-Suits" hidden="false" targetId="taux-cat-xv46" primary="false" />
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="f92a-bbbb-13b7-6761" name="MV1 Gun Drone" hidden="false" collective="false" import="true" type="model">
@@ -1901,6 +2030,89 @@
                 <cost name="pts" typeId="points" value="11.0" />
                 <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-vesp-rail" name="Vespid Stingwing w/ Neutron Rail Rifle (Max 1)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-vesp-rail-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-vr-p" name="Neutron Rail Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6s to wound deal 1 MW.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-vesp-gl" name="Vespid Stingwing w/ Neutron Grenade Launcher (Max 1)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-vesp-gl-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-vg-p" name="Neutron Grenade Launcher" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="7" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-vesp-fl" name="Vespid Stingwing w/ T'au Flamer (Max 1)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-vesp-fl-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-vf-p" name="T'au Flamer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-vesp-dr" name="Oversight Drone (+1 to hit &amp; Ignore Cover, Max 1)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-vesp-dr-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-vd-p" name="Oversight Drone" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Vespids within 6" add 1 to hit rolls and ignore cover.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2777,6 +2989,78 @@
               </constraints>
             </entryLink>
           </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="taux-pf-kt" name="Chalnath Kill-Team Specialists" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="taux-pf-s1" name="Transpectral Interference (-1 Enemy Deep Strike Range)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-pf-s1-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-pf-s1-p" name="Transpectral Interference" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy units arriving from reserve must deploy &gt;12" from this unit.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-pf-s2" name="Marksman Silenced Rail Rifle (+1 to Wound &amp; Snipe)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-pf-s2-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-pf-s2-p" name="Marksman Rail Rifle" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">One Rail Rifle may target CHARACTERs and adds 1 to wound rolls.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-pf-s3" name="Medical Technician (6+ Feel No Pain)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-pf-s3-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-pf-s3-p" name="Medical Technician" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models in this unit gain a 6+ Feel No Pain.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-pf-s4" name="Assault Grenadier (Fusion &amp; Photon Grenades)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-pf-s4-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-pf-s4-p" name="Assault Grenadier" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Unit ignores enemy Overwatch on 4+ and carries EMP/Fusion Grenades.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
@@ -5392,6 +5676,23 @@ This movement cannot be used to fight a second time.</characteristic>
             <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
             <cost name="pts" typeId="points" value="0.0" />
             <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-far-xv86" name="XV86 Supernova Battlesuit (Arks of Omen Refresh)" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-fr-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-fr-p" name="XV86 Supernova Battlesuit" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Add 2" to Move (12"), +2 Wounds, 4+ invulnerable save, and Dawn Blade gains Sweep (x2 Attacks, S User AP-2 D1) and Strike (S+4 AP-4 D3).</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="25" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -14985,6 +15286,1472 @@ When attacking an enemy CHARACTER or MONSTER, re-roll wound rolls of 1 with this
         </modifier>
       </modifiers>
     </selectionEntry>
+    <selectionEntry id="taux-unit-twin-lance" name="The Twin Lance (Sunsear &amp; Scatterflare)" hidden="false" collective="false" import="true" type="unit">
+      <constraints>
+        <constraint id="taux-tl-max" type="max" field="roster" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" />
+      </constraints>
+      <profiles>
+        <profile id="taux-tl-neo" name="Neocapacitor Shields &amp; Mont'ka Strike" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Both models have a 4+ invulnerable save. Whenever an enemy completes a Charge within 3" or targets this unit, roll D6: on 3+ attacker suffers D3 mortal wounds. May Fall Back and still Shoot/Charge.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="taux-tl-sun" name="Shas'vre Sunsear (Warmaker Suit)" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-tl-s-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-tl-s-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-tl-s-st" name="Shas'vre Sunsear" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">12"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">5</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="taux-tl-fe" name="Fusion Eliminator" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">9</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">2D6 pick highest damage within 9".</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="85" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-tl-sct" name="Shas'vre Scatterflare (Warmaker Suit)" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-tl-c-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-tl-c-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-tl-c-st" name="Shas'vre Scatterflare" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">12"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">5</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">4</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="taux-tl-is" name="Ion Scattercannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 6</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Ignores cover.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="80" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="taux-tl-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="7db5-63ac-e907-c20f" type="selectionEntry" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="9" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-xv26-stealth" name="XV26 Stealth Battlesuit Kill Team" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-x26-ab" name="Camouflage Field &amp; Infiltrate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Deploy anywhere &gt;9" from enemy deployment zone. Enemies subtract 1 from hit rolls targeting this unit.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-x26-spec" name="Kill Team Specialist Operatives (Tick Any)" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="taux-x26-des" name="Designator Operative (Auto-Markerlight)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-x26-d-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-x26-d-p" name="Designator" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Grants 2 Markerlight hits on 1 visible enemy within 24" automatically.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-x26-lod" name="Lodestar Homing Beacon (Deep Strike &gt;6&quot;)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-x26-l-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-x26-l-p" name="Lodestar Beacon" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly BATTLESUITS arriving from reserve within 6" may deploy &gt;6" from enemies.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-x26-neu" name="Neutraliser Jammer (Disable Enemy Overwatch)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-x26-n-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-x26-n-p" name="Neutraliser" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Remove 1 Set Overwatch marker from an enemy within 18".</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-x26-lib" name="Liberator EMP Charges (+D3 MW vs VEHICLES)" type="upgrade" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint id="taux-x26-b-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <profiles>
+                <profile id="taux-x26-b-p" name="Liberator Charges" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Once/battle deal D3 MW to an enemy VEHICLE within 6" on 2+.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="taux-x26-mod" name="XV26 Stealth Battlesuit" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-x26-m-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-x26-m-max" type="max" field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-x26-st" name="XV26 Stealth Suit" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">8"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2 (Shas'vre 3)</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="taux-x26-w" name="Suit Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-x26-bc">
+              <constraints>
+                <constraint id="taux-x26-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="taux-x26-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="taux-x26-bc" name="Burst Cannon" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-x26-bc-p" name="Burst Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="taux-x26-fb" name="Fusion Blaster (Max 1 per 3)" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-x26-fb-p" name="Fusion Blaster" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">2D6 pick highest within 9".</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="26" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-x26-drn" name="MV75 Marker Drone &amp; MV15 Gun Drone Pair" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-x26-dr-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-x26-dr-p" name="Recon Drones" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Provides Saviour Protocols (2x Drones) &amp; Markerlight on 3+.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="16" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-crisis-cadres" name="Crisis Specialist Cadre (Fireknife / Starscythe / Sunforge)" hidden="false" collective="false" import="true" type="unit">
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-cc-var" name="10e Specialized Crisis Configuration" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-cc-fk">
+          <constraints>
+            <constraint id="taux-cc-v-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-cc-v-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-cc-fk" name="Crisis Fireknife (Plasma Rifles &amp; Missile Pods)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-cc-fk-p" name="Fireknife Loadout" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1 + Assault 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6 / 7</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3 / -1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2 / D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Re-roll hit rolls of 1 (full re-roll vs full-strength units).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-cc-ss" name="Crisis Starscythe (Twin Burst Cannons / T'au Flamers)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-cc-ss-p" name="Starscythe Loadout" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 8 / 2D6</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5 / 4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1 / -1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1 / 1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Improve AP by 1 vs INFANTRY.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-cc-sf" name="Crisis Sunforge (Twin Fusion Blasters &amp; 4++)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-cc-sf-p" name="Sunforge Loadout" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">4+ invulnerable save; re-roll wound &amp; damage rolls vs VEHICLES/MONSTERS.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="25" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="taux-cc-mod" name="Specialist Crisis Battlesuit" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-cc-m-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-cc-m-max" type="max" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-cc-st" name="Crisis Suit" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">10"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">5+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">4</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="45" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="8" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-guevesa-cmd" name="Gue'vesa Liaison Commander" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="taux-gc-st" name="Gue'vesa Commander" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">4</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+ / 5++</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-gc-au" name="Auxiliary Coalition Officer" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly AUXILIARY (GUE'VESA, KROOT, VESPID, TARELLIAN, NICASSAR) units within 9" add 1 to hit rolls and Leadership. Fires a Markerlight (BS 3+).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-gc-w" name="Liaison Wargear" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-gc-w1">
+          <constraints>
+            <constraint id="taux-gc-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gc-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-gc-w1" name="Pulse Carbine &amp; Power Sabre" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gc-pc" name="Pulse Carbine" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="taux-gc-sw" name="Power Sabre" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gc-w2" name="Earth-Caste Ion Pistol &amp; Bonding Blade" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gc-ip" name="Ion Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">7</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="taux-gc-bb" name="Bonding Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="taux-gc-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="7db5-63ac-e907-c20f" type="selectionEntry" />
+        <entryLink id="taux-gc-wt" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="0b62-f560-227b-02a9" type="selectionEntryGroup" />
+        <entryLink id="taux-gc-rel" name="Signature systems" hidden="false" collective="false" import="true" targetId="0564-905a-e896-f5ab" type="selectionEntryGroup" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="50" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="3" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-guevesa-squad" name="Gue'vesa Auxiliary Squad" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-gs-ab" name="Human Auxiliaries of the Greater Good" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Benefits from Markerlight hits and For the Greater Good Overwatch.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-gs-arm" name="Squad Standard Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-gs-pr">
+          <constraints>
+            <constraint id="taux-gs-a-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gs-a-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-gs-pr" name="T'au Pulse Rifles (30&quot; Rapid Fire 1 S5)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gs-pr-p" name="Pulse Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gs-pc" name="T'au Pulse Carbines (18&quot; Assault 2 S5)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gs-pc-p" name="Pulse Carbine" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="taux-gs-sw" name="Auxiliary Special Weapons (Up to 3)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gs-sw-max" type="max" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-gs-rr" name="T'au Rail Rifle" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gs-rr-p" name="Rail Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6s to wound deal 1 MW.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gs-ir" name="T'au Ion Rifle" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gs-ir-p" name="Ion Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">7/8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1/2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Overcharge slays on 1.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gs-bc" name="Burst Cannon Heavy Support Team" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gs-bc-p" name="Burst Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="6" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="taux-gs-ui" name="Gue'vesa'ui Sergeant (w/ Markerlight)" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gs-u-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gs-u-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-gs-u-st" name="Gue'vesa'ui" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="taux-gs-ml" name="Markerlight" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">-</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">-</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Markerlight hit.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="8" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-gs-la" name="Gue'vesa'la Auxiliary Trooper" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gs-l-min" type="min" field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gs-l-max" type="max" field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-gs-l-st" name="Gue'vesa'la" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">3</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">3</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">1</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">5+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="6" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-gs-car" name="Fire-Caste Carapace Plates (4+ Save)" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gs-cr-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-gs-cr-p" name="Fire-Caste Carapace" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Squad has a 4+ Save characteristic.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="10" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-gs-drn" name="MV4 Shield &amp; MV36 Guardian Drone" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gs-dr-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-gs-dr-p" name="Auxiliary Shield Drones" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Grants 5+ invulnerable save within 3" and Saviour Protocols.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="14" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="3" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-guevesa-sentinel" name="Gue'vesa Retrofitted Sentinel Squadron" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-gvs-ab" name="Earth-Caste Retrofits &amp; Blacksun Filter" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Ignores cover saves and Scout moves 6" pre-game.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="taux-gvs-mod" name="T'au-Pattern Sentinel" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-gvs-m-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gvs-m-max" type="max" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-gvs-st" name="Retrofitted Sentinel" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">10"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">6</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">6</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">7</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="taux-gvs-w" name="T'au Retrofit Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-gvs-ion">
+              <constraints>
+                <constraint id="taux-gvs-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="taux-gvs-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="taux-gvs-ion" name="Cyclic Ion Blaster Array" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-gvs-in-p" name="Cyclic Ion Array" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 6</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">7/8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1/D3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Supercharge slays on 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="taux-gvs-rail" name="Twin Heavy Rail Rifles" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-gvs-rl-p" name="Twin Heavy Rail Rifles" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6s to wound deal 1 MW.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="15" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="taux-gvs-bc" name="Twin Burst Cannons &amp; Missile Pod" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-gvs-bc-p" name="Burst &amp; Missile Array" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 8 + 2</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">5 / 7</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0 / -1</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1 / D3</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="5" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="42" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-guevesa-russ" name="Gue'vesa Auxiliary Leman Russ (T'au Retrofitted)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="taux-gvr-st" name="Gue'vesa Leman Russ" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">10"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">6+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">7</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">8</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">12</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+ / 5++</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-gvr-sh" name="Drone Shielding &amp; Grinding Advance" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">5+ invulnerable save. May fire turret twice if it moved half Move or less.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-gvr-hl" name="Hull Burst Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-gvr-tur" name="Earth-Caste Turret Retrofit" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-gvr-ion">
+          <constraints>
+            <constraint id="taux-gvr-t-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-gvr-t-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-gvr-ion" name="Ion Accelerator Cannon" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gvr-in-p" name="Ion Accelerator" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">60"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gvr-rl" name="T'au Auxiliary Railgun" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gvr-rl-p" name="T'au Auxiliary Railgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">72"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">12</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6+3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6s to wound spill excess damage.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="20" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-gvr-sbc" name="Twin Heavy Burst Cannons" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-gvr-bc-p" name="Twin Heavy Burst Cannons" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 12</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="15" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="pts" typeId="points" value="145" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="9" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-blade-master" name="Shas'o Blade-Master (Fire Caste Kensai)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="taux-bm-st" name="Shas'o Blade-Master" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">8"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">2+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">6</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">6</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">10</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+ / 4++</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-bm-au" name="Puretide Bushido &amp; Photon-Parry" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Friendly GOKEN'JA HONOR-BLADES and KROOT/GUE'VESA units within 6" re-roll melee hit rolls of 1. Has a 4+ invulnerable save and fights first in melee.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-bm-w" name="1. Honor-Blade Weaponry" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-bm-kat">
+          <constraints>
+            <constraint id="taux-bm-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-bm-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-bm-kat" name="Masterwork Fusion-Edge Katana &amp; Wrist Pulse Pistols" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-bm-kt-p" name="Fusion-Edge Katana" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+3</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified 6s to wound deal 1 MW.</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="taux-bm-pp-p" name="Wrist Pulse Pistols" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 4</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-bm-wak" name="Twin Thermal Wakizashi (+3 Attacks)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-bm-wk-p" name="Twin Thermal Wakizashi" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+1</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+3 Attacks (9A total).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-bm-nag" name="Plasma-Naginata &amp; Shield-Breaker Carbine" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-bm-ng-p" name="Plasma-Naginata" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+4</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1" to Charge; ignores invulnerables on 6.</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="taux-bm-cb-p" name="Shield-Breaker Carbine" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="taux-bm-stnc" name="2. Bushido Stance" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-bm-s1">
+          <constraints>
+            <constraint id="taux-bm-s-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-bm-s-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-bm-s1" name="Stance of the Iron Wind (-1 to be hit &amp; 6&quot; Heroic Intervene)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-bm-s1-p" name="Iron Wind" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemies subtract 1 from hit rolls targeting this model; Heroically Intervenes 6".</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-bm-s2" name="Way of the Burning Dawn (Advance + Charge &amp; +1 Wound)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-bm-s2-p" name="Burning Dawn" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">May Advance and Charge; adds 1 to melee wound rolls.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="5" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="taux-bm-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="7db5-63ac-e907-c20f" type="selectionEntry" />
+        <entryLink id="taux-bm-wt" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="0b62-f560-227b-02a9" type="selectionEntryGroup" />
+        <entryLink id="taux-bm-rel" name="Signature systems" hidden="false" collective="false" import="true" targetId="0564-905a-e896-f5ab" type="selectionEntryGroup" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="85" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="5" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-honor-blades" name="Goken'ja Honor-Blades (Fire Caste Samurai)" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-hb-ab" name="Photon-Parry &amp; Segmented Lamellar Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">5+ invulnerable save against shooting (4++ in melee).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-hb-w" name="1. Samurai Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-hb-kat">
+          <constraints>
+            <constraint id="taux-hb-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-hb-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-hb-kat" name="Thermal Honor-Katanas &amp; Wrist Twin Pulse Carbines" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-hb-kt-p" name="Thermal Honor-Katana" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+2</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+                <profile id="taux-hb-pc-p" name="Wrist Twin Carbines" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-hb-nag" name="Heavy Plasma-Naginatas (Armor-Piercing Halberds)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-hb-ng-p" name="Plasma-Naginata" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">+3</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">+1 to wound on Charge.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="taux-hb-code" name="2. Bushido Code of Puretide" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-hb-c1">
+          <constraints>
+            <constraint id="taux-hb-c-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-hb-c-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-hb-c1" name="Stance of the Iron Wind (-1 to be hit &amp; Heroic Intervene)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-hb-c1-p" name="Iron Wind" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemies subtract 1 from hit rolls targeting this unit; Heroically Intervenes 6".</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-hb-c2" name="Way of the Short Blade (Fight First &amp; +1 Attack on Charge)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-hb-c2-p" name="Way of the Short Blade" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Fights first and adds 1 to Attacks on rounds they charged.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="10" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-hb-c3" name="Cut of the Severing Strike (6s deal 2 MW &amp; ignore invuls)" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-hb-c3-p" name="Severing Strike" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Unmodified wound rolls of 6 deal 2 mortal wounds and ignore invulnerable saves.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="12" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="taux-hb-mod" name="Honor-Blade Warrior" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-hb-m-min" type="min" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-hb-m-max" type="max" field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-hb-st" name="Goken'ja Samurai" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">7"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">2</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3 (Shas'ui 4)</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+ / 5++</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="19" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-nicassar" name="Nicassar Dhow-Caster (Telekinetic Psyker)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="taux-nc-st" name="Nicassar Dhow-Caster" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="0bdf-a96e-9e38-7779">8"</characteristic>
+            <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+            <characteristic name="BS" typeId="381b-eb28-74c3-df5f">4+</characteristic>
+            <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+            <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+            <characteristic name="W" typeId="f330-5e6e-4110-0978">5</characteristic>
+            <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+            <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">9</characteristic>
+            <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">4+ / 4++</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-nc-wp" name="Telekinetic Force-Blasts &amp; Claws" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault D6</characteristic>
+            <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+            <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
+            <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+            <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits; Melee S+2 AP-2 D2.</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="taux-nc-ps" name="Nicassar Mind-Art (Casts 2 / Denies 2)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Knows Smite and 2 powers from the Nicassar Telekinetic Discipline. Floats in an orbital stasis sphere.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink id="taux-nc-pw" name="Nicassar Telekinetic Discipline (Choose 2)" hidden="false" collective="false" import="true" targetId="taux-grp-nicassar" type="selectionEntryGroup">
+          <constraints>
+            <constraint id="taux-nc-p-min" type="min" field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-nc-p-max" type="max" field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+        </entryLink>
+        <entryLink id="taux-nc-wl" name="Warlord" hidden="false" collective="false" import="true" targetId="7db5-63ac-e907-c20f" type="selectionEntry" />
+        <entryLink id="taux-nc-wt" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="0b62-f560-227b-02a9" type="selectionEntryGroup" />
+        <entryLink id="taux-nc-rel" name="Signature systems" hidden="false" collective="false" import="true" targetId="0564-905a-e896-f5ab" type="selectionEntryGroup" />
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="75" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-tarellians" name="Tarellian Dog-Soldiers" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-td-ab" name="Vengeance Against the Imperium" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Re-roll all failed hit and wound rolls when attacking IMPERIUM units. 3+ Scaly Flak-Plate Save.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="taux-td-sw" name="Mercenary Heavy Weapons (Up to 2)" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-td-sw-max" type="max" field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="taux-td-rr" name="T'au Rail Rifle" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-td-rr-p" name="Rail Rifle" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D3</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6s to wound deal 1 MW.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="taux-td-pl" name="Captured Imperial Plasma Gun" type="upgrade" hidden="false" collective="false" import="true">
+              <profiles>
+                <profile id="taux-td-pl-p" name="Plasma Gun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+                    <characteristic name="S" typeId="59b1-319e-ec13-d466">7/8</characteristic>
+                    <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
+                    <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1/2</characteristic>
+                    <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Supercharge slays on 1.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="8" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <selectionEntries>
+        <selectionEntry id="taux-td-mod" name="Tarellian Mercenary" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-td-m-min" type="min" field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-td-m-max" type="max" field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-td-st" name="Tarellian Dog-Soldier" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">4</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">4</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">1</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">2 (Boss 3)</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="taux-td-gun" name="Heavy Combat Shotgun &amp; Claws" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 3</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">-1</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Melee S User AP-1 D1.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="13" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="4" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="taux-unit-xv46-voidsuits" name="XV46 Vanguard Void-Suit Team" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="taux-x46-ab" name="Pressurised Void-Armour &amp; Boarding Shield" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">4+ invulnerable save and adds 1 to armour saves vs Blast weapons. Can arrive from deep strike &gt;9" from enemies.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="taux-x46-mod" name="XV46 Void-Suit" type="model" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-x46-m-min" type="min" field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+            <constraint id="taux-x46-m-max" type="max" field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-x46-st" name="XV46 Void-Suit" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
+                <characteristic name="WS" typeId="e7f0-1278-0250-df0c">4+</characteristic>
+                <characteristic name="BS" typeId="381b-eb28-74c3-df5f">3+</characteristic>
+                <characteristic name="S" typeId="2218-aa3c-265f-2939">5</characteristic>
+                <characteristic name="T" typeId="9c9f-9774-a358-3a39">5</characteristic>
+                <characteristic name="W" typeId="f330-5e6e-4110-0978">3</characteristic>
+                <characteristic name="A" typeId="13fc-b29b-31f2-ab9f">3</characteristic>
+                <characteristic name="Ld" typeId="00ca-f8b8-876d-b705">8</characteristic>
+                <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+ / 4++</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="taux-x46-bc" name="Twin Burst Cannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18"</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 6</characteristic>
+                <characteristic name="S" typeId="59b1-319e-ec13-d466">5</characteristic>
+                <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="taux-x46-w" name="Void-Tool Armament" hidden="false" collective="false" import="true" defaultSelectionEntryId="taux-x46-fc">
+              <constraints>
+                <constraint id="taux-x46-w-min" type="min" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+                <constraint id="taux-x46-w-max" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+              </constraints>
+              <selectionEntries>
+                <selectionEntry id="taux-x46-fc" name="Heavy Fusion Cutter" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-x46-fc-p" name="Fusion Cutter" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">8</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">-4</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Also Melee S8 AP-4 D3.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+                <selectionEntry id="taux-x46-fl" name="Twin T'au Flamers &amp; Breaching Claws" type="upgrade" hidden="false" collective="false" import="true">
+                  <profiles>
+                    <profile id="taux-x46-fl-p" name="Twin T'au Flamers" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2D6</characteristic>
+                        <characteristic name="S" typeId="59b1-319e-ec13-d466">4</characteristic>
+                        <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
+                        <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
+                        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Auto-hits.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0" />
+                    <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+                    <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="pts" typeId="points" value="38" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="points" value="0" />
+        <cost name=" PL" typeId="e356-c769-5920-6e14" value="6" />
+        <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="4499-41ac-72f4-df05" name="Ranged weapons" hidden="false" collective="false" import="true" defaultSelectionEntryId="bfae-3c62-7a95-53a7">
@@ -16302,6 +18069,86 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup id="taux-grp-nicassar" name="Nicassar Telekinetic Discipline" hidden="false" collective="false" import="true">
+      <selectionEntries>
+        <selectionEntry id="taux-np-1" name="1) Force-Dome Barrier" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-np-1-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-np-1-p" name="1) Force-Dome Barrier" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+              <characteristics>
+                <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">6</characteristic>
+                <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">12"</characteristic>
+                <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Select a friendly T'AU EMPIRE unit within 12": gain a 4+ invulnerable save against shooting until next round.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-np-2" name="2) Telekinetic Crush" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-np-2-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-np-2-p" name="2) Telekinetic Crush" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+              <characteristics>
+                <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">6</characteristic>
+                <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
+                <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Target enemy unit within 18" suffers D3 mortal wounds (D6 vs VEHICLE) and halves Move until next round.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-np-3" name="3) Grav-Wave Pulse" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-np-3-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-np-3-p" name="3) Grav-Wave Pulse" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+              <characteristics>
+                <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">5</characteristic>
+                <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
+                <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Push a visible non-TITANIC enemy unit D6" away from this model and force a Pinning Fire test.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="taux-np-4" name="4) Mind-Veil Shroud" type="upgrade" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint id="taux-np-4-m" type="max" field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" />
+          </constraints>
+          <profiles>
+            <profile id="taux-np-4-p" name="4) Mind-Veil Shroud" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+              <characteristics>
+                <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">6</characteristic>
+                <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">12"</characteristic>
+                <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Select a friendly AUXILIARY unit within 12": enemy attacks targeting it subtract 1 from hit rolls until next round.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="0" />
+            <cost name=" PL" typeId="e356-c769-5920-6e14" value="0" />
+            <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0" />
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>
     <rule id="871c-7a4a-d1b1-8a39" name="&lt;SEPTS&gt;" publicationId="c0bb-c0cd-pubN68738" page="88" hidden="false">
@@ -16504,7 +18351,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="S" typeId="59b1-319e-ec13-d466">10</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-3</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">D6</characteristic>
-        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
       </characteristics>
     </profile>
     <profile id="dd74-2375-6d99-062c" name="Pulse carbine" publicationId="c0bb-c0cd-pubN68738" page="122" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -18208,7 +20055,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">-2</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">3</characteristic>
-        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
       </characteristics>
     </profile>
     <profile id="d744-56a7-d551-a778" name="Pulse submunitions rifle" publicationId="03b4-8286-592c-c370" page="44,91" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
@@ -18218,7 +20065,7 @@ Blast: Against units containing 10–19 models, each D6 used to determine this w
         <characteristic name="S" typeId="59b1-319e-ec13-d466">6</characteristic>
         <characteristic name="AP" typeId="75aa-a838-b675-6484">0</characteristic>
         <characteristic name="D" typeId="ae8a-3137-d65b-4ca7">1</characteristic>
-        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410" >Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
+        <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Blast: Against units containing 10–19 models, each D6 used to determine this weapon’s number of attacks generates a minimum of 3 attacks, and each D3 generates a minimum of 2 attacks. Against units containing 20 or more models, each such D6 generates a minimum of 4 attacks and each such D3 generates 3 attacks.</characteristic>
       </characteristics>
     </profile>
     <profile id="ed2a-f048-071f-bc27" name="Fusion eradicator" publicationId="03b4-8286-592c-c370" page="47,90" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
