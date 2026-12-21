@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="228" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="b206-a14d-f9ef-1479" name="Imperium - Space Marines" revision="229" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="5335-9d49-c85e-4817" gameSystemRevision="130">
   <publications>
     <publication id="846d-3c14-pubN65537" name="Index: Imperium 1 &amp; Codex: Space Marines" />
     <publication id="sw-src-24b6-2b46-pubN65537" name="Codex: Space Wolves" />
@@ -3510,7 +3510,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="risx-link-cypher-lord-o-0185" name="Cypher, Lord of the Fallen" hidden="false" collective="false" import="true" targetId="risx-cypher-0002" type="selectionEntry">
+    <entryLink id="risx-link-cypher-lord-o-0197" name="Cypher, Lord of the Fallen" hidden="false" collective="false" import="true" targetId="risx-cypher-0002" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -3519,7 +3519,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="risx-link-risen-veteran-0186" name="Risen Veteran Squad" hidden="false" collective="false" import="true" targetId="risx-vet-squad-0017" type="selectionEntry">
+    <entryLink id="risx-link-risen-veteran-0198" name="Risen Veteran Squad" hidden="false" collective="false" import="true" targetId="risx-vet-squad-0023" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -3528,7 +3528,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="risx-link-risen-first-l-0187" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" targetId="risx-praetor-0082" type="selectionEntry">
+    <entryLink id="risx-link-risen-first-l-0199" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" targetId="risx-praetor-0088" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -3537,7 +3537,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="risx-link-risen-dreadwi-0188" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" targetId="risx-destroyers-0119" type="selectionEntry">
+    <entryLink id="risx-link-risen-dreadwi-0200" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" targetId="risx-destroyers-0128" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -3546,7 +3546,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink id="risx-link-risen-librari-0189" name="Risen Librarius Exile" hidden="false" collective="false" import="true" targetId="risx-sorcerer-exile-0157" type="selectionEntry">
+    <entryLink id="risx-link-risen-librari-0201" name="Risen Librarius Exile" hidden="false" collective="false" import="true" targetId="risx-sorcerer-exile-0166" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -95969,15 +95969,45 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
         <categoryLink id="risx-cat-0015" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
         <categoryLink id="risx-cat-0016" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
       </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="risx-cypher-wt-grp-0017" name="Named Warlord Trait" hidden="false" collective="false" import="true">
+          <selectionEntries>
+            <selectionEntry id="risx-warlord-trait-the--0020" name="Warlord Trait: The Whispering Enigma" hidden="false" collective="false" import="true" type="upgrade">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0019" type="max" />
+              </constraints>
+              <profiles>
+                <profile id="risx-aprof-0018" name="The Whispering Enigma (Cypher Warlord Trait)" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">If Cypher is your Warlord: add 1 to your Command Point pool at the start of the battle (and gain 1 CP on a 5+ whenever an enemy Stratagem is used within 12″). Cypher adds 1 to the Attacks and Damage of his pistols when targeting CHARACTERS, and friendly RISEN units within 6″ add 1 to Advance and Charge rolls.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="points" value="0.0" />
+                <cost name=" PL" typeId="e356-c769-5920-6e14" value="0.0" />
+                <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="risx-el-0022" name="Warlord" hidden="false" collective="false" import="true" targetId="01cf-00c7-c4af-701b" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0021" type="max" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="95.0" />
         <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="risx-vet-squad-0017" name="Risen Veteran Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="risx-vet-squad-0023" name="Risen Veteran Squad" hidden="false" collective="false" import="true" type="unit">
       <profiles>
-        <profile id="risx-uprof-0018" name="Risen Veteran" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0024" name="Risen Veteran" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -95990,7 +96020,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-uprof-0019" name="Risen Champion" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0025" name="Risen Champion" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -96003,36 +96033,36 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-aprof-0020" name="Shadow Cells and Disciplined Exiles" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="risx-aprof-0026" name="Shadow Cells and Disciplined Exiles" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">During deployment, this unit can set up in Deep Strike / Concealed Reserves (&gt;9″ from enemies). Re-roll hit rolls of 1 when shooting enemy units in Cover or within 12″.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="risx-cat-0021" name="Primary" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
-        <categoryLink id="risx-cat-0022" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-        <categoryLink id="risx-cat-0023" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
-        <categoryLink id="risx-cat-0024" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
-        <categoryLink id="risx-cat-0025" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
-        <categoryLink id="risx-cat-0026" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+        <categoryLink id="risx-cat-0027" name="Primary" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" />
+        <categoryLink id="risx-cat-0028" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0029" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0030" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0031" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0032" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="risx-vet-champ-0027" name="Risen Veteran Champion" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="risx-vet-champ-0033" name="Risen Veteran Champion" hidden="false" collective="false" import="true" type="model">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0028" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0029" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0034" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0035" type="max" />
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup id="risx-vc-ranged-0030" name="Champion Ranged Weapon" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="risx-vc-ranged-0036" name="Champion Ranged Weapon" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0031" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0032" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0037" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0038" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="risx-boltgun-0034" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-boltgun-0040" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0033" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0039" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96049,9 +96079,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-combi-plasma-0038" name="Combi-Plasma" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-combi-plasma-0044" name="Combi-Plasma" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0035" name="Combi-Plasma (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0041" name="Combi-Plasma (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96061,7 +96091,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0036" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0042" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96071,7 +96101,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0037" name="Combi-Plasma (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0043" name="Combi-Plasma (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96088,9 +96118,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-combi-melta-0041" name="Combi-Melta" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-combi-melta-0047" name="Combi-Melta" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0039" name="Combi-Melta (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0045" name="Combi-Melta (Boltgun)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96100,7 +96130,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0040" name="Combi-Melta (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0046" name="Combi-Melta (Melta)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
@@ -96117,9 +96147,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-plasma-pistol-0044" name="Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-plasma-pistol-0050" name="Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0042" name="Plasma Pistol (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0048" name="Plasma Pistol (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -96129,7 +96159,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0043" name="Plasma Pistol (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0049" name="Plasma Pistol (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -96148,15 +96178,15 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 </selectionEntry>
               </selectionEntries>
             </selectionEntryGroup>
-            <selectionEntryGroup id="risx-vc-melee-0045" name="Champion Melee Weapon" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="risx-vc-melee-0051" name="Champion Melee Weapon" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0046" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0047" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0052" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0053" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="risx-calibanite-greatsw-0049" name="Calibanite Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-calibanite-greatsw-0055" name="Calibanite Greatsword" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0048" name="Calibanite Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0054" name="Calibanite Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96173,9 +96203,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-caliban-steel-blad-0051" name="Caliban Steel Blade" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-caliban-steel-blad-0057" name="Caliban Steel Blade" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0050" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0056" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96192,9 +96222,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-power-fist-0053" name="Power Fist" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-power-fist-0059" name="Power Fist" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0052" name="Power Fist" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0058" name="Power Fist" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96220,21 +96250,21 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="risx-vet-troopers-0054" name="Risen Veterans" hidden="false" collective="false" import="true" type="unit">
+        <selectionEntry id="risx-vet-troopers-0060" name="Risen Veterans" hidden="false" collective="false" import="true" type="unit">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0055" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0056" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0061" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0062" type="max" />
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup id="risx-vt-mix-0057" name="Select 4-9 Veterans (max 4 Special/Combi, max 1 Heavy per 5)" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="risx-vt-mix-0063" name="Select 4-9 Veterans (max 4 Special/Combi, max 1 Heavy per 5)" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0058" type="min" />
-                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0059" type="max" />
+                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0064" type="min" />
+                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0065" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="risx-vt-bolter-0060" name="Risen Veteran (Boltgun and Steel Blade)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-bolter-0066" name="Risen Veteran (Boltgun and Steel Blade)" hidden="false" collective="false" import="true" type="model">
                   <profiles>
-                    <profile id="risx-wprof-0061" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0067" name="Boltgun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96244,7 +96274,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0062" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0068" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -96254,7 +96284,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0063" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0069" name="Caliban Steel Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96271,12 +96301,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-vt-plasma-0064" name="Risen Specialist (Plasma Gun)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-plasma-0070" name="Risen Specialist (Plasma Gun)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0065" type="max" />
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0071" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0066" name="Plasma Gun (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0072" name="Plasma Gun (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96286,7 +96316,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0067" name="Plasma Gun (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0073" name="Plasma Gun (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96296,7 +96326,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Slain on hit roll of 1.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0068" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0074" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -96313,12 +96343,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-vt-melta-0069" name="Risen Specialist (Meltagun)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-melta-0075" name="Risen Specialist (Meltagun)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0070" type="max" />
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0076" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0071" name="Meltagun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0077" name="Meltagun" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1</characteristic>
@@ -96335,12 +96365,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-vt-combi-0072" name="Risen Specialist (Combi-Plasma and Chainsword)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-combi-0078" name="Risen Specialist (Combi-Plasma and Chainsword)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0073" type="max" />
+                    <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0079" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0074" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0080" name="Combi-Plasma (Standard)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96350,7 +96380,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0075" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0081" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96367,12 +96397,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-vt-pcannon-0076" name="Risen Heavy Specialist (Plasma Cannon)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-pcannon-0082" name="Risen Heavy Specialist (Plasma Cannon)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0077" type="max" />
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0083" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0078" name="Plasma Cannon (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0084" name="Plasma Cannon (Supercharge)" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D3</characteristic>
@@ -96389,12 +96419,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-vt-las-0079" name="Risen Heavy Specialist (Lascannon)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-vt-las-0085" name="Risen Heavy Specialist (Lascannon)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0080" type="max" />
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0086" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0081" name="Lascannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0087" name="Lascannon" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">48"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
@@ -96427,9 +96457,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="risx-praetor-0082" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="risx-praetor-0088" name="Risen First Legion Praetor" hidden="false" collective="false" import="true" type="model">
       <profiles>
-        <profile id="risx-uprof-0083" name="Risen First Legion Praetor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0089" name="Risen First Legion Praetor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">2+</characteristic>
@@ -96442,31 +96472,31 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">2+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-aprof-0084" name="Iron Halo and Master of the Scattered Host" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="risx-aprof-0090" name="Iron Halo and Master of the Scattered Host" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">This model has a 4+ invulnerable save. Friendly RISEN INFANTRY units within 6″ re-roll hit rolls of 1 and may Shoot and Charge in a turn in which they Fell Back.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="risx-cat-0085" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
-        <categoryLink id="risx-cat-0086" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-        <categoryLink id="risx-cat-0087" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
-        <categoryLink id="risx-cat-0088" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
-        <categoryLink id="risx-cat-0089" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
-        <categoryLink id="risx-cat-0090" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
-        <categoryLink id="risx-cat-0091" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+        <categoryLink id="risx-cat-0091" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="risx-cat-0092" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0093" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="risx-cat-0094" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0095" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0096" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0097" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="risx-pr-armor-0092" name="30k Wargear Configuration" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-pr-armor-0098" name="30k Wargear Configuration" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0093" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0094" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0099" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0100" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="risx-artificer-power-ar-0096" name="Artificer Power Armour" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-artificer-power-ar-0102" name="Artificer Power Armour" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-aprof-0095" name="Artificer Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="risx-aprof-0101" name="Artificer Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Standard 6″ Move.</characteristic>
                   </characteristics>
@@ -96478,9 +96508,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-cataphractii-termi-0098" name="Cataphractii Terminator Armour" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-cataphractii-termi-0104" name="Cataphractii Terminator Armour" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-aprof-0097" name="Cataphractii Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="risx-aprof-0103" name="Cataphractii Plate" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move 5″; Save 2+; 4+ invulnerable save (3+ vs shooting); Deep Strike. Cannot Advance swiftly.</characteristic>
                   </characteristics>
@@ -96492,9 +96522,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-heresy-pattern-jum-0100" name="Heresy-Pattern Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-heresy-pattern-jum-0106" name="Heresy-Pattern Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-aprof-0099" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="risx-aprof-0105" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move becomes 12″ with FLY and Deep Strike.</characteristic>
                   </characteristics>
@@ -96508,15 +96538,15 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="risx-pr-ranged-0101" name="Relic Ranged Sidearm" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-pr-ranged-0107" name="Relic Ranged Sidearm" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0102" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0103" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0108" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0109" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="risx-volkite-serpenta-0105" name="Volkite Serpenta" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-volkite-serpenta-0111" name="Volkite Serpenta" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0104" name="Volkite Serpenta" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0110" name="Volkite Serpenta" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
@@ -96533,9 +96563,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-archeotech-pistol-0107" name="Archeotech Pistol" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-archeotech-pistol-0113" name="Archeotech Pistol" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0106" name="Archeotech Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0112" name="Archeotech Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 2</characteristic>
@@ -96552,9 +96582,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-combi-disintegrato-0109" name="Combi-Disintegrator" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-combi-disintegrato-0115" name="Combi-Disintegrator" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0108" name="Combi-Disintegrator" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0114" name="Combi-Disintegrator" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
@@ -96573,15 +96603,15 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="risx-pr-melee-0110" name="Calibanite Masterwork Blade" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-pr-melee-0116" name="Calibanite Masterwork Blade" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0111" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0112" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0117" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0118" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="risx-terranic-greatswor-0114" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-terranic-greatswor-0120" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0113" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0119" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96598,9 +96628,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-first-legion-parag-0116" name="First Legion Paragon Blade" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-first-legion-parag-0122" name="First Legion Paragon Blade" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0115" name="Paragon Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0121" name="Paragon Blade" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96617,9 +96647,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-master-crafted-thu-0118" name="Master-Crafted Thunder Hammer" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-master-crafted-thu-0124" name="Master-Crafted Thunder Hammer" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0117" name="Thunder Hammer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0123" name="Thunder Hammer" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96639,15 +96669,23 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="risx-el-0126" name="Warlord" hidden="false" collective="false" import="true" targetId="01cf-00c7-c4af-701b" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0125" type="max" />
+          </constraints>
+        </entryLink>
+        <entryLink id="risx-el-0127" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="4f55-3af3-89ff-791e" type="selectionEntryGroup" />
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="95.0" />
         <cost name=" PL" typeId="e356-c769-5920-6e14" value="6.0" />
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="risx-destroyers-0119" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="risx-destroyers-0128" name="Risen Dreadwing Destroyers" hidden="false" collective="false" import="true" type="unit">
       <profiles>
-        <profile id="risx-uprof-0120" name="Dreadwing Destroyer" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0129" name="Dreadwing Destroyer" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -96660,7 +96698,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-uprof-0121" name="Dreadwing Proctor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0130" name="Dreadwing Proctor" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -96673,29 +96711,29 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-aprof-0122" name="Ashes of Caliban" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="risx-aprof-0131" name="Ashes of Caliban" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Enemy INFANTRY units within 3″ of this unit subtract 1 from their Toughness characteristic in the Fight phase. Add 1 to wound rolls made by this unit with Rad or Phosphex weapons against INFANTRY.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="risx-cat-0123" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
-        <categoryLink id="risx-cat-0124" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-        <categoryLink id="risx-cat-0125" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
-        <categoryLink id="risx-cat-0126" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
-        <categoryLink id="risx-cat-0127" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
-        <categoryLink id="risx-cat-0128" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+        <categoryLink id="risx-cat-0132" name="Primary" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" />
+        <categoryLink id="risx-cat-0133" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0134" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0135" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0136" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0137" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="risx-dw-pack-0129" name="Deployment Mobility" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-dw-pack-0138" name="Deployment Mobility" hidden="false" collective="false" import="true">
           <selectionEntries>
-            <selectionEntry id="risx-jump-packs-unit-wi-0132" name="Jump Packs (unit-wide +3 pts/model equiv.)" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-jump-packs-unit-wi-0141" name="Jump Packs (unit-wide +3 pts/model equiv.)" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0131" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0140" type="max" />
               </constraints>
               <profiles>
-                <profile id="risx-aprof-0130" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="risx-aprof-0139" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models gain Move 12″, FLY, and Deep Strike.</characteristic>
                   </characteristics>
@@ -96711,13 +96749,13 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
         </selectionEntryGroup>
       </selectionEntryGroups>
       <selectionEntries>
-        <selectionEntry id="risx-dw-proc-0133" name="Dreadwing Proctor" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="risx-dw-proc-0142" name="Dreadwing Proctor" hidden="false" collective="false" import="true" type="model">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0134" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0135" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0143" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0144" type="max" />
           </constraints>
           <profiles>
-            <profile id="risx-wprof-0136" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+            <profile id="risx-wprof-0145" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
               <characteristics>
                 <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
                 <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 4</characteristic>
@@ -96727,7 +96765,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">Unmodified wound rolls of 6 deal 1 mortal wound.</characteristic>
               </characteristics>
             </profile>
-            <profile id="risx-wprof-0137" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+            <profile id="risx-wprof-0146" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
               <characteristics>
                 <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
                 <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Grenade D6</characteristic>
@@ -96739,15 +96777,15 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             </profile>
           </profiles>
           <selectionEntryGroups>
-            <selectionEntryGroup id="risx-dw-proc-w-0138" name="Proctor Blade" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="risx-dw-proc-w-0147" name="Proctor Blade" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0139" type="min" />
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0140" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0148" type="min" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0149" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="risx-terranic-greatswor-0142" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-terranic-greatswor-0151" name="Terranic Greatsword" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0141" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0150" name="Terranic Greatsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96764,9 +96802,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-chainsword-0144" name="Chainsword" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="risx-chainsword-0153" name="Chainsword" hidden="false" collective="false" import="true" type="upgrade">
                   <profiles>
-                    <profile id="risx-wprof-0143" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0152" name="Chainsword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96792,21 +96830,21 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="risx-dw-troops-0145" name="Destroyer Cadre Marines" hidden="false" collective="false" import="true" type="unit">
+        <selectionEntry id="risx-dw-troops-0154" name="Destroyer Cadre Marines" hidden="false" collective="false" import="true" type="unit">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0146" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0147" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0155" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0156" type="max" />
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup id="risx-dw-mix-0148" name="Select 4-9 Destroyers" hidden="false" collective="false" import="true">
+            <selectionEntryGroup id="risx-dw-mix-0157" name="Select 4-9 Destroyers" hidden="false" collective="false" import="true">
               <constraints>
-                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0149" type="min" />
-                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0150" type="max" />
+                <constraint field="selections" scope="parent" value="4.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0158" type="min" />
+                <constraint field="selections" scope="parent" value="9.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0159" type="max" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="risx-dw-volk-0151" name="Dreadwing Destroyer (Twin Volkite and Phosphex)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-dw-volk-0160" name="Dreadwing Destroyer (Twin Volkite and Phosphex)" hidden="false" collective="false" import="true" type="model">
                   <profiles>
-                    <profile id="risx-wprof-0152" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0161" name="Twin Volkite Serpentas" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">15"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 4</characteristic>
@@ -96816,7 +96854,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                         <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">6+ wound inflicts 1 MW.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile id="risx-wprof-0153" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0162" name="Phosphex Bomb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">6"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Grenade D6</characteristic>
@@ -96833,12 +96871,12 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
                   </costs>
                 </selectionEntry>
-                <selectionEntry id="risx-dw-rad-0154" name="Dreadwing Heavy (Rad-Missile Launcher)" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="risx-dw-rad-0163" name="Dreadwing Heavy (Rad-Missile Launcher)" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0155" type="max" />
+                    <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0164" type="max" />
                   </constraints>
                   <profiles>
-                    <profile id="risx-wprof-0156" name="Rad-Missile Launcher" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                    <profile id="risx-wprof-0165" name="Rad-Missile Launcher" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                       <characteristics>
                         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36"</characteristic>
                         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy D6</characteristic>
@@ -96871,9 +96909,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
         <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="risx-sorcerer-exile-0157" name="Risen Librarius Exile" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="risx-sorcerer-exile-0166" name="Risen Librarius Exile" hidden="false" collective="false" import="true" type="model">
       <profiles>
-        <profile id="risx-uprof-0158" name="Risen Librarius Exile" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+        <profile id="risx-uprof-0167" name="Risen Librarius Exile" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="0bdf-a96e-9e38-7779">6"</characteristic>
             <characteristic name="WS" typeId="e7f0-1278-0250-df0c">3+</characteristic>
@@ -96886,7 +96924,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3+</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-psyprof-0159" name="Risen Librarius Exile" hidden="false" typeId="bc97-dea9-9e88-bb7d" typeName="Psyker">
+        <profile id="risx-psyprof-0168" name="Risen Librarius Exile" hidden="false" typeId="bc97-dea9-9e88-bb7d" typeName="Psyker">
           <characteristics>
             <characteristic name="Cast" typeId="5afb-9914-904b-d3b3">2</characteristic>
             <characteristic name="Deny" typeId="b5ac-9c20-5d5a-6f9b">1</characteristic>
@@ -96894,52 +96932,52 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             <characteristic name="Other" typeId="c2e2-f115-0003-5d7b">Knows Smite plus the 3 Exile Interromancy powers below.</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-pow-0160" name="Shadow Veil" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+        <profile id="risx-pow-0169" name="Shadow Veil" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
           <characteristics>
             <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">6</characteristic>
             <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
             <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Pick one friendly RISEN unit within 18″: enemy ranged attacks targeting it from &gt;12″ subtract 1 from hit rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-pow-0161" name="Prescience of the First" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+        <profile id="risx-pow-0170" name="Prescience of the First" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
           <characteristics>
             <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">7</characteristic>
             <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">18"</characteristic>
             <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Pick one friendly RISEN unit within 18″: add 1 to all hit rolls until your next Psychic phase.</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-pow-0162" name="Mind-Worm of Caliban" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
+        <profile id="risx-pow-0171" name="Mind-Worm of Caliban" hidden="false" typeId="ae70-4738-0161-bec0" typeName="Psychic Power">
           <characteristics>
             <characteristic name="Warp Charge" typeId="5ffd-b800-c317-532a">7</characteristic>
             <characteristic name="Range" typeId="fd64-cbc4-94de-24cc">12"</characteristic>
             <characteristic name="Details" typeId="ad96-dfa4-b4ed-656d">Visible enemy unit within 12″ suffers D3 mortal wounds and fights last this turn.</characteristic>
           </characteristics>
         </profile>
-        <profile id="risx-aprof-0163" name="Psychic Hood / Exile Ward" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+        <profile id="risx-aprof-0172" name="Psychic Hood / Exile Ward" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">5+ invulnerable save and adds +1 to Deny the Witch tests against powers manifested within 12″.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="risx-cat-0164" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
-        <categoryLink id="risx-cat-0165" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
-        <categoryLink id="risx-cat-0166" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
-        <categoryLink id="risx-cat-0167" name="Category" hidden="false" targetId="e691-aad7-d21c-1023" primary="false" />
-        <categoryLink id="risx-cat-0168" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
-        <categoryLink id="risx-cat-0169" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
-        <categoryLink id="risx-cat-0170" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
-        <categoryLink id="risx-cat-0171" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
+        <categoryLink id="risx-cat-0173" name="Primary" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" />
+        <categoryLink id="risx-cat-0174" name="Category" hidden="false" targetId="3d52-fccf-10c0-3fae" primary="false" />
+        <categoryLink id="risx-cat-0175" name="Category" hidden="false" targetId="ef18-746a-369f-43a4" primary="false" />
+        <categoryLink id="risx-cat-0176" name="Category" hidden="false" targetId="e691-aad7-d21c-1023" primary="false" />
+        <categoryLink id="risx-cat-0177" name="Category" hidden="false" targetId="84e2-9fa9-ebe6-1d18" primary="false" />
+        <categoryLink id="risx-cat-0178" name="Category" hidden="false" targetId="c7b7-edbc-bc14-6238" primary="false" />
+        <categoryLink id="risx-cat-0179" name="Category" hidden="false" targetId="category-da-dark-angels" primary="false" />
+        <categoryLink id="risx-cat-0180" name="Category" hidden="false" targetId="import-da-8e-3fd6-0b4f-6e16-5a7b" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="risx-sx-mob-0172" name="Exile Mobility" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-sx-mob-0181" name="Exile Mobility" hidden="false" collective="false" import="true">
           <selectionEntries>
-            <selectionEntry id="risx-jump-pack-0175" name="Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-jump-pack-0184" name="Jump Pack" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
-                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0174" type="max" />
+                <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0183" type="max" />
               </constraints>
               <profiles>
-                <profile id="risx-aprof-0173" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
+                <profile id="risx-aprof-0182" name="Jump Pack" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
                   <characteristics>
                     <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Move 12″, FLY, Deep Strike.</characteristic>
                   </characteristics>
@@ -96953,15 +96991,15 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup id="risx-sx-wep-0176" name="Force Weapon and Sidearm" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="risx-sx-wep-0185" name="Force Weapon and Sidearm" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0177" type="min" />
-            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0178" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-min-0186" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0187" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="risx-force-stave-and-bo-0181" name="Force Stave and Bolt Pistol" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-force-stave-and-bo-0190" name="Force Stave and Bolt Pistol" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0179" name="Force Stave" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0188" name="Force Stave" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -96971,7 +97009,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                   </characteristics>
                 </profile>
-                <profile id="risx-wprof-0180" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0189" name="Bolt Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -96988,9 +97026,9 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                 <cost name="CP" typeId="2d3b-b544-ad49-fb75" value="0.0" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="risx-force-sword-and-pl-0184" name="Force Sword and Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="risx-force-sword-and-pl-0193" name="Force Sword and Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="risx-wprof-0182" name="Force Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0191" name="Force Sword" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Melee</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee</characteristic>
@@ -97000,7 +97038,7 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
                     <characteristic name="Abilities" typeId="837d-5e63-aeb7-1410">-</characteristic>
                   </characteristics>
                 </profile>
-                <profile id="risx-wprof-0183" name="Plasma Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+                <profile id="risx-wprof-0192" name="Plasma Pistol" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12"</characteristic>
                     <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Pistol 1</characteristic>
@@ -97020,6 +97058,14 @@ Reckless Vengeance: At the end of each Shooting activation in which Soap fired h
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink id="risx-el-0195" name="Warlord" hidden="false" collective="false" import="true" targetId="01cf-00c7-c4af-701b" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="risx-max-0194" type="max" />
+          </constraints>
+        </entryLink>
+        <entryLink id="risx-el-0196" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="4f55-3af3-89ff-791e" type="selectionEntryGroup" />
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="85.0" />
         <cost name=" PL" typeId="e356-c769-5920-6e14" value="5.0" />
