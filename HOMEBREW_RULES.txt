@@ -1,0 +1,222 @@
+================================================================================
+WARHAMMER 40,000 8.5E HOMEBREW - HOUSE RULES & SYSTEM GUIDE
+================================================================================
+Repository: https://github.com/skaalking-design/85E
+Game System: Warhammer 40,000 8.5E (modified 8th Edition)
+
+================================================================================
+PART 1: SETTLED CORE GAMEPLAY RULES (ACTIVE IN 8.5E)
+================================================================================
+
+1. ALTERNATING ACTIVATIONS
+--------------------------------------------------------------------------------
+- Players alternate activating individual units rather than resolving an entire
+  army turn before the opponent acts.
+
+2. MERGED TURN PHASES
+--------------------------------------------------------------------------------
+Instead of the standard 8th Edition phase sequence, each battle round is split
+into three phases:
+  1) Action Phase: Move -> Shoot -> Psychic
+     * Each unit must resolve its actions strictly in order (Move, then Shoot,
+       then Psychic). You cannot resolve them out of order (for example,
+       shooting before moving or casting Psychic powers before shooting).
+  2) Assault Phase: Charge -> Fight
+  3) Morale Phase
+
+3. BLAST (SETTLED)
+--------------------------------------------------------------------------------
+When determining the number of attacks made by a Blast weapon:
+  * 10-19 models in target unit: Each D6 generates a minimum of 3 attacks.
+  * 20+ models in target unit:   Each D6 generates a minimum of 4 attacks.
+- Blast applies only to weapons specifically given the BLAST ability.
+- These are rolled attack counts (you still roll to hit as normal), not
+  automatic hits.
+
+
+================================================================================
+PART 2: DRAFT / PLAYTEST CORE RULES (FROM 40k8.5E_New_Rules.pdf)
+================================================================================
+Note: These rules are in playtesting and may still be adjusted by the group.
+
+4. VEHICLE FACING
+--------------------------------------------------------------------------------
+When a VEHICLE is targeted by a ranged attack, determine which facing the
+attacker is shooting:
+  * Front : No modifier
+  * Side  : Improve the weapon's AP by 1
+  * Rear  : Improve the weapon's AP by 1 and add 1 to wound rolls
+
+- Measure facing from the attacking model's position relative to the target's
+  hull. If directly between two facings, use the better-protected facing.
+- Does not apply to melee attacks or AIRCRAFT.
+
+5. SUPPRESSIVE FIRE
+--------------------------------------------------------------------------------
+An INFANTRY or CAVALRY unit may declare Suppressive Fire before shooting with
+eligible non-Pistol ranged weapons:
+  * Subtract 1 from hit rolls for those attacks.
+  * If at least one attack hits an enemy INFANTRY unit, that target takes a
+    Leadership test (roll 2D6; pass on a result equal to or below Leadership).
+  * If failed, the target becomes Suppressed.
+  * A Suppressed unit suffers -1 to hit rolls during its next Shooting
+    activation.
+  * Multiple Suppression effects do not stack.
+
+6. PINNING FIRE
+--------------------------------------------------------------------------------
+An INFANTRY or CAVALRY unit may declare Pinning Fire before shooting with
+eligible non-Pistol ranged weapons:
+  * Subtract 1 from hit rolls for those attacks.
+  * If the target suffers at least one unsaved wound, it takes a Leadership test
+    (roll 2D6; pass on a result equal to or below Leadership).
+  * If failed, the target becomes Pinned.
+  * Pinned units cannot Advance or declare charges until the end of the current
+    battle round.
+  * A unit takes a maximum of one Pinning test per battle round.
+
+7. VEHICLE RAMMING
+--------------------------------------------------------------------------------
+During its Movement/Shooting activation, a VEHICLE may Ram an enemy unit.
+The vehicle must move at least 6" towards the target before contact.
+
+On impact:
+  * Roll D6: on a 4+, the target suffers D3 mortal wounds.
+  * Add 1 to this roll if the ramming vehicle has higher Toughness.
+  * If it moved at least 12" before impact, inflict D3+1 mortal wounds instead.
+  * On a separate 4+, the ramming vehicle suffers 1 mortal wound.
+
+After impact:
+  * If sufficient movement remains to legally pass the target, the vehicle may
+    continue moving and does not become engaged in melee.
+  * Otherwise, it ends within 1" of the target and counts as having charged.
+  * The vehicle cannot move through or overlap enemy models without another
+    rule permitting it.
+  * A vehicle may Ram only once per battle round and cannot shoot or declare
+    another charge that round.
+
+8. SET OVERWATCH
+--------------------------------------------------------------------------------
+During its Shooting activation, a unit may Set Overwatch instead of shooting,
+provided it did not Advance or Fall Back and is not within 1" of an enemy.
+Place an Overwatch marker beside it. Until the end of the battle round, it may
+use one of the following reactions:
+  * Enemy finishes a normal move or Advance within 12" and line of sight:
+    Immediately fire Overwatch, hitting on unmodified 6s.
+  * Enemy declares a charge against the unit:
+    Fire Overwatch with +1 to hit, hitting on unmodified 5s or 6s.
+
+- Normal weapon range and targeting restrictions apply.
+- The unit may fire Overwatch only once. Remove its marker after firing or at
+  the end of the battle round.
+
+9. BROKEN MORALE, RALLYING & EMBOLDENED
+--------------------------------------------------------------------------------
+Take Morale tests as normal in 8th edition:
+  D6 + models slain during the battle round.
+If the result exceeds the unit's Leadership, the unit becomes Broken instead of
+losing additional models.
+
+While Broken:
+  * Subtract 1 from hit rolls.
+  * Cannot declare charges.
+  * Cannot fire Overwatch or Set Overwatch.
+  * Cannot Advance towards the nearest visible enemy.
+  * May otherwise move, shoot, fight and Fall Back normally.
+  * The unit must use its movement to move away from the enemy and towards the
+    nearest edge of the board.
+  * Broken units do not take further Morale tests until they Rally.
+
+Rallying:
+At the beginning of its Movement activation, a Broken unit may attempt to Rally.
+Roll 2D6; if the result is equal to or below its modified Leadership, the unit
+Rallies and removes Broken:
+  * Friendly CHARACTER within 6" : +1 Leadership
+  * Receiving benefit of cover   : +1 Leadership
+  * Enemy within 3"              : -1 Leadership
+  * Below half starting strength : -1 Leadership
+  * Total Leadership modifier is capped at +2 / -2.
+- A unit that successfully Rallies cannot charge that battle round. If it fails,
+  it remains Broken and may try again at its next Movement activation.
+
+Emboldened:
+If a Broken unit rolls an unmodified double 1 when attempting to Rally, it
+automatically Rallies and becomes Emboldened until the end of the battle round.
+While Emboldened:
+  * Add 1 to hit rolls.
+  * Add 1 to charge rolls.
+  * The unit may declare charges despite having Rallied that battle round.
+  * Automatically pass Morale tests.
+  * Emboldened cannot stack with itself.
+
+
+================================================================================
+PART 3: CUSTOM ARMY-BUILDING & FACTION RULES IN THE 8.5E CATALOGUES
+================================================================================
+
+SPACE MARINES & CHAOS SPACE MARINES
+- Chapter/Legion Consolidations: All chapters and legions are selected inside
+  "Imperium - Space Marines" and "Chaos - Chaos Space Marines" (Deathwatch,
+  Grey Knights, and Legion of the Damned remain separate Imperium lists).
+- Loyalist Homebrew Successors:
+  * Pure Founding Chapters keep both Founding abilities + unique chapter units.
+  * Loyalist Successor / Homebrew Chapters keep their Founder's 1st ability,
+    drop the 2nd Founding ability, lose access to Founding-specific units and
+    named characters (while keeping Relics, Warlord Traits, and Stratagems),
+    and unlock 1 Custom Tactic OR 1 Custom Mutation (Custom / Unknown Founding
+    chapters get 2 picks).
+  * Shared pool contains 25 Custom Tactics and 21 Custom Mutations across both
+    Space Marines and Chaos Space Marines.
+- The Risen (Dark Angels) & The Fallen (CSM): Shared Exile roster access
+  (Cypher, Risen Veterans, Praetor, Dreadwing Destroyers, Librarius Exile;
+  Marbas Daemon Prince for CSM Fallen) with Primaris/Chaos Cult restrictions.
+- Chaos Legion Companies & Cults: Custom Plague Companies (Death Guard), Cults
+  (Thousand Sons), and unique companies/abilities across all 7 Chaos Legions.
+
+IMPERIUM FACTIONS
+- Astra Militarum: Regiment-gated Krieg, Elysian, Cadian Shock Troops,
+  Kasrkin (Cadia), and Tempestus Aquilons (Tempestus / Harakoni Warhawks),
+  merged Attilan Rough Riders, and post-8e unit ports.
+- Talons of the Emperor: Merged Custodes & Sisters of Silence with Shield Hosts
+  for both Custodes and Sisters plus ported/custom Sisters units.
+- Adeptus Mechanicus: Shared Doctrina Imperatives (Protector/Conqueror stances
+  + Data-tether Amplification + Tech-Priest/Marshal Doctrina Override) alongside
+  Canticles of the Omnissiah; streamlined custom & Heresy-inspired units.
+- Inquisition: Full faction with Ordo Creeds, Conclaves, Chamber Militant
+  Requisitions, Stormtroopers & Agents as Troops, Arbites as Elites, and
+  expanded Inquisition vehicles/operatives.
+- Rogue Traders: Profit Factor token mechanic, Warrants of Trade, customisable
+  Lord-Captain & bridge officer HQs, Psykers, and Hiring Contracts (max 3
+  normally, including Imperial, Abhuman, and Xenos mercenary crews).
+- Grey Knights: Rebalanced 8.5E Smite, Tides, Deny bonuses, and points.
+- Imperial Knights: Knight Defender + optional Code Chivalric & Bondsman rules.
+
+CHAOS FACTIONS
+- Chaos - Traitor Guard: Combined Renegades & Heretics, Servants of the Abyss,
+  Gellerpox Infected, and corrupted Guard units with Chaos God dedications.
+- Chaos - Daemons: Warp Storm, Legion rules, Exalted Boons, Be'lakor rework,
+  and ported AoS/Old World/custom Daemon units.
+- Chaos - Dark Mechanicum: Full custom catalogue with Forge-Fanes, Corrupted
+  Skitarii, Myrmidons, Automata, Daemon Engines, Vashtorr, and Anacharis Scoria.
+- Chaos - Leagues of Hashut: Custom Chaos Dwarf-inspired Votann army with
+  Daemonsmiths, Bull-Centaur Taur'ruk, Infernal Guard, and Ork/Goblin slaves.
+- Chaos Knights: Knight Abominant, Knight Ruinator, Karnivores, Brigands,
+  Stalkers, and optional Harbingers of Dread.
+
+AELDARI, TYRANIDS & XENOS
+- Craftworld Aeldari: Ported 9e/10e & custom units, Phoenix Lord refreshes,
+  and optional Strands of Fate rules.
+- Harlequins: Added 9e Saedaths (Light, Twilight, Dark), Lone Operative /
+  Cruel Amusement / Blitz character updates, and 5 new units.
+- Corsairs & Exodites: Streamlined unit customisation, capped Fleet Traits /
+  Clan Traditions (max 2) and Charters (max 1), and balanced Relic/wargear pts.
+- Orks: Added Bomb Squigs & Mega Bomb Squig (excluded from Ork Kulturs),
+  Meganobz unified at T5, and balanced custom Squig/Grot unit pricing.
+- T'au Empire: Ported Stealth/Crisis cadres plus Gue'vesa Human Auxiliaries,
+  Samurai-inspired Fire Caste units, and Nicassar Psyker.
+- Tyranids: Buffed Monsters, Warriors, Hive Fleets, Synaptic Imperatives, and
+  Shadow in the Warp.
+- Genestealer Cults: Added post-8e & custom mining/Malstrain units, Aberrant &
+  Purestrain stat buffs, plus optional Crossfire and Cult Ambush rules.
+
+================================================================================

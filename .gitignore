@@ -11,6 +11,7 @@
 
 # Don't ignore docs
 !*.md
+!HOMEBREW_RULES.txt
 
 # Don't ignore github files
 !/.github
